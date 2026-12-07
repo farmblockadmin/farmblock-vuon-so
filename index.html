@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app/man-hinh.css">
 <style>:root{
   --g800:#112615;--g600:#234D2B;--g500:#3A8047;--lime:#B5E383;--lime-2:#D3F0AE;--sky:#51ADCA;--cream:#F5E4A1;
   --warn:#FFB547;--bad:#FF6B5A;
@@ -37,7 +38,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;overflow:hidden;overscroll-behavior:none}
-body{background:#E9E1D2;color:var(--txt);font-family:var(--font);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+body{background:#EEF3E6;color:var(--txt);font-family:var(--font);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--lime);outline-offset:2px;border-radius:10px}
@@ -63,22 +64,22 @@ a{color:inherit;text-decoration:none}
 .top{position:fixed;z-index:20;left:16px;right:16px;top:var(--top);display:flex;align-items:center;gap:10px;pointer-events:none}
 .top>*{pointer-events:auto}
 .bar{display:flex;align-items:center;gap:14px;min-height:62px;padding:8px 18px 8px 12px;border-radius:999px;background:var(--pn);border:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:10px;color:#fff}
+.brand{display:flex;align-items:center;gap:10px;color:var(--hi)}
 .brand svg.mk{width:40px;height:40px}
 .brand .wm{height:16px;width:auto;fill:currentColor}
 .crumb{display:flex;flex-direction:column;line-height:1.2;padding-left:14px;border-left:1px solid var(--line)}
-.crumb b{font-weight:600;font-size:17px;color:#fff;font-stretch:108%}
+.crumb b{font-weight:600;font-size:17px;color:var(--hi);font-stretch:108%}
 .crumb span{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
 .links{display:flex;gap:8px;margin-left:auto}
-.lk{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 18px;border-radius:999px;background:var(--pn);border:1px solid var(--line);font-weight:600;font-size:16px;color:#fff;transition:background-color .25s,border-color .25s}
+.lk{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 18px;border-radius:999px;background:var(--pn);border:1px solid var(--line);font-weight:600;font-size:16px;color:var(--hi);transition:background-color .25s,border-color .25s}
 .lk:hover{background:rgba(20,44,26,.95);border-color:var(--line-2)}
 .lk svg{width:18px;height:18px}
 .lk.vm{background:var(--lime);color:var(--g800);border-color:var(--lime)}
 .lk.vm:hover{background:var(--lime-2)}
 .stat{display:flex;align-items:center;gap:14px;min-height:52px;padding:0 18px;border-radius:999px;background:var(--pn);border:1px solid var(--line);font-family:var(--mono);font-size:13px;letter-spacing:.04em;color:var(--txt-2);white-space:nowrap}
-.stat b{color:#fff;font-weight:600;font-size:15px}
-.live{display:inline-flex;align-items:center;gap:7px;color:var(--lime);font-weight:600}
-.live i{width:8px;height:8px;border-radius:50%;background:var(--lime);animation:pulse 1.8s ease-out infinite}
+.stat b{color:var(--hi);font-weight:600;font-size:15px}
+.stat .live{display:inline-flex;align-items:center;gap:7px;color:var(--lime);font-weight:600}
+.stat .live i{width:8px;height:8px;border-radius:50%;background:var(--lime);animation:pulse 1.8s ease-out infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(181,227,131,.8)}80%,100%{box-shadow:0 0 0 8px rgba(181,227,131,0)}}
 .stat .sp{width:1px;height:20px;background:var(--line)}
 
@@ -86,28 +87,28 @@ a{color:inherit;text-decoration:none}
 .left{left:16px;top:calc(var(--top) + 76px);width:var(--pw);max-height:calc(100svh - var(--top) - 76px - 16px - 176px);display:flex;flex-direction:column}
 .right{right:16px;top:calc(var(--top) + 76px);width:var(--pw);max-height:calc(100svh - var(--top) - 76px - 16px);display:flex;flex-direction:column}
 .zgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.zb{min-height:48px;border-radius:14px;background:var(--pn-2);border:1px solid transparent;font-weight:600;font-size:16px;color:#fff;transition:background-color .2s,border-color .2s,color .2s}
+.zb{min-height:48px;border-radius:14px;background:var(--pn-2);border:1px solid transparent;font-weight:600;font-size:16px;color:var(--hi);transition:background-color .2s,border-color .2s,color .2s}
 .zb:hover{background:var(--pn-3);border-color:var(--line-2)}
 .zb.all{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:8px}
 .zb[aria-pressed="true"]{background:var(--lime);color:var(--g800)}
 .zinfo{margin-top:10px;padding:12px 14px;border-radius:16px;background:var(--pn-2)}
-.zinfo h3{font-size:20px;font-weight:600;color:#fff;font-stretch:108%;line-height:1.2}
+.zinfo h3{font-size:20px;font-weight:600;color:var(--hi);font-stretch:108%;line-height:1.2}
 .zinfo p{font-size:15px;color:var(--txt-2);margin-top:4px}
 .kv{display:grid;grid-template-columns:1fr auto;gap:6px 10px;margin-top:12px;font-size:15px}
 .kv dt{color:var(--txt-2)}
-.kv dd{color:#fff;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.kv dd{color:var(--hi);font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
 .devs{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .devs span{display:inline-flex;align-items:center;gap:5px;padding:4px 9px 4px 6px;border-radius:999px;background:rgba(0,0,0,.25);font-size:13.5px;font-weight:600}
 .devs svg{width:18px;height:18px;color:var(--lime)}
 .meter{margin-top:12px}
 .meter .row{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;color:var(--txt-2)}
-.meter .row b{font-size:22px;color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+.meter .row b{font-size:22px;color:var(--hi);font-weight:600;font-variant-numeric:tabular-nums}
 .meter .tr{position:relative;height:10px;border-radius:6px;background:rgba(0,0,0,.35);margin-top:8px;overflow:hidden}
 .meter .tr .ok{position:absolute;top:0;bottom:0;left:30%;width:30%;background:rgba(181,227,131,.18);border-left:1px dashed rgba(181,227,131,.6);border-right:1px dashed rgba(181,227,131,.6)}
 .meter .tr .v{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,#C8925A,#51ADCA);transition:width .4s}
 .meter small{display:block;margin-top:6px;font-size:13px;color:var(--txt-2)}
 .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.ab{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:0 10px;border-radius:16px;font-weight:600;font-size:16px;background:var(--pn-2);border:1px solid var(--line);color:#fff;transition:background-color .2s,border-color .2s,transform .2s var(--ease)}
+.ab{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:0 10px;border-radius:16px;font-weight:600;font-size:16px;background:var(--pn-2);border:1px solid var(--line);color:var(--hi);transition:background-color .2s,border-color .2s,transform .2s var(--ease)}
 .ab:hover{background:var(--pn-3);border-color:var(--line-2)}
 .ab:active{transform:scale(.97)}
 .ab svg{width:22px;height:22px;flex:none}
@@ -116,7 +117,7 @@ a{color:inherit;text-decoration:none}
 .ab.pri.on{background:#0E3B4A;color:#BFEAF7;border-color:var(--sky)}
 .ab.on{border-color:var(--lime);background:rgba(181,227,131,.14)}
 .ab:disabled{opacity:.45;cursor:default}
-.chk{display:flex;align-items:center;gap:12px;min-height:48px;padding:6px 4px;font-size:15.5px;color:#fff;cursor:pointer}
+.chk{display:flex;align-items:center;gap:12px;min-height:48px;padding:6px 4px;font-size:15.5px;color:var(--hi);cursor:pointer}
 .chk input{appearance:none;-webkit-appearance:none;flex:none;width:44px;height:26px;border-radius:999px;background:rgba(255,255,255,.14);position:relative;cursor:pointer;transition:background-color .25s}
 .chk input::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .3s var(--ease)}
 .chk input:checked{background:var(--lime)}
@@ -126,13 +127,13 @@ a{color:inherit;text-decoration:none}
 
 /* thời tiết */
 .wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
-.wb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:70px;border-radius:14px;background:var(--pn-2);border:1px solid transparent;font-weight:600;font-size:14.5px;color:#fff;transition:background-color .2s,border-color .2s}
+.wb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:70px;border-radius:14px;background:var(--pn-2);border:1px solid transparent;font-weight:600;font-size:14.5px;color:var(--hi);transition:background-color .2s,border-color .2s}
 .wb svg{width:26px;height:26px}
 .wb:hover{background:var(--pn-3);border-color:var(--line-2)}
 .wb[aria-pressed="true"]{background:var(--lime);color:var(--g800)}
 .sl{margin-top:16px}
 .sl .row{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;color:var(--txt-2)}
-.sl .row b{color:#fff;font-weight:600;font-family:var(--mono);font-size:15px}
+.sl .row b{color:var(--hi);font-weight:600;font-family:var(--mono);font-size:15px}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:36px;background:transparent;cursor:pointer;margin-top:2px}
 input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:4px;background:linear-gradient(90deg,var(--tr,#2B3B2F),var(--tr2,var(--lime)))}
 input[type=range]::-moz-range-track{height:6px;border-radius:4px;background:linear-gradient(90deg,var(--tr,#2B3B2F),var(--tr2,var(--lime)))}
@@ -141,7 +142,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 #tod{--tr:#1B2550;--tr2:#1B2550;background:none}
 #tod::-webkit-slider-runnable-track{background:linear-gradient(90deg,#1B2550 0%,#1B2550 18%,#F2A65A 26%,#BFE3F0 40%,#EAF2F4 50%,#BFE3F0 62%,#F29A4A 74%,#3B2C5A 82%,#1B2550 100%)}
 #tod::-moz-range-track{background:linear-gradient(90deg,#1B2550 0%,#1B2550 18%,#F2A65A 26%,#BFE3F0 40%,#EAF2F4 50%,#BFE3F0 62%,#F29A4A 74%,#3B2C5A 82%,#1B2550 100%)}
-.tplay{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:999px;background:var(--pn-2);border:1px solid var(--line);font-size:14px;font-weight:600;color:#fff}
+.tplay{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:999px;background:var(--pn-2);border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--hi)}
 .tplay svg{width:14px;height:14px}
 .tplay[aria-pressed="true"]{background:var(--lime);color:var(--g800)}
 .wind{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;margin-top:12px}
@@ -150,7 +151,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .dial .ar{position:absolute;left:50%;top:50%;width:4px;height:60px;margin:-30px 0 0 -2px;transition:transform .15s}
 .dial .ar::before{content:"";position:absolute;left:-6px;top:0;border:8px solid transparent;border-bottom:14px solid var(--warn);border-top:0}
 .dial .ar::after{content:"";position:absolute;left:1px;top:12px;width:2px;height:40px;background:linear-gradient(var(--warn),transparent)}
-.wind .wl b{display:block;font-size:20px;color:#fff;font-weight:600}
+.wind .wl b{display:block;font-size:20px;color:var(--hi);font-weight:600}
 .wind .wl span{font-size:14px;color:var(--txt-2)}
 .smoke{background:linear-gradient(90deg,rgba(255,107,90,.16),rgba(255,107,90,.04));border:1px solid rgba(255,107,90,.4)}
 .smoke:hover{background:rgba(255,107,90,.24);border-color:var(--bad)}
@@ -163,7 +164,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .g{position:relative;text-align:center}
 .g svg{width:100%;height:auto;display:block;overflow:visible}
 .g .gv{position:absolute;left:0;right:0;bottom:16%;display:flex;flex-direction:column;align-items:center;line-height:1}
-.g .gv b{font-size:30px;font-weight:600;color:#fff;font-variant-numeric:tabular-nums;font-stretch:110%}
+.g .gv b{font-size:30px;font-weight:600;color:var(--hi);font-variant-numeric:tabular-nums;font-stretch:110%}
 .g.c .gv b{font-size:44px}
 .g .gv small{font-family:var(--mono);font-size:12px;color:var(--txt-2);letter-spacing:.06em;margin-top:5px;text-transform:uppercase}
 .g .gl{font-size:14px;font-weight:600;color:var(--txt-2);margin-top:-2px}
@@ -175,7 +176,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .needle{transition:transform .5s var(--ease);transform-origin:50% 50%}
 .cl-foot{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
 .cl-foot div{display:flex;flex-direction:column;align-items:center;line-height:1.15}
-.cl-foot b{font-size:18px;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+.cl-foot b{font-size:18px;font-weight:600;color:var(--hi);font-variant-numeric:tabular-nums}
 .cl-foot span{font-size:12.5px;color:var(--txt-2);font-family:var(--mono);letter-spacing:.04em;text-transform:uppercase}
 
 /* ---------- nhật ký ---------- */
@@ -187,12 +188,12 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .log li.w time,.log li.w b{color:var(--warn)}
 .log li.b time,.log li.b b{color:var(--bad)}
 .log li.s time{color:var(--sky)}
-.log li b{color:#fff;font-weight:600}
+.log li b{color:var(--hi);font-weight:600}
 @keyframes li{from{opacity:0;transform:translateX(-8px)}}
 
 /* ---------- điều khiển góc nhìn ---------- */
 .zoom{position:fixed;z-index:9;right:calc(var(--pw) + 28px);bottom:16px;display:flex;flex-direction:column;gap:6px;padding:6px;border-radius:22px}
-.zoom button{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--pn-2);color:#fff;transition:background-color .2s}
+.zoom button{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--pn-2);color:var(--hi);transition:background-color .2s}
 .zoom button:hover{background:var(--pn-3)}
 .zoom button[aria-pressed="true"]{background:var(--lime);color:var(--g800)}
 .zoom svg{width:24px;height:24px}
@@ -207,14 +208,14 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .zt b{font-size:19px;font-weight:700;font-stretch:110%}
 .zt span{font-size:10.5px;font-weight:600;letter-spacing:.05em;opacity:.8}
 .zt::after{content:"";position:absolute;left:50%;bottom:-6px;margin-left:-6px;border:6px solid transparent;border-bottom:0;border-top-color:inherit;border-top-color:#B5E383}
-.zt.on{background:#fff}.zt.on::after{border-top-color:#fff}
+.zt.on{background:#fff}.zt.on::after{border-top-color:var(--hi)}
 .zt.bare{background:rgba(245,228,161,.92)}.zt.bare::after{border-top-color:rgba(245,228,161,.92)}
 .dp{position:absolute;left:0;top:0;display:flex;align-items:center;gap:5px;pointer-events:auto;cursor:pointer;will-change:transform;transition:opacity .3s}
 .dp .gem{width:30px;height:30px;display:grid;place-items:center;background:var(--g800);border:2px solid var(--c,var(--lime));border-radius:8px;transform:rotate(45deg);box-shadow:0 0 0 4px rgba(17,38,21,.25),0 4px 14px rgba(0,0,0,.45);transition:transform .25s var(--ease),background-color .25s}
 .dp .gem svg{width:17px;height:17px;color:var(--c,var(--lime));transform:rotate(-45deg)}
 .dp:hover .gem,.dp.on .gem{transform:rotate(45deg) scale(1.18);background:var(--c,var(--lime))}
 .dp:hover .gem svg,.dp.on .gem svg{color:var(--g800)}
-.dp .vl{font-family:var(--mono);font-size:12.5px;font-weight:600;color:#fff;background:rgba(7,17,10,.82);padding:3px 7px;border-radius:7px;white-space:nowrap;border:1px solid rgba(255,255,255,.1)}
+.dp .vl{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--hi);background:rgba(7,17,10,.82);padding:3px 7px;border-radius:7px;white-space:nowrap;border:1px solid rgba(255,255,255,.1)}
 .dp.cam .vl{display:none}
 .dp.cam .gem{width:24px;height:24px;border-radius:6px}.dp.cam .gem svg{width:14px;height:14px}
 .dp.alarm .gem{--c:var(--bad);animation:al 1s ease-in-out infinite}
@@ -224,7 +225,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .hide-pins .dp{opacity:0;pointer-events:none}
 .hide-pins .dp.on,.hide-pins .dp.alarm,.hide-pins .dp.busy{opacity:1;pointer-events:auto}
 .hide-zt .zt{opacity:0;pointer-events:none}
-.fx{position:absolute;left:0;top:0;font-family:var(--mono);font-weight:700;font-size:15px;color:#fff;background:rgba(81,173,202,.92);padding:4px 9px;border-radius:8px;white-space:nowrap;animation:fx 2.2s var(--ease) forwards}
+.fx{position:absolute;left:0;top:0;font-family:var(--mono);font-weight:700;font-size:15px;color:var(--hi);background:rgba(81,173,202,.92);padding:4px 9px;border-radius:8px;white-space:nowrap;animation:fx 2.2s var(--ease) forwards}
 .fx.lime{background:rgba(181,227,131,.95);color:#12301A}
 @keyframes fx{0%{opacity:0;translate:0 10px}15%{opacity:1;translate:0 0}75%{opacity:1}100%{opacity:0;translate:0 -36px}}
 
@@ -238,7 +239,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .ih{display:flex;align-items:center;gap:12px;padding:14px 14px 12px 16px}
 .ih .gem{flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:10px;transform:rotate(45deg);background:var(--c,var(--lime))}
 .ih .gem svg{width:22px;height:22px;color:var(--g800);transform:rotate(-45deg)}
-.ih h3{font-size:19px;font-weight:600;color:#fff;line-height:1.2}
+.ih h3{font-size:19px;font-weight:600;color:var(--hi);line-height:1.2}
 .ih p{font-family:var(--mono);font-size:12.5px;color:var(--txt-2);letter-spacing:.05em}
 .ih .x{margin-left:auto;flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--pn-2)}
 .ih .x:hover{background:var(--pn-3)}
@@ -247,32 +248,32 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .feed{position:relative;height:232px;border-radius:0;overflow:hidden;outline:1px solid var(--line-2);background:transparent;margin-bottom:0}
 .feed+.pan{padding-top:12px}
 .feed::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px);pointer-events:none}
-.feed .tl,.feed .tr,.feed .bl,.feed .br{position:absolute;font-family:var(--mono);font-size:12px;font-weight:600;color:#fff;text-shadow:0 1px 3px #000;letter-spacing:.05em}
+.feed .tl,.feed .tr,.feed .bl,.feed .br{position:absolute;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--hi);text-shadow:0 1px 3px #000;letter-spacing:.05em}
 .feed .tl{left:10px;top:8px}.feed .tr{right:10px;top:8px;display:flex;align-items:center;gap:6px}.feed .bl{left:10px;bottom:8px}.feed .br{right:10px;bottom:8px}
 .feed .tr i{width:9px;height:9px;border-radius:50%;background:#ff3b30;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .feed .cross{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border:1.5px solid rgba(255,255,255,.55);border-radius:4px}
 .feed .cross::before,.feed .cross::after{content:"";position:absolute;background:rgba(255,255,255,.55)}
 .feed .cross::before{left:50%;top:-10px;bottom:-10px;width:1.5px}.feed .cross::after{top:50%;left:-10px;right:-10px;height:1.5px}
-.feed .ai{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:6px 10px;border:2px solid var(--bad);color:#fff;background:rgba(255,107,90,.25);font-family:var(--mono);font-size:12px;font-weight:700;display:none}
+.feed .ai{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:6px 10px;border:2px solid var(--bad);color:var(--hi);background:rgba(255,107,90,.25);font-family:var(--mono);font-size:12px;font-weight:700;display:none}
 .feed.smk .ai{display:block}
 .rd{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .rd div{padding:10px 12px;border-radius:12px;background:var(--pn-2);display:flex;flex-direction:column;gap:2px}
 .rd span{font-size:13.5px;color:var(--txt-2)}
-.rd b{font-size:21px;font-weight:600;color:#fff;font-variant-numeric:tabular-nums;line-height:1.15}
+.rd b{font-size:21px;font-weight:600;color:var(--hi);font-variant-numeric:tabular-nums;line-height:1.15}
 .rd b small{font-size:13px;color:var(--txt-2);font-weight:500;margin-left:3px}
 .rd div.wide{grid-column:1/-1}
 .rd div.up b{color:var(--lime)}.rd div.dn b{color:var(--warn)}
 .spark{width:100%;height:46px;display:block;margin-top:8px}
 .imeta{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-family:var(--mono);font-size:12.5px;color:var(--txt-2)}
-.imeta b{color:#fff;font-weight:600}
+.imeta b{color:var(--hi);font-weight:600}
 .iacts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
 .iacts .ab{min-height:52px;font-size:15.5px}
 .pan{display:flex;align-items:center;gap:8px;margin-top:4px}
 .pan input{flex:1}
 
 /* ---------- cảnh báo ---------- */
-.alert{position:fixed;z-index:15;left:50%;top:calc(var(--top) + 84px);transform:translate(-50%,-20px);display:flex;align-items:center;gap:14px;padding:12px 12px 12px 18px;border-radius:18px;background:rgba(58,12,8,.92);border:1px solid var(--bad);color:#fff;opacity:0;visibility:hidden;transition:opacity .35s,transform .45s var(--ease),visibility .35s;max-width:min(620px,calc(100vw - 32px))}
+.alert{position:fixed;z-index:15;left:50%;top:calc(var(--top) + 84px);transform:translate(-50%,-20px);display:flex;align-items:center;gap:14px;padding:12px 12px 12px 18px;border-radius:18px;background:rgba(58,12,8,.92);border:1px solid var(--bad);color:var(--hi);opacity:0;visibility:hidden;transition:opacity .35s,transform .45s var(--ease),visibility .35s;max-width:min(620px,calc(100vw - 32px))}
 .alert.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .alert .ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--bad);color:#2A0702;animation:al2 1s ease-in-out infinite}
 @keyframes al2{50%{box-shadow:0 0 0 8px rgba(255,107,90,.25)}}
@@ -280,13 +281,13 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .alert b{display:block;font-size:16.5px}
 .alert span{font-size:14.5px;color:#FFD2CB}
 .alert button{flex:none;min-height:48px;padding:0 16px;border-radius:14px;background:#fff;color:#3A0C08;font-weight:700;font-size:15px}
-.alert .alx{width:48px;padding:0;display:grid;place-items:center;background:rgba(255,255,255,.12);color:#fff}
+.alert .alx{width:48px;padding:0;display:grid;place-items:center;background:rgba(255,255,255,.12);color:var(--hi)}
 .alert .alx svg{width:18px;height:18px}
 .insp.open~.alert{left:calc(50% + 230px)}
 .alert.mini{max-width:none;padding:8px;gap:8px}.alert.mini>div:not(.ic),.alert.mini #alB{display:none}
 
 /* ---------- gợi ý + màn tải ---------- */
-.hint{position:fixed;z-index:8;left:50%;top:calc(var(--top) + 84px);transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;background:rgba(7,17,10,.72);color:#fff;font-size:15px;transition:opacity .6s;pointer-events:none;white-space:nowrap}
+.hint{position:fixed;z-index:8;left:50%;top:calc(var(--top) + 84px);transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;background:rgba(7,17,10,.72);color:var(--hi);font-size:15px;transition:opacity .6s;pointer-events:none;white-space:nowrap}
 .hint svg{width:20px;height:20px;color:var(--lime)}
 .hint.off{opacity:0}
 .loader{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#0B160D;color:var(--txt);transition:opacity .8s,visibility .8s}
@@ -303,7 +304,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .tabs{display:none}
 .simtag{display:none}
 .devbar{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-bottom:8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-.dc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:50px;min-width:0;padding:4px 2px;border-radius:12px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 16%,transparent);font-size:12.5px;font-weight:600;line-height:1.1;color:#fff;transition:background-color .2s,border-color .2s,color .2s,opacity .2s}
+.dc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:50px;min-width:0;padding:4px 2px;border-radius:12px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 16%,transparent);font-size:12.5px;font-weight:600;line-height:1.1;color:var(--hi);transition:background-color .2s,border-color .2s,color .2s,opacity .2s}
 .dc span{display:flex;align-items:center;gap:5px}
 .dc svg{width:18px;height:18px;color:var(--c)}
 .dc b{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--c)}
@@ -313,7 +314,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .dp.off{display:none!important}
 .rot{display:none;position:fixed;inset:0;z-index:70;place-items:center;padding:28px;background:#0B160D;text-align:center;touch-action:none}
 .rot-in{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:320px}
-.rot b{font-size:24px;font-weight:600;color:#fff;font-stretch:108%}
+.rot b{font-size:24px;font-weight:600;color:var(--hi);font-stretch:108%}
 .rot p{font-size:16px;color:var(--txt-2)}
 .rot-ph{position:relative;width:64px;height:112px;margin-bottom:14px;border:3px solid var(--lime);border-radius:14px;animation:rotph 2.6s var(--ease) infinite}
 .rot-ph i{position:absolute;left:50%;bottom:6px;width:18px;height:3px;margin-left:-9px;border-radius:2px;background:var(--lime)}
@@ -342,7 +343,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
   .stat{display:none}
   .mstrip{position:fixed;z-index:9;left:10px;right:10px;top:calc(var(--top) + 62px);display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px;border-radius:18px}
   .mstrip div{display:flex;flex-direction:column;align-items:center;line-height:1.15;padding:2px 0}
-  .mstrip b{font-size:18px;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+  .mstrip b{font-size:18px;font-weight:600;color:var(--hi);font-variant-numeric:tabular-nums}
   .mstrip span{font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--txt-2);text-transform:uppercase}
   .mstrip div.c b{color:var(--lime)}
   .simtag{display:inline-flex;align-items:center;gap:5px;margin-top:1px;font-style:normal;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
@@ -355,7 +356,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
   .log{height:min(40svh,320px)}
   body[data-tab="zone"] .left,body[data-tab="env"] .right,body[data-tab="log"] .log{display:flex}
   .hide-m{display:none!important}
-  .tabs{position:fixed;z-index:11;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:5px;border-radius:20px;background:var(--pn);border:1px solid var(--line)}
+  .tabs{position:fixed;z-index:11;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;padding:5px;border-radius:20px;background:var(--pn);border:1px solid var(--line)}
   .tabs button{min-height:52px;border-radius:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;font-weight:600;color:var(--txt-2)}
   .tabs button svg{width:22px;height:22px}
   .tabs button[aria-selected="true"]{background:var(--lime);color:var(--g800)}
@@ -371,7 +372,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
   .insp.cam .ib{background:linear-gradient(var(--pn),var(--pn)) left top/16px 200px no-repeat,linear-gradient(var(--pn),var(--pn)) right top/16px 200px no-repeat,linear-gradient(var(--pn),var(--pn)) left 0 top 200px/100% calc(100% - 200px) no-repeat}
   .alert{top:calc(var(--top) + 132px);bottom:auto}
   .insp.open~.alert{left:50%;top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 84px)}
-  .hint{top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 146px);font-size:14px;white-space:normal;width:max-content;max-width:calc(100vw - 32px);text-align:center}
+  .hint{top:calc(var(--top) + 60px);bottom:auto;font-size:14px;white-space:normal;width:max-content;max-width:calc(100vw - 32px);text-align:center}
   .zt{padding:4px 8px 5px}.zt b{font-size:16px}.zt span{display:none}
   .dp .gem{width:24px;height:24px}.dp .gem svg{width:14px;height:14px}
   .dp .vl{font-size:11px;padding:2px 5px}
@@ -379,7 +380,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 @media (min-width:1024px) and (max-width:1200px){.devbar{grid-template-columns:repeat(3,1fr)}.crumb b{white-space:nowrap}.links .lk.vm .l{display:none}.g .gv{top:26px;bottom:auto}.g.c .gv{top:32px}.g .gv b{font-size:18px}.cluster .g.c .gv b{font-size:23px}.g .gv small{display:none}.g .gl{font-size:11.5px;line-height:1.15;margin-top:6px}}
 /* ---------- điện thoại xoay ngang ---------- */
 @media (max-width:1023px) and (orientation:landscape){
-  :root{--top:calc(env(safe-area-inset-top,0px) + 8px);--sl:max(10px,env(safe-area-inset-left,0px));--sr:max(10px,env(safe-area-inset-right,0px));--sb:calc(env(safe-area-inset-bottom,0px) + 8px);--ty:calc(var(--top) + 52px)}
+  :root{--top:calc(env(safe-area-inset-top,0px) + 8px);--sl:max(10px,env(safe-area-inset-left,0px));--sr:max(10px,env(safe-area-inset-right,0px));--sb:calc(env(safe-area-inset-bottom,0px) + 8px);--ty:calc(var(--top) + 68px)}
   .top{left:var(--sl);right:var(--sr)}
   .bar{min-height:44px;padding:3px 14px 3px 5px;gap:8px}
   .brand svg.mk{width:34px;height:34px}
@@ -387,8 +388,9 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
   .links .lk.vm{width:44px;min-height:44px;padding:0;justify-content:center}
   .mstrip{left:auto;right:calc(var(--sr) + 52px);top:var(--top);height:44px;display:flex;align-items:center;gap:14px;padding:3px 12px;border-radius:14px}
   .mstrip div{padding:0}.mstrip b{font-size:15px}.mstrip span{font-size:9.5px}
-  .tabs{left:var(--sl);right:auto;top:var(--ty);bottom:var(--sb);width:60px;grid-template-columns:1fr;grid-auto-rows:1fr;padding:4px;border-radius:18px}
-  .tabs button{min-height:0;border-radius:13px;font-size:10.5px;line-height:1.1}
+  .tabs{left:var(--sl);right:auto;top:var(--ty);bottom:auto;width:60px;grid-auto-flow:row;grid-template-columns:1fr;grid-auto-rows:auto;gap:2px;padding:4px;border-radius:18px;box-shadow:0 8px 24px -14px rgba(15,42,23,.5)}
+  .tabs button{min-height:54px;border-radius:13px;font-size:10.5px;line-height:1.1;transition:background-color .2s,color .2s}
+  .tabs button:not([aria-selected="true"]):hover{background:var(--pn-2)}
   .tabs button svg{width:20px;height:20px}
   .left,.right,.log{left:calc(var(--sl) + 68px);right:auto;top:var(--ty);bottom:var(--sb);width:min(340px,calc(100vw - var(--sl) - 136px));max-height:none;height:auto;border-radius:18px}
   .left>.scroll,.right>.scroll{flex:1;min-height:0}
@@ -417,6 +419,388 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 }
 @media (min-width:1024px) and (max-height:900px){.log{height:150px}.left{max-height:calc(100svh - var(--top) - 76px - 16px - 166px)}.cluster .cl-foot{display:none}.g.c .gv b{font-size:38px}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* ---------- gọn chữ: bớt mono, bớt in đậm, bớt khung trang trí ---------- */
+:root{--mono:var(--font)}
+.k{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--txt-2)}
+.k::before{display:none}
+.k.s,.k.w{color:var(--txt-2)}
+.hud{--c:rgba(181,227,131,.35)}
+.crumb span{letter-spacing:0;text-transform:none;font-size:13px;color:var(--txt-2)}
+.stat{letter-spacing:0;font-variant-numeric:tabular-nums}
+.stat b,.lk,.zb,.ab,.wb,.tplay,.dc,.dc b,.devs span,.kv dd,.dp .vl,.meter .row b,.sl .row b,.wind .wl b{font-weight:500}
+.zt b{font-weight:600}
+.zt span{letter-spacing:0;font-size:11.5px;font-weight:500}
+.dp .vl{font-variant-numeric:tabular-nums}
+.sim{letter-spacing:0;text-transform:none;font-size:13.5px;color:var(--txt-2)}
+
+/* ---------- chế độ Trực tiếp ---------- */
+body:not(.live) .live-only{display:none!important}
+body.live .sim-only{display:none!important}
+.modes{display:flex;gap:2px;padding:3px;margin-left:2px;border-radius:999px;background:var(--pn-2);flex:none}
+.modes[hidden]{display:none}
+.modes button{min-height:40px;padding:0 14px;border-radius:999px;font-size:14.5px;font-weight:500;color:var(--txt-2);white-space:nowrap;transition:background-color .2s,color .2s}
+.modes button:hover{color:var(--hi)}
+.modes button[aria-pressed="true"]{background:var(--lime);color:var(--g800)}
+.stat .live.stale{color:#E8B04E}
+.stat .live.stale i{background:var(--warn);animation:none}
+.mbar{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:4px;align-items:center;margin-bottom:8px}
+.mb{min-height:40px;border-radius:10px;background:var(--pn-2);font-size:14px;font-weight:500;color:var(--txt-2);transition:background-color .2s,color .2s}
+.mb:hover{color:var(--hi);background:var(--pn-3)}
+.mb[aria-pressed="true"]{background:rgba(181,227,131,.18);color:var(--hi);box-shadow:inset 0 0 0 1px var(--line-2)}
+.lg{display:flex;align-items:center;gap:6px;padding-left:8px;font-size:12.5px;color:var(--txt-2);white-space:nowrap}
+.lg i{width:44px;height:6px;border-radius:3px;background:linear-gradient(90deg,#D98C47,#9ED159,#40A6D9)}
+.dc:disabled{opacity:.45;cursor:default}
+body.live .g .band{display:none}
+.dp .vl.red{border-color:var(--bad);color:#FFD2CB}
+.dp .vl.yellow{border-color:var(--warn);color:#FFE3B0}
+.atl{display:grid;gap:4px}
+.at{display:flex;align-items:flex-start;gap:10px;width:100%;padding:9px 10px;border-radius:12px;background:var(--pn-2);text-align:left;transition:background-color .2s}
+.at:hover{background:var(--pn-3)}
+.at i{flex:none;width:8px;height:8px;margin-top:7px;border-radius:50%;background:var(--txt-2)}
+.at.red i{background:var(--bad)}.at.warning i,.at.yellow i{background:var(--warn)}
+.at b{display:block;font-size:14.5px;font-weight:500;color:var(--hi);line-height:1.3}
+.at small{display:block;font-size:13px;color:var(--txt-2);margin-top:1px}
+#iBody .rd .red b{color:#FFB3A8}#iBody .rd .yellow b{color:#FFD58A}
+#iBody .rd [data-m2]{cursor:pointer}
+.note.cap{margin-top:2px;font-size:12.5px}.note.warn{color:#FFD58A}
+@media (max-width:1023px){.modes button{min-height:36px;padding:0 10px;font-size:13px}.lg{display:none}.mbar{grid-template-columns:repeat(4,1fr)}.mb{min-height:36px;font-size:13px}}
+
+.crumb b,.lk{white-space:nowrap}
+.gv small{text-transform:none}
+body.live .crumb span{display:none}
+@media (max-width:1680px){body.live .links{display:none}body.live .stat{margin-left:auto}}
+body.live .dc{flex-direction:row;gap:5px;min-height:36px;font-size:13px}
+body.live .dc svg{display:none}
+body.live .zt{background:var(--zc,#C9CFC2)}
+body.live .zt::after{border-top-color:var(--zc,#C9CFC2)}
+body.live .zt.bare{background:rgba(245,228,161,.92)}
+body.live .zt.bare::after{border-top-color:rgba(245,228,161,.92)}
+body.live .zt.on{box-shadow:0 0 0 2px #fff,0 6px 18px -6px rgba(0,0,0,.45)}
+body.live .devbar{margin-bottom:4px;padding-bottom:8px}
+@media (max-width:1023px){body.live .dc{min-height:32px;font-size:12px}body.live .hint{display:none}.mb{background:var(--pn)}.mb[aria-pressed="true"]{background:#21402A}.mbar{margin-bottom:4px}}
+
+/* ================= GIAO DIỆN SÁNG THEO WEBSITE FARMBLOCK ================= */
+:root{--pn:rgba(255,255,255,.96);--pn-2:#F2F8EA;--pn-3:#E4EFD6;--line:rgba(15,42,23,.09);--line-2:rgba(15,42,23,.2);--txt:#0F2A17;--txt-2:#3D5845;--hi:#0F2A17;--pw:272px;--warn:#A86A00;--bad:#BF3B28}
+b,strong{font-weight:500}
+.top{--pn:rgba(17,38,21,.93);--pn-2:rgba(255,255,255,.08);--line:rgba(255,255,255,.1);--line-2:rgba(255,255,255,.22);--txt:#EEF6E6;--txt-2:#C9DDBF;--hi:#fff}
+.alert,.feed,.hint,.loader,.rot,.nogl{--hi:#fff}
+.alert{--bad:#FF6B5A;--txt-2:#FFD2CB}
+.pl{border:0;border-radius:20px;box-shadow:0 12px 32px -18px rgba(15,42,23,.45)}
+.hud{background-image:none}
+.k{font-size:13.5px;font-weight:500;color:var(--txt)}
+.k.s,.k.w{color:var(--txt)}
+.sec{padding:10px 14px 14px;border-top:1px solid var(--line)}
+.sec>.k{margin-bottom:8px}
+/* thanh trên giống nav của website */
+.bar{min-height:52px;padding:6px 10px 6px 8px;gap:12px}
+.brand svg.mk{width:34px;height:34px}.brand .wm{height:13px}
+.crumb{padding-left:12px}.crumb b{font-size:15px;font-weight:500;font-stretch:100%}
+.crumb span{display:none}
+.lk{min-height:44px;padding:0 16px;font-size:14.5px;font-weight:500}.lk svg{width:15px;height:15px}
+.lk.vm{color:var(--g800)}
+.stat{min-height:44px;padding:0 16px;gap:12px;font-size:13px}
+.stat b{font-size:13.5px;font-weight:500}
+.stat .live{font-weight:500}.stat .sp{height:16px}
+.modes button{min-height:36px;padding:0 13px;font-size:13.5px}
+.modes{background:rgba(255,255,255,.08)}
+.modes button{color:#C9DDBF}.modes button:hover{color:#fff}
+/* tiêu đề box + mũi tên */
+.pt{display:flex;align-items:center;gap:6px;padding:8px 8px 8px 14px;min-height:42px}
+.pt .k{flex:1}
+.pt .x{display:none}
+.chev{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:var(--txt-2);transition:background-color .2s,color .2s}
+.chev:hover{background:var(--pn-2);color:var(--txt)}
+.chev svg{width:16px;height:16px;transition:transform .3s var(--ease)}
+.pl.cl .chev svg{transform:rotate(180deg)}
+.pl.cl .bb{display:none!important}
+/* cột trái, phải, nhật ký */
+.left,.right{top:calc(var(--top) + 68px)}
+.left{max-height:calc(100svh - var(--top) - 68px - 16px - 150px)}
+.right{max-height:calc(100svh - var(--top) - 68px - 16px)}
+body:has(.log.cl) .left{max-height:calc(100svh - var(--top) - 68px - 16px - 58px)}
+.zgrid{gap:4px}
+.zb{min-height:34px;border-radius:999px;background:var(--pn-2);font-size:13.5px;font-weight:400}
+.zb:hover{background:var(--pn-3);border-color:transparent}
+.zb[aria-pressed="true"],.wb[aria-pressed="true"],.tplay[aria-pressed="true"]{background:var(--g800);color:#fff}
+.zb.all svg{width:15px;height:15px}
+.zinfo{margin-top:0;padding:0;background:none;border-radius:0}
+.zinfo h3{font-size:15px;font-weight:500;font-stretch:100%}
+.zinfo p{font-size:13px;margin-top:2px}
+.kv{margin-top:8px;gap:5px 10px;font-size:13px}
+.kv dd{font-weight:400}
+.devs span{font-size:12.5px;font-weight:400;background:var(--pn-2);padding:3px 8px 3px 6px}.devs svg{width:14px;height:14px;color:var(--g500)}
+.meter .row{font-size:13px}.meter .row b{font-size:15px}.meter .tr{height:6px;background:var(--pn-3)}.meter .tr .v{background:var(--g500)}.meter small{font-size:12px}
+.at{padding:7px 9px;border-radius:10px;gap:8px}
+.at i{width:7px;height:7px;margin-top:6px}
+.at b{font-size:13px;font-weight:400}.at small{font-size:12px}
+.atl{gap:3px}
+.wgrid{gap:4px}
+.wb{min-height:50px;font-size:12.5px;font-weight:400;border-radius:12px}.wb svg{width:18px;height:18px}
+.wb:hover{background:var(--pn-3);border-color:transparent}
+.sl{margin-top:10px}.sl .row{font-size:13px}.sl .row b{font-size:13px;font-weight:500}
+input[type=range]{height:26px}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--pn-3)}
+input[type=range]::-moz-range-track{height:4px;background:var(--pn-3)}
+#tod::-webkit-slider-runnable-track{background:var(--pn-3)}
+#tod::-moz-range-track{background:var(--pn-3)}
+input[type=range]::-webkit-slider-thumb{width:16px;height:16px;margin-top:-6px;border:3px solid var(--g500);box-shadow:none}
+.tplay{min-height:30px;font-size:12.5px;font-weight:400;padding:0 10px;background:var(--pn-2);border:0}
+.tplay svg{width:11px;height:11px}
+.wind{grid-template-columns:56px 1fr;gap:10px;margin-top:8px}
+.dial{width:56px;height:56px;background:var(--pn-2);border-color:var(--line)}
+.dial span{font-size:9.5px}.dial .ar{height:40px;margin:-20px 0 0 -2px}
+.dial .ar::before{left:-4px;border-width:6px;border-bottom:10px solid var(--g500);border-top:0}.dial .ar::after{top:8px;height:26px;background:var(--g500);opacity:.4}
+.wind .wl b{font-size:14px}.wind .wl span{font-size:12px}
+.ab{min-height:38px;border-radius:999px;font-size:13.5px;font-weight:500;background:var(--pn-2);border:0}
+.ab:hover{background:var(--pn-3)}.ab svg{width:16px;height:16px}
+.smoke,.smoke:hover{background:var(--pn-2);border:0}.smoke:hover{background:var(--pn-3)}.smoke.on{background:var(--g800);color:#fff}
+.note{font-size:12.5px;margin-top:6px;line-height:1.4}
+.note.warn{color:#8A5A00}
+.togs{grid-template-columns:1fr 1fr;gap:0 8px}
+.chk{min-height:32px;padding:2px 0;gap:8px;font-size:13px}
+.chk input{width:30px;height:18px;background:var(--pn-3)}
+.chk input::after{left:2px;top:2px;width:14px;height:14px}
+.chk input:checked{background:var(--g500)}
+.chk input:checked::after{transform:translateX(12px);background:#fff}
+.sim{font-size:12.5px;line-height:1.4}
+.log{height:auto;max-height:142px;padding:0}
+.log ol{font-size:12.5px;padding:0 12px 10px 14px;line-height:1.4;min-height:0}
+.log li{border:0;padding:2px 0;color:var(--txt-2)}.log li b{font-weight:500}
+.log li time,.log li.s time{color:var(--g500);margin-right:5px}
+.log li.w time,.log li.w b,.log li.b time,.log li.b b{color:var(--bad)}
+/* điều khiển góc nhìn */
+.zoom{right:calc(var(--pw) + 28px);padding:4px;gap:2px;border-radius:16px;align-items:center}
+.zb2{display:flex;flex-direction:column;gap:2px}
+.zoom button:not(.chev){width:34px;height:34px;border-radius:10px;background:none}
+.zoom button:not(.chev):hover{background:var(--pn-2)}
+.zoom button[aria-pressed="true"]:not(.chev){background:var(--g800);color:#fff}
+.zoom svg{width:17px;height:17px}.zoom .chev svg{width:15px;height:15px}
+.zoom .cmp{width:34px;height:34px;background:none}.zoom .cmp i{inset:3px;border-color:var(--line)}.zoom .cmp b{font-size:9px;top:0}.zoom .cmp .nd{width:2px;height:20px;background:linear-gradient(var(--bad) 50%,var(--line-2) 50%)}
+/* ghim và nhãn khu */
+.dp{gap:3px}
+.dp .gem{width:22px;height:22px;border:0;border-radius:50%;background:#fff;transform:none;box-shadow:0 2px 8px rgba(15,42,23,.3)}
+.dp .gem svg{width:13px;height:13px;color:var(--g500);transform:none}
+.dp.water .gem svg{color:#2E86A3}.dp.weather .gem svg{color:#8A6D10}.dp.iot .gem svg{color:#2F8F83}.dp.house .gem svg{color:var(--txt-2)}
+.dp:hover .gem,.dp.on .gem{transform:scale(1.15);background:var(--g800)}
+.dp:hover .gem svg,.dp.on .gem svg{color:#fff}
+.dp.cam .gem{width:18px;height:18px;border-radius:50%}.dp.cam .gem svg{width:11px;height:11px}
+.dp .vl{font-size:12px;font-weight:500;color:var(--txt);background:#fff;padding:2px 7px;border:0;border-radius:999px;box-shadow:0 2px 8px rgba(15,42,23,.25)}
+.dp .vl.red{color:#B42318;border:0;box-shadow:0 0 0 1.5px #D9574A}.dp .vl.yellow{color:#8A5A00;border:0;box-shadow:0 0 0 1.5px #D9A441}
+.dp.alarm .gem{background:#BF3B28}.dp.alarm .gem svg{color:#fff}
+.dp.busy .gem::after{inset:-5px;border:1.5px solid var(--g500);border-radius:50%}
+.zt{flex-direction:row;align-items:center;gap:5px;padding:3px 9px 3px 8px;border-radius:999px;background:rgba(17,38,21,.86);color:#fff;box-shadow:none;line-height:1.2}
+.zt::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--zc,#B5E383)}
+.zt::after{display:none}
+.zt b{font-size:13px;font-weight:500;font-stretch:100%}
+.zt span{font-size:12px;font-weight:400;opacity:.85}.zt span:empty{display:none}
+.zt.on{background:#fff;color:var(--txt)}
+.zt.bare,body.live .zt.bare{background:rgba(255,255,255,.75);color:var(--txt-2)}.zt.bare::before{display:none}.zt.bare b{font-weight:400;font-size:12px}
+body.live .zt{background:rgba(17,38,21,.86)}body.live .zt.on{background:#fff;box-shadow:none}
+.fx{font-weight:500;font-size:13px;background:var(--g800)}.fx.lime{background:var(--g800);color:#fff}
+/* hộp giữa */
+.cluster{width:min(620px,calc(100vw - 2*var(--pw) - 120px));padding:0 0 10px;border-radius:20px;left:50%}
+.bh{display:flex;align-items:center;gap:10px;min-height:40px;padding:6px 8px 4px 14px}
+.bh .k{white-space:nowrap}
+.cat{flex:1;min-width:0;font-size:12.5px;color:var(--txt-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lg{padding:0;font-size:12px}.lg i{width:36px;height:4px;border-radius:2px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:0 10px}
+.tl{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:0;padding:8px 10px 6px;border-radius:12px;background:var(--pn-2);text-align:left;color:var(--txt);transition:background-color .2s,color .2s}
+.tl:hover{background:var(--pn-3)}
+.tl[aria-pressed="true"]{background:var(--g800);color:#fff}
+.tn{font-size:12px;line-height:1.2;opacity:.8;white-space:nowrap}
+.tv{display:flex;align-items:baseline;gap:3px}
+.tv b{font-size:22px;font-weight:500;line-height:1.15;font-variant-numeric:tabular-nums;font-stretch:100%}
+.tv small{font-size:11.5px;opacity:.75}
+.ts{width:100%;height:18px;margin-top:2px;display:block;color:var(--g500);overflow:visible}
+.tl[aria-pressed="true"] .ts{color:var(--lime)}
+.ts:empty{display:none}
+.subs{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:4px 12px;padding:8px 14px 8px}
+.subs div{min-width:0}
+.subs dt{font-size:12px;color:var(--txt-2);white-space:nowrap}
+.subs dd{font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.devbar{display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:8px 10px 0;border-top:1px solid var(--line)}
+.dc,body.live .dc{flex:1 1 auto;flex-direction:row;gap:4px;min-height:26px;padding:0 8px;border:0;border-radius:999px;background:var(--pn-2);font-size:12px;font-weight:400;color:var(--txt);white-space:nowrap}
+.dc:hover{background:var(--pn-3)}
+.dc b{font-size:12px;font-weight:500;color:var(--c)}
+.dc[aria-pressed="false"]{background:none;color:var(--txt-2);box-shadow:inset 0 0 0 1px var(--line)}
+.dc[aria-pressed="false"] b{color:var(--txt-2);opacity:.6}
+/* thẻ thiết bị */
+.insp{left:calc(var(--pw) + 28px);top:calc(var(--top) + 64px);width:300px;max-height:calc(100svh - var(--top) - 64px - 260px)}
+.ih{padding:8px 8px 8px 12px;gap:8px}
+.ih .gem{width:30px;height:30px;border-radius:50%;background:var(--pn-2);transform:none}.ih .gem svg{width:16px;height:16px;color:var(--g500);transform:none}
+.ih h3{font-size:14.5px;font-weight:500}.ih>div:nth-child(2){flex:1;min-width:0}.ih p{font-size:12.5px;letter-spacing:0}
+.ih .x{margin-left:0;width:28px;height:28px;border-radius:50%;background:none}.ih .x:hover{background:var(--pn-2)}.ih .x svg{width:14px;height:14px}
+.ib{padding:0 12px 12px}
+.rd{gap:4px}.rd div{padding:7px 10px;border-radius:10px}
+.rd span{font-size:12px}.rd b{font-size:16px;font-weight:500}.rd b small{font-size:11.5px;font-weight:400}
+#iBody .rd .red b{color:#B42318}#iBody .rd .yellow b{color:#8A5A00}
+#iBody .rd [data-m2]:hover{background:var(--pn-3)}
+.spark{height:34px;margin-top:6px}
+.imeta{font-size:12px;margin-top:6px}.imeta b{font-weight:500}
+.iacts{margin-top:8px}.iacts .ab{min-height:36px;font-size:13.5px}
+.feed{height:160px;outline:0;border-radius:10px}.feed::before{display:none}
+.insp.cam .ih{border-radius:20px 20px 0 0}.insp.cam .ib{background:linear-gradient(var(--pn),var(--pn)) left top/12px 160px no-repeat,linear-gradient(var(--pn),var(--pn)) right top/12px 160px no-repeat,linear-gradient(var(--pn),var(--pn)) left 0 top 160px/100% calc(100% - 160px) no-repeat;border-radius:0 0 20px 20px}
+.feed .tl{all:unset;position:absolute;left:10px;top:8px;font-size:12px;color:#fff;text-shadow:0 1px 3px #000}
+.hint{font-size:13px;padding:7px 14px;background:rgba(17,38,21,.8)}@media (min-width:1024px){.hint{top:calc(var(--top) + 64px)}}.hint svg{width:16px;height:16px}
+@media (min-width:1024px) and (max-width:1320px){:root{--pw:248px}.subs{grid-template-columns:repeat(3,auto)}.tv b{font-size:19px}.cluster{left:calc(50% - 20px)}}
+@media (max-height:760px) and (min-width:1024px){.ts,.subs{display:none}.devbar{border:0;padding-top:6px}}
+.zoom .chev{background:none}
+.modes button[aria-pressed="true"],.modes button[aria-pressed="true"]:hover{color:var(--g800)}
+.insp.open~.hint{display:none}
+/* điện thoại */
+@media (max-width:1023px){
+  .pt .chev{display:none}
+  .pt .x{display:grid;width:32px;height:32px;border-radius:50%;background:var(--pn-2)}
+  .pt{padding:6px 8px 6px 14px}
+  .cluster{left:10px;right:70px;width:auto;padding:0;background:var(--pn);box-shadow:0 8px 24px -14px rgba(15,42,23,.5);pointer-events:auto;transform:none;border-radius:16px}
+  .cluster .bh{min-height:30px;padding:2px 6px 2px 12px}
+  .lg{display:none}.cluster .bh .k{font-size:12.5px}.cat{font-size:11.5px}.simtag i{display:none}
+  .subs,.ts{display:none}
+  .tiles{padding:0 6px 6px;gap:3px}.tl{padding:4px 8px}.tv b{font-size:15px}.tn{font-size:10.5px}
+  .devbar{padding:4px 6px 6px;border-radius:0;background:none;border:0;border-top:1px solid var(--line);gap:3px}
+  .dc,body.live .dc{min-height:30px;font-size:11.5px}
+  .tabs{background:var(--pn);border:0}.tabs button{font-weight:400;color:var(--txt-2)}.tabs button[aria-selected="true"]{background:var(--g800);color:#fff}
+  .left,.right,.log{max-height:min(46svh,430px)}.log{height:min(40svh,320px)}
+  .zoom{right:10px;padding:3px}.zoom button:not(.chev){width:38px;height:38px}.zoom .cmp{display:none}
+  .insp{top:calc(var(--top) + 60px);max-height:calc(100svh - var(--top) - 60px - 90px)}
+  .bar{min-height:48px}
+}
+@media (max-width:1023px) and (orientation:landscape){
+  .left,.right,.log{max-height:none;height:auto;width:min(300px,calc(100vw - var(--sl) - 136px))}
+  .zoom{right:var(--sr)}.zoom button:not(.chev){width:34px;height:34px}.zoom .chev{width:24px;height:24px}
+  .cluster{left:calc(var(--sl) + 68px);right:calc(var(--sr) + 52px);bottom:var(--sb);max-width:600px;margin:0 auto}
+  .cluster .bh{display:flex;min-height:24px;padding:0 4px 0 10px}
+  .tabs{width:56px}.tabs button{font-size:10px;min-height:50px}
+  .insp{right:calc(var(--sr) + 48px);width:min(300px,44vw);top:var(--ty);max-height:calc(100svh - var(--ty) - 8px)}
+  .dc,body.live .dc{min-height:26px}
+}
+
+/* ================= VÒNG SỬA 05/11: MÀU, POPUP, CHẾ ĐỘ TỐI, RESPONSIVE ================= */
+:root{--sel:#112615;--selt:#fff;--zone:#CFE9A9;--zone-t:#17331C;--zone-h:#DCF0C0;--bgc:#EEF3E6}
+body{background:var(--bgc)}
+.no-cl .cluster,.no-log .log{display:none!important}
+.no-log .left{max-height:calc(100svh - var(--top) - 64px - 16px)}
+.thm{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#C9DDBF;background:rgba(255,255,255,.08);transition:background-color .2s,color .2s}
+.thm:hover{color:#fff;background:rgba(255,255,255,.16)}
+.thm svg{width:17px;height:17px}
+.thm[aria-pressed="true"]{background:var(--lime);color:var(--g800)}
+/* ô khu: một màu chung, chọn thì nổi hẳn */
+.zb:not(.all){background:var(--zone);color:var(--zone-t);font-weight:500}
+.zb:not(.all):hover{background:var(--zone-h)}
+.zb.all{background:var(--pn-2)}
+.zb[aria-pressed="true"]{background:var(--sel);color:var(--selt)}
+.zb:not(.all)[aria-pressed="true"]{background:var(--sel);color:var(--selt);box-shadow:0 0 0 2px var(--pn-solid,#fff),0 0 0 4px var(--g500)}
+.wb[aria-pressed="true"],.tplay[aria-pressed="true"],.tabs button[aria-selected="true"]{background:var(--sel);color:var(--selt)}
+.zt{background:#CFE9A9;color:#17331C;box-shadow:0 2px 8px rgba(15,42,23,.28)}
+body.live .zt{background:#CFE9A9}
+.zt span{opacity:1}
+.zt.on,body.live .zt.on{background:#112615;color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 4px #3A8047;z-index:2000!important}
+.zt.bare,body.live .zt.bare{background:rgba(255,255,255,.8);color:#3D5845}
+/* ghim: nền đặc theo loại thiết bị, số theo chỉ số đang xem */
+.dp .gem{width:24px;height:24px;background:var(--pc,#2F7D3F);box-shadow:0 0 0 2px #fff,0 3px 8px rgba(15,42,23,.4)}
+.dp .gem svg,.dp.water .gem svg,.dp.weather .gem svg,.dp.iot .gem svg,.dp.house .gem svg{color:#fff;width:13px;height:13px}
+.dp.soil{--pc:#2F7D3F;--vc:var(--mc,#2B7FA6)}.dp.water{--pc:#2E86C1;--vc:#2E86C1}.dp.weather{--pc:#D08A12;--vc:#D08A12}.dp.iot{--pc:#6A4FB3}.dp.house{--pc:#6E5A48}.dp.cam{--pc:#4B5A52}
+.dp .vl{background:var(--vc,#112615);color:#fff;box-shadow:0 2px 6px rgba(15,42,23,.35)}
+.dp .vl.red{color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 4px #D5402B}.dp .vl.yellow{color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 4px #E0A22B}
+.dp:hover .gem,.dp.on .gem{background:var(--pc,#2F7D3F);transform:scale(1.2);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--pc,#2F7D3F)}
+.dp:hover .gem svg,.dp.on .gem svg{color:#fff}
+.dp.cam .gem{width:20px;height:20px}
+/* bốn ô chỉ số: mỗi ô một màu */
+.tl[data-m="moisture"]{--h:#2B7FA6}.tl[data-m="temperature"]{--h:#BF6436}.tl[data-m="ph"]{--h:#5C8A2C}.tl[data-m="ec"]{--h:#A5812A}
+.tl{background:color-mix(in srgb,var(--h) 11%,var(--pn-solid,#fff))}
+.tl:hover{background:color-mix(in srgb,var(--h) 20%,var(--pn-solid,#fff))}
+.tn{color:var(--h);opacity:1}.tv b{color:var(--h)}.tv small{color:var(--h)}.ts{color:var(--h)}
+.tl[aria-pressed="true"],.tl[aria-pressed="true"]:hover{background:var(--h);color:#fff}
+.tl[aria-pressed="true"] .tn,.tl[aria-pressed="true"] .tv b,.tl[aria-pressed="true"] .tv small,.tl[aria-pressed="true"] .ts{color:#fff}
+.lg i{background:linear-gradient(90deg,#DB9A4D,#9A6B3D,#2179AD)}
+/* popup thiết bị bám theo ghim */
+.insp{left:0;right:auto;top:0;bottom:auto;z-index:16;width:min(288px,calc(100vw - 16px));max-height:min(440px,calc(100svh - 16px));box-shadow:0 18px 44px -14px rgba(15,42,23,.55);will-change:transform}
+.insp.open{animation:popf .22s ease}
+@keyframes popf{from{opacity:0}}
+.insp::before{content:"";position:absolute;left:-6px;top:var(--ay,40px);width:12px;height:12px;margin-top:-6px;background:var(--pn-solid,#fff);transform:rotate(45deg);border-radius:2px}
+.insp.flip::before{left:auto;right:-6px}
+.insp.cam{overflow:visible}
+.insp.open~.alert{left:50%}
+/* bố cục: hộp giữa nằm trong khoảng trống giữa hai cột */
+.cluster{left:calc(var(--pw) + 28px);right:calc(var(--pw) + 86px);width:auto;max-width:640px;margin:0 auto;transform:none}
+.subs{grid-template-columns:repeat(auto-fit,minmax(70px,1fr));justify-content:stretch;gap:6px 10px}
+.devbar{justify-content:stretch}
+@media (min-width:1024px) and (max-width:1320px){.togs{grid-template-columns:1fr}:root{--pw:244px}.cluster{left:calc(var(--pw) + 22px);right:calc(var(--pw) + 74px)}.zoom{right:calc(var(--pw) + 22px)}.tl{padding:6px 8px 4px}.tv b{font-size:19px}.tn{font-size:11.5px}.dc,body.live .dc{padding:0 6px;font-size:11.5px}.bh .cat{font-size:12px}}
+@media (min-width:1024px) and (max-width:1180px){.tv small{display:none}.subs dt{font-size:11.5px}.subs dd{font-size:12.5px}.stat .sim-only,#stD,.stat .sp:nth-of-type(n+3){display:none}.crumb{display:none}.lg{display:none}}
+@media (min-width:1024px) and (max-height:800px){.ts{display:none}}
+@media (min-width:1024px) and (max-height:700px){.subs{display:none}.devbar{border:0;padding-top:0}.log{max-height:100px}.left{max-height:calc(100svh - var(--top) - 64px - 16px - 108px)}}
+/* chế độ tối: xám trung tính, dịu mắt */
+body.dark{--pn:rgba(42,42,42,.97);--pn-solid:#2A2A2A;--pn-2:#333333;--pn-3:#3D3D3D;--line:rgba(255,255,255,.1);--line-2:rgba(255,255,255,.22);--txt:#ECECEC;--txt-2:#A8A8A8;--hi:#ECECEC;--sel:#B5E383;--selt:#1E1E1E;--bgc:#1E1E1E;--zone:#3A4F2C;--zone-t:#E4F2CF;--zone-h:#465E36;--warn:#E8B04E;--bad:#F08C7A}
+body.dark .top{--pn:rgba(38,38,38,.96);--pn-2:rgba(255,255,255,.07);--line:rgba(255,255,255,.1);--txt:#ECECEC;--txt-2:#A8A8A8;--hi:#fff}
+body.dark .tl[data-m="moisture"]{--h:#6DB6D9}body.dark .tl[data-m="temperature"]{--h:#E39A6E}body.dark .tl[data-m="ph"]{--h:#A5CE6E}body.dark .tl[data-m="ec"]{--h:#DDBC62}
+body.dark .tl{background:color-mix(in srgb,var(--h) 13%,#2A2A2A)}body.dark .tl:hover{background:color-mix(in srgb,var(--h) 22%,#2A2A2A)}
+body.dark .tl[aria-pressed="true"],body.dark .tl[aria-pressed="true"]:hover{background:var(--h)}
+body.dark .tl[aria-pressed="true"] .tn,body.dark .tl[aria-pressed="true"] .tv b,body.dark .tl[aria-pressed="true"] .tv small,body.dark .tl[aria-pressed="true"] .ts{color:#1E1E1E}
+body.dark .chk input:not(:checked){background:var(--pn-3)}
+body.dark .log li time{color:#A5CE6E}
+body.dark .note.warn{color:#E8C07A}
+body.dark #iBody .rd .red b{color:#FF9F90}body.dark #iBody .rd .yellow b{color:#E8C07A}
+body.dark .zb:not(.all)[aria-pressed="true"]{box-shadow:0 0 0 2px var(--pn-solid),0 0 0 4px #B5E383}
+body.dark .dc[aria-pressed="false"]{box-shadow:inset 0 0 0 1px var(--line)}
+body.dark .dc b{filter:brightness(1.5)}
+body.dark .loader{background:#1E1E1E}
+.right .devbar{border:0;padding:0}
+/* điện thoại */
+@media (max-width:1023px){
+  .cluster{left:10px;right:58px;max-width:640px;margin:0 auto}
+  .thm{width:32px;height:32px}
+  .insp{max-height:min(300px,calc(100svh - 16px))}
+  .dp .gem{width:20px;height:20px}.dp .gem svg,.dp.water .gem svg,.dp.weather .gem svg,.dp.iot .gem svg,.dp.house .gem svg{width:11px;height:11px}
+  .dp .vl{font-size:10.5px;padding:1px 5px}
+}
+@media (max-width:1023px) and (orientation:landscape){
+  .cluster{left:calc(var(--sl) + 64px);right:calc(var(--sr) + 48px)}
+  .crumb{display:none}
+}
+/* điện thoại dọc hẹp: bỏ tên vườn trên thanh (đã có trong bảng Khu vực) để không cắt nút chế độ tối */
+@media (max-width:440px) and (orientation:portrait){
+  .crumb{display:none}
+  .bar{min-width:0;max-width:100%}
+}
+@media (max-width:359px) and (orientation:portrait){
+  .bar{gap:8px}.modes button{padding:0 9px;font-size:12.5px}
+}
+
+/* nút về góc nhìn ban đầu nổi hơn; tên vườn, tên khu nhấn màu */
+.zoom #zHome,.zoom #zHome:hover{background:var(--lime);color:var(--g800)}
+.zoom #zHome:hover{background:var(--lime-2)}
+.zinfo h3{font-size:17px;font-weight:600;font-stretch:104%;color:#2F7D3F;line-height:1.25}
+body.dark .zinfo h3{color:#B5E383}
+/* máy tính: cột phải chạy hết chiều cao; nhật ký và cụm camera cao bằng, bám sát bảng Chỉ số chính */
+@media (min-width:1024px){
+  :root{--clh:142px}
+  .right{bottom:16px;max-height:none}
+  .log{height:var(--clh);max-height:none}
+  .log.cl{height:auto}
+  .left{max-height:calc(100svh - var(--top) - 68px - 16px - var(--clh) - 12px)}
+  body.clx .zoom{left:calc(var(--clx) + 12px);right:auto;min-height:var(--clh);justify-content:space-between}
+}
+@media (min-width:1024px) and (max-height:860px){.zoom .cmp{display:none}}
+/* 12/11: cột trái chạy hết chiều cao (Khu vực + Việc cần làm); Số liệu vừa về dời sang cột phải, dưới bảng Trạm */
+@media (min-width:1024px){
+  .left,.no-log .left,body:has(.log.cl) .left{bottom:16px;max-height:none}
+  .log{left:auto;right:16px}
+  .right{bottom:calc(16px + var(--lgh,var(--clh)) + 12px)}
+  .no-log .right{bottom:16px}
+}
+.tdsec .k small{font-weight:500;color:var(--txt-2);margin-left:4px}
+.tdl{list-style:none;display:flex;flex-direction:column;gap:6px;margin:0;padding:0}
+.tdl li{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:12px;background:var(--pn-2)}
+.tdl li.zk{cursor:pointer;transition:background-color .2s}.tdl li.zk:hover{background:var(--pn-3)}
+.tdl li>i{flex:none;width:8px;height:8px;margin-top:7px;border-radius:50%;background:#2E9A4E}
+.tdl li.yellow>i{background:#E0A100}.tdl li.red>i{background:#D92D20}.tdl li.dev>i{background:#444CE7}.tdl li.mua>i{background:#8A7A5C}
+.tdl li div{min-width:0;font-size:14px;line-height:1.4;color:var(--txt)}
+.tdl li small{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.tdl li small span{font-size:12px;line-height:1;padding:4px 7px;border-radius:999px;background:var(--zone);color:var(--zone-t)}
+.tdl li small span.td{background:#FFF3D1;color:#7A5600}
+body.dark .tdl li small span.td{background:rgba(224,161,0,.2);color:#F5D27A}
+@media (min-width:1024px) and (max-height:760px){.zoom{gap:0;padding:3px}.zoom button:not(.chev){width:25px;height:25px;border-radius:8px}.zoom svg{width:15px;height:15px}}
 </style>
 </head>
 <body data-tab="">
@@ -433,11 +817,14 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 <symbol id="a-probe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v6H9zM12 9v9l-1.5 3M12 18l1.5 3"/><path d="M4 15h3M17 15h3M5 18.5h2M17 18.5h2" opacity=".7"/></g></symbol>
 <symbol id="a-fire" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a6 6 0 0 0 6-6c0-3.5-2.5-5-3.5-8-1.5 1.5-2 3-2 4.5C11 10 10 8 10.5 5 7.5 7 6 10.5 6 15a6 6 0 0 0 6 6z"/><path d="M12 21a2.5 2.5 0 0 1-2.5-2.5c0-1.6 1.3-2.4 2.5-4 1.2 1.6 2.5 2.4 2.5 4A2.5 2.5 0 0 1 12 21z"/></g></symbol>
 <symbol id="a-spk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></g></symbol>
+<symbol id="u-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></g></symbol><symbol id="u-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></g></symbol>
 <symbol id="u-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
 <symbol id="u-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
 <symbol id="u-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4.5h4.5"/></g></symbol>
 <symbol id="u-top" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M4 6.5l5-2.5 6 2.5 5-2.5v13.5l-5 2.5-6-2.5-5 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></g></symbol>
 <symbol id="u-orbit" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><ellipse cx="12" cy="12" rx="9" ry="4.2"/><path d="M18 7.6l2.4.2-.6 2.3"/><circle cx="12" cy="12" r="1.8"/></g></symbol>
+<symbol id="u-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+<symbol id="u-chev" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="u-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
 <symbol id="u-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></symbol>
 <symbol id="u-pause" viewBox="0 0 24 24"><path d="M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z" fill="currentColor"/></symbol>
@@ -450,67 +837,61 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 </defs></svg>
 
 <canvas id="gl" tabindex="0" aria-label="Sa bàn 3D vườn cà phê Ia Ko. Kéo để xoay, cuộn hoặc chụm hai ngón để phóng to thu nhỏ."></canvas>
-<div class="vig" aria-hidden="true"></div>
 <div id="labels" aria-hidden="false"></div>
 
 <header class="top">
   <div class="bar">
     <a class="brand" href="https://farmblockadmin.github.io/farmblock-website/" data-nav="home" aria-label="Farmblock – về trang chủ" translate="no"><svg class="mk" aria-hidden="true"><use href="#logo"/></svg><svg class="wm" viewBox="0 0 603 70" aria-hidden="true" focusable="false"><path d="M0 68.2207V1.17285H48.1721V12.0217H12.7026V30.0054H44.6545V40.8542H12.7026V68.2207H0Z"/><path d="M47.2622 68.2207L73.3514 1.17285H89.3762L115.563 68.2207H101.786L96.4114 53.951H65.7298L60.3556 68.2207H47.2622ZM69.736 43.1999H92.3075L85.5654 25.0208C85.3048 24.3692 84.9791 23.5547 84.5883 22.5773C84.2626 21.5348 83.9043 20.4271 83.5134 19.2543C83.1226 18.0163 82.7317 16.7782 82.3409 15.5402C81.95 14.3022 81.5917 13.1945 81.266 12.2172H80.7775C80.3866 13.5203 79.8981 15.019 79.3118 16.7131C78.7907 18.4072 78.2695 20.0036 77.7484 21.5022C77.2273 23.0009 76.8039 24.1737 76.4781 25.0208L69.736 43.1999Z"/><path d="M123.476 68.2207V1.17285H158.75C163.701 1.17285 167.805 2.0199 171.062 3.71402C174.319 5.40814 176.762 7.81899 178.39 10.9466C180.019 14.0742 180.833 17.7556 180.833 21.9909C180.833 26.3565 179.856 30.2334 177.902 33.6217C175.948 36.9447 173.081 39.4533 169.303 41.1474L183.178 68.2207H169.303L156.991 43.2977H136.179V68.2207H123.476ZM136.179 32.6443H157.773C161.03 32.6443 163.538 31.6995 165.297 29.8099C167.056 27.9203 167.935 25.314 167.935 21.9909C167.935 19.8407 167.544 18.0488 166.763 16.6154C165.981 15.1167 164.841 13.9764 163.343 13.1945C161.845 12.4126 159.988 12.0217 157.773 12.0217H136.179V32.6443Z"/><path d="M193.516 68.2207V1.17285H213.547L224.1 38.5085C224.491 39.8117 224.882 41.2778 225.272 42.9067C225.663 44.5357 226.022 46.0995 226.347 47.5981C226.738 49.0967 227.031 50.3999 227.227 51.5076H228.008C228.139 50.5302 228.334 49.3248 228.595 47.8913C228.855 46.4578 229.148 44.9266 229.474 43.2977C229.865 41.6035 230.288 39.9746 230.744 38.4108L241.297 1.17285H261.133V68.2207H248.43V34.3058C248.43 31.3085 248.463 28.3113 248.528 25.314C248.593 22.3167 248.658 19.743 248.723 17.5927C248.854 15.4425 248.919 14.1719 248.919 13.781H248.137C248.007 14.3674 247.681 15.638 247.16 17.5927C246.639 19.5475 246.085 21.6651 245.499 23.9457C244.913 26.2262 244.392 28.1809 243.936 29.8099L232.894 68.2207H221.169L210.127 29.9076C209.736 28.5393 209.28 26.9104 208.759 25.0208C208.303 23.066 207.815 21.0787 207.293 19.0588C206.837 17.0389 206.414 15.2796 206.023 13.781H205.241C205.307 15.5402 205.372 17.6579 205.437 20.1339C205.502 22.5448 205.567 25.0208 205.632 27.5619C205.697 30.038 205.73 32.2859 205.73 34.3058V68.2207H193.516Z"/><path d="M275.961 68.2207V1.17285H312.505C316.088 1.17285 319.28 1.85701 322.081 3.22533C324.947 4.59365 327.195 6.51582 328.823 8.99184C330.452 11.4679 331.266 14.3674 331.266 17.6905C331.266 20.2316 330.777 22.5448 329.8 24.6298C328.823 26.7149 327.488 28.4742 325.794 29.9076C324.165 31.276 322.309 32.3185 320.224 33.0352V33.4262C322.7 33.9475 324.915 34.9574 326.869 36.456C328.823 37.8895 330.354 39.7465 331.461 42.0271C332.569 44.2425 333.122 46.8162 333.122 49.7483C333.122 53.9185 332.178 57.3718 330.289 60.1085C328.465 62.8451 325.989 64.8976 322.863 66.2659C319.801 67.5691 316.348 68.2207 312.505 68.2207H275.961ZM288.663 57.3718H310.844C313.515 57.3718 315.697 56.6551 317.391 55.2216C319.15 53.723 320.029 51.4099 320.029 48.2823C320.029 46.4578 319.671 44.8615 318.954 43.4931C318.238 42.1248 317.13 41.0823 315.632 40.3655C314.199 39.5836 312.342 39.1927 310.062 39.1927H288.663V57.3718ZM288.663 28.5393H309.183C311.137 28.5393 312.766 28.1809 314.068 27.4642C315.436 26.7475 316.446 25.7701 317.098 24.5321C317.814 23.2941 318.172 21.9258 318.172 20.4271C318.172 17.5601 317.391 15.4425 315.827 14.0742C314.329 12.7059 312.342 12.0217 309.867 12.0217H288.663V28.5393Z"/><path d="M344.951 68.2207V1.17285H357.653V57.1764H391.267V68.2207H344.951Z"/><path d="M428.499 69.3935C421.529 69.3935 415.503 68.1555 410.422 65.6795C405.341 63.1383 401.432 59.294 398.696 54.1465C396.026 48.999 394.69 42.5158 394.69 34.6968C394.69 26.8126 396.026 20.3294 398.696 15.247C401.432 10.0995 405.341 6.28777 410.422 3.81176C415.503 1.27059 421.529 0 428.499 0C435.534 0 441.56 1.27059 446.575 3.81176C451.656 6.28777 455.532 10.0995 458.203 15.247C460.939 20.3294 462.307 26.8126 462.307 34.6968C462.307 42.5158 460.939 48.999 458.203 54.1465C455.532 59.294 451.656 63.1383 446.575 65.6795C441.56 68.1555 435.534 69.3935 428.499 69.3935ZM428.499 58.6424C431.886 58.6424 434.85 58.1537 437.391 57.1764C439.996 56.199 442.178 54.7655 443.937 52.8759C445.696 50.9212 447.031 48.5429 447.943 45.7411C448.855 42.8741 449.311 39.5836 449.311 35.8696V33.7194C449.311 29.9402 448.855 26.6171 447.943 23.7502C447.031 20.8832 445.696 18.5049 443.937 16.6154C442.178 14.6606 439.996 13.1945 437.391 12.2172C434.85 11.2398 431.886 10.7511 428.499 10.7511C425.111 10.7511 422.115 11.2398 419.509 12.2172C416.969 13.1945 414.819 14.6606 413.06 16.6154C411.301 18.5049 409.966 20.8832 409.054 23.7502C408.207 26.6171 407.784 29.9402 407.784 33.7194V35.8696C407.784 39.5836 408.207 42.8741 409.054 45.7411C409.966 48.5429 411.301 50.9212 413.06 52.8759C414.819 54.7655 416.969 56.199 419.509 57.1764C422.115 58.1537 425.111 58.6424 428.499 58.6424Z"/><path d="M503.662 69.3935C496.822 69.3935 490.959 68.1881 486.073 65.7773C481.253 63.3664 477.54 59.6198 474.934 54.5375C472.394 49.39 471.123 42.7764 471.123 34.6968C471.123 22.9031 473.99 14.1719 479.722 8.50315C485.454 2.83438 493.434 0 503.662 0C509.199 0 514.182 0.944794 518.612 2.83438C523.106 4.72397 526.657 7.59093 529.262 11.4353C531.933 15.2145 533.268 20.0362 533.268 25.9004H520.273C520.273 22.6425 519.556 19.9058 518.123 17.6905C516.755 15.4099 514.833 13.6832 512.358 12.5104C509.883 11.3375 507.049 10.7511 503.857 10.7511C499.427 10.7511 495.747 11.6307 492.815 13.39C489.884 15.0841 487.702 17.6253 486.269 21.0135C484.901 24.4018 484.217 28.6045 484.217 33.6217V35.7719C484.217 40.8542 484.901 45.0895 486.269 48.4777C487.702 51.866 489.852 54.4071 492.718 56.1013C495.649 57.7954 499.362 58.6424 503.857 58.6424C507.244 58.6424 510.208 58.0886 512.749 56.9809C515.289 55.808 517.244 54.1139 518.612 51.8985C520.045 49.618 520.761 46.8488 520.761 43.5909H533.268C533.268 49.4551 531.966 54.3094 529.36 58.1537C526.754 61.9329 523.204 64.7673 518.709 66.6569C514.28 68.4813 509.264 69.3935 503.662 69.3935Z"/><path d="M544.574 68.2207V1.17285H557.277V32.2533L586.981 1.17285H602.517L576.526 28.3438L603.006 68.2207H587.958L567.927 37.2379L557.277 46.6207V68.2207H544.574Z"/></svg></a>
-    <div class="crumb"><b>Vườn số Ia Ko</b><span>Sa bàn tương tác</span><em class="simtag"><i></i>Mô phỏng</em></div>
+    <div class="crumb"><b>Vườn số Ia Ko</b><span>Sa bàn tương tác</span><em class="simtag"><i></i><span id="mTag">Mô phỏng</span></em></div>
+    <div class="modes" id="modes" role="group" aria-label="Chế độ dữ liệu" hidden><button data-m="live" aria-pressed="false">Trực tiếp</button><button data-m="sim" aria-pressed="true">Mô phỏng</button></div>
+    <button class="thm" id="themeB" aria-label="Chế độ tối" aria-pressed="false"><svg aria-hidden="true"><use href="#u-moon"/></svg></button>
   </div>
-  <nav class="links" aria-label="Trang khác">
-    <a class="lk" href="https://farmblockadmin.github.io/farmblock-website/cong-nghe.html" data-nav="tech"><svg aria-hidden="true"><use href="#u-back"/></svg>Công nghệ</a>
-    <a class="lk hide-md" href="https://farmblockadmin.github.io/farmblock-website/bang-gia.html" data-nav="price">Bảng giá</a>
-    <a class="lk vm" aria-label="Xem vườn Mang Yang trực tuyến" href="https://vuonmau.farmblock.vn/ca-phe-mang-yang-1" target="_blank" rel="noopener"><span class="l">Xem vườn Mang Yang</span><svg aria-hidden="true"><use href="#u-ext"/></svg></a>
-  </nav>
+  <nav class="nav" id="nav" aria-label="Màn hình"></nav>
   <div class="stat" role="status">
-    <span class="live"><i></i>MÔ PHỎNG</span><span class="sp"></span>
+    <span class="live" id="stL"><i></i><span id="stM">Mô phỏng</span></span><span class="sp"></span>
     <span><b id="clock" class="num">07:30</b></span><span class="sp"></span>
-    <span><b id="online">35</b>/35 thiết bị</span><span class="sp"></span>
-    <span>Dữ liệu <b id="pk" class="num">0</b> gói</span>
+    <span class="sim-only"><b id="online">35</b>/35 thiết bị</span><span class="live-only" id="stD"></span><span class="sp"></span>
+    <span class="sim-only">Dữ liệu <b id="pk" class="num">0</b> gói</span><span class="live-only" id="stA"></span>
   </div>
 </header>
-
-<div class="mstrip pl hud" aria-hidden="true">
-  <div><b id="m-t">–</b><span>Nhiệt độ</span></div>
-  <div class="c"><b id="m-s">–</b><span>Ẩm đất</span></div>
-  <div><b id="m-w">–</b><span>Gió m/s</span></div>
-  <div><b id="m-r">–</b><span>Mưa mm/h</span></div>
-</div>
+<main class="scr" id="scr" hidden><div class="scrIn" id="scrIn"></div></main>
 
 <!-- PANEL TRÁI: phân khu + thao tác -->
-<aside class="pl left hud" aria-label="Phân khu và thao tác">
-  <div class="pt"><span class="k">Khu vực &amp; thao tác</span><button class="x" data-closetab aria-label="Đóng"><svg><use href="#u-x"/></svg></button></div>
-  <div class="scroll">
+<aside class="pl left hud" data-box="left" aria-label="Khu vực">
+  <div class="pt"><span class="k" id="ltT">Khu vực</span><button class="chev" aria-expanded="true" aria-label="Thu gọn"><svg aria-hidden="true"><use href="#u-chev"/></svg></button><button class="x" data-closetab aria-label="Đóng"><svg><use href="#u-x"/></svg></button></div>
+  <div class="scroll bb">
     <div class="sec">
-      <span class="k">01 · Phân khu</span>
+      <span class="k">Phân khu</span>
       <div class="zgrid" id="zgrid">
         <button class="zb all" data-z="-1" aria-pressed="true"><svg width="20" height="20" aria-hidden="true"><use href="#u-map"/></svg>Toàn vườn</button>
       </div>
     </div>
-    <div class="sec">
-      <span class="k s">02 · Thử điều khiển</span>
-      <div class="acts">
-        <button class="ab pri" id="bIrr"><svg aria-hidden="true"><use href="#a-drop"/></svg><span>Tưới thử</span></button>
-        <button class="ab" id="bSoil"><svg aria-hidden="true"><use href="#a-probe"/></svg>Đo đất</button>
-        <button class="ab" id="bWater"><svg aria-hidden="true"><use href="#i-water"/></svg>Đo nước</button>
-      </div>
-      <label class="chk" style="margin-top:6px"><input type="checkbox" id="fert"><span>Châm phân khi tưới<small>Tưới kèm dinh dưỡng – EC và N, P, K tăng</small></span></label>
-      <p class="note" id="ahint"></p>
+    <div class="sec live-only">
+      <span class="k">Cần chú ý</span>
+      <div class="atl" id="atl"></div>
     </div>
     <div class="sec">
-      <span class="k">03 · Thông tin khu</span>
+      <span class="k">Thông tin khu</span>
       <div class="zinfo" id="zinfo" style="margin-top:0"></div>
+    </div>
+    <div class="sec tdsec">
+      <span class="k">Việc cần làm <small id="tdn"></small></span>
+      <ol class="tdl" id="todo"></ol>
+      <p class="note" id="tdNote"></p>
     </div>
   </div>
 </aside>
 
 <!-- PANEL PHẢI: môi trường -->
-<aside class="pl right hud" aria-label="Môi trường và hiển thị">
-  <div class="pt"><span class="k">Môi trường</span><button class="x" data-closetab aria-label="Đóng"><svg><use href="#u-x"/></svg></button></div>
-  <div class="scroll">
-    <div class="sec">
-      <span class="k">04 · Thời tiết</span>
+<aside class="pl right hud" data-box="right" aria-label="Môi trường và hiển thị">
+  <div class="pt"><span class="k" id="rtT">Môi trường</span><button class="x" data-closetab aria-label="Đóng"><svg><use href="#u-x"/></svg></button></div>
+  <div class="scroll bb">
+    <div class="sec live-only">
+      <dl class="kv" id="ctr" style="margin-top:0"></dl>
+      <p class="note">Bầu trời và ánh sáng trên sa bàn được dựng từ số đo của trạm.</p>
+    </div>
+    <div class="sec sim-only">
+      <span class="k">Thời tiết</span>
       <div class="wgrid" id="wgrid">
         <button class="wb" data-w="clear" aria-pressed="true"><svg aria-hidden="true"><use href="#w-sun"/></svg>Nắng</button>
         <button class="wb" data-w="cloud"><svg aria-hidden="true"><use href="#w-cloud"/></svg>Nhiều mây</button>
@@ -536,69 +917,64 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
         <input type="range" id="ws" min="0" max="20" step="0.5" value="3" aria-label="Tốc độ gió" style="--tr:#2B3B2F;--tr2:#FFB547">
       </div>
     </div>
-    <div class="sec">
-      <span class="k w">05 · Thử tình huống</span>
+    <div class="sec sim-only">
+      <span class="k w">Thử tình huống</span>
       <button class="ab smoke" id="bSmoke" style="width:100%"><svg aria-hidden="true"><use href="#a-fire"/></svg><span>Mô phỏng khói ở khu đất trống</span></button>
       <p class="note">Khói bay theo hướng gió. Camera gần nhất báo động, trạm thời tiết ghi nhận ánh sáng giảm, nhiệt độ tăng.</p>
     </div>
     <div class="sec">
-      <span class="k s">06 · Hiển thị</span>
+      <span class="k s">Hiển thị</span>
       <div class="togs">
-        <label class="chk"><input type="checkbox" id="tPins" checked>Biểu tượng thiết bị</label>
+        <label class="chk"><input type="checkbox" id="tPins" checked>Thiết bị</label>
         <label class="chk"><input type="checkbox" id="tZt" checked>Tên khu</label>
-        <label class="chk"><input type="checkbox" id="tCov">Vùng camera</label>
-        <label class="chk"><input type="checkbox" id="tTilt" checked>Hiệu ứng sa bàn</label>
         <label class="chk"><input type="checkbox" id="tSound">Âm thanh</label>
+        <label class="chk"><input type="checkbox" id="tCl" checked>Chỉ số chính</label>
+        <label class="chk"><input type="checkbox" id="tLog" checked>Số liệu</label>
       </div>
-      <p class="sim" style="margin-top:10px">⚠ Số liệu là mô phỏng minh hoạ, không phải dữ liệu đo thật</p>
+      <p class="sim sim-only" style="margin-top:8px">Số liệu ở chế độ này là giả lập.</p><p class="sim live-only" style="margin-top:8px">Trang này chỉ theo dõi, không điều khiển thiết bị tại vườn.</p>
     </div>
   </div>
 </aside>
 
-<!-- CỤM ĐỒNG HỒ -->
-<div class="cluster pl hud" aria-label="Chỉ số môi trường">
-  <div class="devbar" role="group" aria-label="Bật tắt từng loại thiết bị">
-    <button class="dc" data-k="soil" style="--c:#D9A15B"><span><svg aria-hidden="true"><use href="#i-soil"/></svg><b>9</b></span>Đo đất</button>
-    <button class="dc" data-k="water" style="--c:#51ADCA"><span><svg aria-hidden="true"><use href="#i-water"/></svg><b>2</b></span>Đo nước</button>
-    <button class="dc" data-k="weather" style="--c:#F2D35B"><span><svg aria-hidden="true"><use href="#i-weather"/></svg><b>1</b></span>Thời tiết</button>
-    <button class="dc" data-k="iot" style="--c:#7ED8C8"><span><svg aria-hidden="true"><use href="#i-iot"/></svg><b>1</b></span>Trạm IoT</button>
-    <button class="dc" data-k="cam" style="--c:#B5E383"><span><svg aria-hidden="true"><use href="#i-cam"/></svg><b>22</b></span>Camera</button>
-    <button class="dc lo" id="tLora" style="--c:#fff" aria-pressed="true" title="Đường truyền không dây từ cảm biến về trạm IoT"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/><path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg></span>Sóng LoRa</button>
+<!-- HỘP GIỮA: CHỈ SỐ CHÍNH -->
+<section class="cluster pl hud" data-box="center" aria-label="Chỉ số chính">
+  <div class="bh"><span class="k">Chỉ số chính</span><span class="cat" id="clAt"></span><span class="lg" aria-hidden="true">Thấp<i></i>Cao</span></div>
+  <div class="bb">
+    <div class="tiles" id="tiles" role="group" aria-label="Chọn chỉ số hiển thị trên vườn"></div>
+    <dl class="subs" id="subs"></dl>
+    <div class="devbar" role="group" aria-label="Hiện hoặc ẩn từng loại thiết bị">
+      <button class="dc" data-k="soil" style="--c:#3A8047"><b>9</b>Đo đất</button>
+      <button class="dc" data-k="water" style="--c:#51ADCA"><b>2</b>Đo nước</button>
+      <button class="dc" data-k="weather" style="--c:#C9A227"><b>1</b>Thời tiết</button>
+      <button class="dc" data-k="iot" style="--c:#2F8F83"><b>1</b>Trạm IoT</button>
+      <button class="dc" data-k="cam" style="--c:#61996C"><b>22</b>Camera</button>
+      <button class="dc lo" id="tLora" style="--c:#0F2A17" aria-pressed="true" title="Đường truyền không dây từ cảm biến về trạm IoT">Sóng LoRa</button>
+    </div>
   </div>
-  <div class="cl-row">
-    <div class="g" id="gT"></div>
-    <div class="g c" id="gS"></div>
-    <div class="g" id="gW"></div>
-  </div>
-  <div class="cl-foot">
-    <div><b id="f-rh">–</b><span>Ẩm không khí %</span></div>
-    <div><b id="f-rain">–</b><span>Mưa mm/h</span></div>
-    <div><b id="f-lux">–</b><span>Ánh sáng</span></div>
-    <div><b id="f-p">–</b><span>Áp suất hPa</span></div>
-  </div>
-</div>
+</section>
 
 <!-- NHẬT KÝ -->
-<section class="pl log hud" aria-label="Nhật ký dữ liệu">
-  <div class="pt" style="padding:0 0 6px 2px"><span class="k">Nhật ký</span><button class="x" data-closetab aria-label="Đóng"><svg><use href="#u-x"/></svg></button></div>
-  <span class="k hide-m" id="logk">07 · Nhật ký dữ liệu</span>
-  <ol class="scroll" id="log" aria-live="polite"></ol>
+<section class="pl log hud" data-box="log" aria-label="Nhật ký dữ liệu">
+  <div class="pt"><span class="k" id="logk">Nhật ký dữ liệu</span><button class="x" data-closetab aria-label="Đóng"><svg><use href="#u-x"/></svg></button></div>
+  <ol class="scroll bb" id="log" aria-live="polite"></ol>
 </section>
 
 <!-- ĐIỀU KHIỂN GÓC NHÌN -->
 <div class="zoom pl" role="group" aria-label="Điều khiển góc nhìn">
+  <div class="bb zb2">
   <div class="cmp" aria-hidden="true"><i></i><b>B</b><div class="nd" id="cmpn"></div></div>
   <button id="zIn" aria-label="Phóng to"><svg><use href="#u-plus"/></svg></button>
   <button id="zOut" aria-label="Thu nhỏ"><svg><use href="#u-minus"/></svg></button>
   <button id="zTop" aria-label="Nhìn từ trên xuống" aria-pressed="false"><svg><use href="#u-top"/></svg></button>
   <button id="zRot" aria-label="Tự xoay" aria-pressed="false"><svg><use href="#u-orbit"/></svg></button>
-  <button id="zHome" aria-label="Về góc nhìn ban đầu"><svg><use href="#u-home"/></svg></button>
+  <button id="zHome" aria-label="Về góc nhìn ban đầu" title="Về góc nhìn ban đầu"><svg><use href="#u-home"/></svg></button>
+  </div>
 </div>
 
 <!-- THẺ THIẾT BỊ -->
-<section class="pl insp hud" id="insp" aria-live="polite">
+<section class="pl insp hud" data-box="insp" id="insp" aria-live="polite">
   <div class="ih"><div class="gem" id="iGem"><svg><use href="#i-soil"/></svg></div><div><h3 id="iName">–</h3><p id="iId">–</p></div><button class="x" id="iX" aria-label="Đóng thẻ thiết bị"><svg><use href="#u-x"/></svg></button></div>
-  <div class="ib scroll" id="iBody"></div>
+  <div class="ib scroll bb" id="iBody"></div>
 </section>
 
 <div class="alert" id="alert" role="alert"><div class="ic"><svg><use href="#a-fire"/></svg></div><div><b id="alT">Phát hiện khói</b><span id="alS">–</span></div><button id="alB">Xem camera</button><button class="alx" id="alX" aria-label="Ẩn cảnh báo"><svg><use href="#u-x"/></svg></button></div>
@@ -606,26 +982,21 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 <div class="hint" id="hint"><svg aria-hidden="true"><use href="#u-drag"/></svg><span class="hd">Kéo để xoay · Cuộn để phóng to · Bấm vào khu hoặc thiết bị để xem</span></div>
 
 <nav class="tabs" role="tablist" aria-label="Bảng điều khiển">
-  <button role="tab" data-tab="zone" aria-selected="false"><svg aria-hidden="true"><use href="#u-map"/></svg>Khu &amp; thử</button>
-  <button role="tab" data-tab="env" aria-selected="false"><svg aria-hidden="true"><use href="#u-sliders"/></svg>Thời tiết</button>
+  <button role="tab" data-tab="zone" aria-selected="false"><svg aria-hidden="true"><use href="#u-map"/></svg><span id="tbZ">Khu vực</span></button>
+  <button role="tab" data-tab="env" aria-selected="false"><svg aria-hidden="true"><use href="#u-sliders"/></svg><span id="tbE">Thời tiết</span></button>
   <button role="tab" data-tab="log" aria-selected="false"><svg aria-hidden="true"><use href="#u-list"/></svg>Nhật ký</button>
-  <button id="mSmoke" aria-label="Mô phỏng khói"><svg aria-hidden="true"><use href="#a-fire"/></svg>Khói</button>
+  <button id="mSmoke" class="sim-only" aria-label="Mô phỏng khói"><svg aria-hidden="true"><use href="#a-fire"/></svg>Khói</button>
 </nav>
 
 <div class="loader" id="loader"><div class="in"><svg aria-hidden="true"><use href="#logo"/></svg><span id="ldt">Đang dựng vườn Ia Ko…</span><div class="bar2"><i id="ldb"></i></div></div></div>
 <div class="rot" id="rot" role="alertdialog" aria-label="Xoay ngang điện thoại"><div class="rot-in"><div class="rot-ph" aria-hidden="true"><i></i></div><b>Xoay ngang điện thoại</b><p>Sa bàn 3D chỉ dùng ở màn hình ngang. Nếu máy không tự xoay, hãy tắt khoá xoay màn hình.</p><button id="rotB" hidden>Xoay giúp tôi</button></div></div>
 <div class="nogl" id="nogl"><p>Trình duyệt này chưa hỗ trợ WebGL nên không hiển thị được sa bàn 3D.<br>Hãy thử Chrome, Safari hoặc Edge bản mới.</p></div>
 
+<script src="app/du-lieu.js"></script>
+<script src="app/du-lieu-mau.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/utils/BufferGeometryUtils.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/HorizontalTiltShiftShader.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/VerticalTiltShiftShader.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/GammaCorrectionShader.js"></script>
 <script>(function(){
 /* ==========================================================
    Farmblock · Vườn số Ia Ko — sa bàn 3D tương tác
@@ -647,33 +1018,34 @@ let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/214748364
 /* ---------- dữ liệu sơ đồ ---------- */
 const SC=14;
 const toW=p=>[(p[0]-500)/SC,(p[1]-370)/SC];
-const OUT_UV=[[272,20],[300,28],[392,126],[505,116],[612,126],[708,140],[875,142],[902,140],[930,205],[882,207],[717,236],[694,252],[690,300],[700,432],[762,426],[735,564],[545,562],[455,562],[424,596],[305,616],[182,648],[84,716],[60,600],[50,470],[58,362],[185,316],[205,305],[100,130],[240,122],[262,80]];
+const OUT_UV=[[270,26],[286,26],[296,40],[328,54],[352,80],[353,86],[358,86],[370,94],[396,120],[468,112],[542,116],[556,122],[656,136],[678,162],[720,158],[770,141],[796,137],[825,137],[830,132],[840,132],[840,139],[844,143],[859,147],[880,147],[880,184],[877,184],[880,214],[875,216],[841,216],[834,198],[826,198],[685,226],[688,249],[650,262],[642,297],[641,310],[652,428],[712,432],[712,448],[693,522],[686,536],[571,534],[490,532],[450,552],[450,558],[439,558],[363,598],[316,596],[316,602],[300,602],[294,594],[286,594],[257,618],[232,622],[214,639],[166,656],[129,678],[113,678],[110,654],[111,606],[106,594],[98,588],[98,572],[112,572],[112,562],[106,544],[98,540],[92,522],[92,506],[104,506],[104,463],[103,460],[92,460],[92,443],[106,443],[108,434],[92,432],[93,386],[98,374],[108,366],[143,358],[190,335],[227,326],[226,318],[124,147],[121,130],[236,148],[236,132],[256,128]];
 const ZD=[
-  {id:'A', poly:[[95,372],[185,324],[338,307],[342,378],[285,380],[285,606],[180,640],[95,700],[82,600],[78,470]],lab:[200,470],ang:0},
-  {id:'B1',poly:[[330,462],[455,470],[455,556],[420,590],[305,610]],lab:[384,520],ang:.12},
-  {id:'B2',poly:[[458,425],[545,428],[547,556],[458,556]],lab:[500,488],ang:0},
-  {id:'C1',poly:[[105,135],[240,130],[255,150],[272,215],[335,240],[345,300],[200,304]],lab:[262,246],ang:-.25},
-  {id:'C2',poly:[[547,432],[758,428],[730,560],[549,557]],lab:[620,484],ang:0},
-  {id:'C3',poly:[[525,335],[688,305],[695,430],[545,430]],lab:[600,380],ang:.05},
-  {id:'C4',poly:[[510,120],[705,140],[712,175],[690,250],[685,300],[525,333],[515,240]],lab:[600,215],ang:.05},
-  {id:'C5',poly:[[708,150],[874,146],[900,150],[915,200],[880,200],[715,230]],lab:[815,186],ang:Math.PI/2-.1},
-  {id:'BARE',poly:[[282,42],[388,130],[505,120],[515,240],[530,420],[458,422],[350,384],[342,240],[300,172]],lab:[420,250],ang:.32},
-  {id:'HQ',poly:[[288,382],[343,382],[346,466],[288,466]],lab:[315,400],ang:0}
+  {id:'A',poly:[[331,310],[338,326],[341,355],[334,382],[334,400],[274,398],[274,470],[322,470],[300,527],[286,584],[268,596],[254,611],[244,616],[223,617],[218,626],[196,638],[160,650],[134,664],[122,672],[120,668],[117,651],[120,624],[116,622],[116,602],[108,584],[109,580],[123,579],[128,575],[126,548],[118,540],[110,516],[108,455],[114,440],[108,399],[114,380],[123,372],[145,366],[196,340]],lab:[195,458],ang:0},
+  {id:'B1',poly:[[338,394],[384,409],[444,422],[446,424],[442,550],[358,593],[297,588],[292,576],[326,471],[376,462],[376,420],[337,401]],lab:[398,492],ang:0.12},
+  {id:'B2',poly:[[515,422],[521,424],[522,430],[527,510],[525,528],[484,528],[446,547],[451,422]],lab:[496,506],ang:0},
+  {id:'C1',poly:[[126,134],[244,158],[264,208],[276,225],[284,232],[326,237],[332,244],[332,290],[326,299],[304,310],[238,324]],lab:[268,272],ang:-0.25},
+  {id:'C2',poly:[[526,424],[587,426],[646,436],[705,438],[684,524],[682,532],[529,528],[531,512]],lab:[596,482],ang:0},
+  {id:'C3',poly:[[634,295],[646,431],[586,422],[544,420],[526,419],[524,384],[512,346],[582,332],[586,328],[586,305]],lab:[618,388],ang:0.05},
+  {id:'C4',poly:[[500,122],[536,123],[564,130],[653,142],[675,170],[725,165],[775,147],[806,142],[816,148],[833,190],[680,222],[676,229],[683,244],[646,256],[636,291],[583,302],[583,326],[512,343],[507,340],[505,345],[459,238],[504,246],[506,216]],lab:[573,190],ang:0.05},
+  {id:'C5',poly:[[835,136],[835,144],[839,148],[854,152],[875,152],[875,179],[868,183],[874,208],[868,209],[846,211],[820,152],[814,142],[828,143]],lab:[852,171],ang:0.05},
+  {id:'BARE',poly:[[282,44],[320,66],[392,130],[498,124],[498,235],[460,240],[503,345],[522,418],[452,418],[342,390],[346,300],[338,246],[274,226],[256,165],[270,100]],lab:[405,270],ang:.32},
+  {id:'HQ',poly:[[274,398],[330,398],[376,420],[376,462],[330,470],[274,470]],lab:[315,400],ang:0}
 ];
 const ZNAME=['Khu A','Khu B1','Khu B2','Khu C1','Khu C2','Khu C3','Khu C4','Khu C5','Khu đất chưa trồng','Khu nhà điều hành'];
 const NZ=8; // 8 khu trồng cà phê
-const CREEK1=[[78,348],[66,380],[60,420],[62,470],[58,520],[64,570],[60,610],[68,660],[78,708]];
-const CREEK2=[[872,150],[893,152],[906,168],[912,190],[918,204]];
-const POND={c:[360,440],w:3.5,h:2.0};
-const FOREST=[[466,240],[528,418]];
-const GATES=[[244,116,-.4],[880,222,2.4],[760,424,.6],[734,572,3.1],[330,632,3.5],[92,722,3.8]];
+const CREEK1=[[110,372],[97,395],[94,425],[96,455],[90,480],[96,520],[105,548],[117,572]];
+const POND={c:[348,442],w:2.9,h:2.2};
+const FOREST=[[450,245],[515,415]];
+// đường nội bộ trong khu, theo bản vẽ A0
+const ROADS=[[[112,383],[332,383]],[[112,442],[270,442]],[[118,528],[300,528]],[[583,135],[583,298]]];
+const GATES=[];
 const DEV=[];
-[[205,190],[293,272],[222,345],[135,422],[160,515],[222,582],[355,497],[332,572],[436,562],[485,455],[578,460],[690,460],[608,523],[578,357],[565,405],[652,413],[553,177],[660,175],[638,268],[548,302],[772,182],[893,172]].forEach((p,i)=>DEV.push({k:'cam',uv:p,id:'CAM-'+String(i+1).padStart(2,'0')}));
-[[237,270],[232,410],[238,492],[380,562],[527,522],[687,516],[640,358],[572,255],[686,218]].forEach((p,i)=>DEV.push({k:'soil',uv:p,id:'SOIL-'+String(i+1).padStart(2,'0')}));
-[[350,436],[372,446]].forEach((p,i)=>DEV.push({k:'water',uv:p,id:'WTR-0'+(i+1)}));
-DEV.push({k:'iot',uv:[300,436],id:'IOT-HUB'});
-DEV.push({k:'weather',uv:[300,462],id:'WS-01'});
-DEV.push({k:'house',uv:[312,398],id:'HQ-01'});
+[[535,175],[541,291],[645,178],[870,191],[205,213],[613,254],[243,295],[739,176],[552,355],[622,323],[307,368],[617,392],[182,421],[553,448],[652,452],[473,455],[339,477],[159,494],[568,502],[335,556],[393,547],[215,572]].forEach((p,i)=>DEV.push({k:'cam',uv:p,id:'CAM-'+String(i+1).padStart(2,'0'),live:[0,2,7,10,15,16].includes(i)}));
+[[241,230],[211,403],[170,497],[360,538],[490,452],[539,268],[643,506],[580,344],[662,213]].forEach((p,i)=>DEV.push({k:'soil',uv:p,id:'SOIL-'+String(i+1).padStart(2,'0')}));
+[[338,436],[358,449]].forEach((p,i)=>DEV.push({k:'water',uv:p,id:'WTR-0'+(i+1)}));
+DEV.push({k:'iot',uv:[296,438],id:'IOT-HUB'});
+DEV.push({k:'weather',uv:[296,460],id:'WS-01'});
+DEV.push({k:'house',uv:[290,412],id:'HQ-01'});
 const KCOL={soil:'#D9A15B',water:'#51ADCA',weather:'#F2D35B',cam:'#B5E383',iot:'#7ED8C8',house:'#F5E4A1'};
 const KNAME={soil:'Cảm biến đất',water:'Cảm biến nước',weather:'Trạm thời tiết',cam:'Camera quan sát',iot:'Trạm IoT trung tâm',house:'Nhà điều hành'};
 const KICON={soil:'i-soil',water:'i-water',weather:'i-weather',cam:'i-cam',iot:'i-iot',house:'i-team'};
@@ -689,7 +1061,8 @@ function dLine(x,z,L){let m=1e9;for(let i=1;i<L.length;i++){const d=dSeg(x,z,L[i
 function area(P){let a=0;for(let i=0,j=P.length-1;i<P.length;j=i++)a+=(P[j][0]+P[i][0])*(P[j][1]-P[i][1]);return Math.abs(a/2)}
 function centroid(P){let x=0,z=0;P.forEach(p=>{x+=p[0];z+=p[1]});return[x/P.length,z/P.length]}
 function zoneAt(x,z){for(let i=0;i<ZP.length;i++)if(inPoly(x,z,ZP[i]))return i;return -1}
-const CR1=CREEK1.map(toW),CR2=CREEK2.map(toW),FOR=FOREST.map(toW);
+const CR1=CREEK1.map(toW),FOR=FOREST.map(toW),RDS=ROADS.map(L=>L.map(toW));
+const dRoad=(x,z)=>{let m=1e9;for(const L of RDS){const d=dLine(x,z,L);if(d<m)m=d}return m};
 const PC=toW(POND.c);
 function inPond(x,z,m){return Math.abs(x-PC[0])<POND.w/2+(m||0)&&Math.abs(z-PC[1])<POND.h/2+(m||0)}
 const RW=.34; // nửa bề rộng đường lô
@@ -700,17 +1073,17 @@ function H(x,z){const d=dPoly(x,z,OUT);return (hill(x,z)+.62)*sstep(0,3,d)*.75+.
 
 /* ---------- diện tích ước tính ---------- */
 const OUT_A=area(OUT);
-const ZHA=ZP.map(P=>area(P)/OUT_A*22);
+const ZHA=[7.22,2.68,1.01,2.31,2.01,1.48,4.8,.3].concat(ZP.slice(8).map(P=>area(P)/OUT_A*22));
 
 /* ---------- renderer / cảnh ---------- */
-let renderer,scene,camera,controls,composer,tiltPasses=[],sun,hemi,amb,houseLamp,fireLight;
+let renderer,scene,camera,controls,sun,hemi,amb,houseLamp,fireLight;
 const U={uTime:{value:0},uWind:{value:.15},uWD:{value:new THREE.Vector2(.7,.7)},uStress:{value:0},uRainV:{value:0},uNight:{value:0}};
 const BOX={x0:-34,z0:-27,x1:33,z1:27};
 
 function initRenderer(){
   const cv=$('#gl');
   try{renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'})}catch(e){return false}
-  renderer.setPixelRatio(Math.min(devicePixelRatio,MOB?1.5:2));
+  PR.max=Math.min(devicePixelRatio,LOW?1:1.5);PR.v=PR.max;renderer.setPixelRatio(PR.v);
   renderer.setSize(innerWidth,innerHeight,false);
   renderer.outputEncoding=THREE.sRGBEncoding;
   renderer.toneMapping=THREE.ACESFilmicToneMapping;
@@ -742,19 +1115,6 @@ function initRenderer(){
   houseLamp=new THREE.PointLight('#FFC98A',0,9,2);scene.add(houseLamp);
   fireLight=new THREE.PointLight('#FF8A3D',0,14,2);scene.add(fireLight);
 
-  /* tilt-shift: dùng bộ đệm đa mẫu để giữ khử răng cưa */
-  try{
-    const w=innerWidth*renderer.getPixelRatio(),h=innerHeight*renderer.getPixelRatio();
-    let rt;
-    if(renderer.capabilities.isWebGL2&&THREE.WebGLMultisampleRenderTarget){rt=new THREE.WebGLMultisampleRenderTarget(w,h,{format:THREE.RGBAFormat});rt.samples=4}
-    composer=rt?new THREE.EffectComposer(renderer,rt):new THREE.EffectComposer(renderer);
-    composer.addPass(new THREE.RenderPass(scene,camera));
-    const hp=new THREE.ShaderPass(THREE.HorizontalTiltShiftShader),vp=new THREE.ShaderPass(THREE.VerticalTiltShiftShader);
-    hp.uniforms.r.value=vp.uniforms.r.value=.5;
-    tiltPasses=[hp,vp];
-    composer.addPass(hp);composer.addPass(vp);
-    composer.addPass(new THREE.ShaderPass(THREE.GammaCorrectionShader));
-  }catch(e){composer=null}
   return true;
 }
 
@@ -815,7 +1175,7 @@ function buildGround(){
     pos[k*3]=x;pos[k*3+1]=y;pos[k*3+2]=z;inn[k]=isIn?1:0;
     let zi=zoneAt(x,z),soil=0,road=0,grass=0,bare=0;
     if(zi>=0){
-      const d=dPoly(x,z,ZP[zi]);const w=sstep(RW-.08,RW+.08,d);
+      const d=zi<NZ?Math.min(dPoly(x,z,ZP[zi]),dRoad(x,z)):dPoly(x,z,ZP[zi]);const w=sstep(RW-.08,RW+.08,d);
       if(zi===8)bare=w;else soil=w;road=1-w;
     }else{
       let dm=1e9;for(let q=0;q<ZP.length;q++){const d=dPoly(x,z,ZP[q]);if(d<dm)dm=d}
@@ -842,27 +1202,27 @@ function buildGround(){
     Object.assign(sh.uniforms,U);
     sh.uniforms.uZm={value:zoneTex};sh.uniforms.uWt={value:wetTex};
     sh.uniforms.uBox={value:new THREE.Vector4(BOX.x0-step/2,BOX.z0-step/2,(nx+1)*step,(nz+1)*step)};
-    sh.uniforms.uRoadWet=U.uRainV;sh.uniforms.uDry=GU.uDry;sh.uniforms.uSel=GU.uSel;
+    sh.uniforms.uRoadWet=U.uRainV;sh.uniforms.uDry=GU.uDry;sh.uniforms.uSel=GU.uSel;sh.uniforms.uTint=GU.uTint;
     sh.vertexShader='attribute vec4 aK;attribute float aIn;varying vec4 vK;varying float vIn;varying vec3 vW;\n'+sh.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvK=aK;vIn=aIn;vW=(modelMatrix*vec4(transformed,1.)).xyz;');
-    sh.fragmentShader='uniform sampler2D uZm,uWt;uniform vec4 uBox;uniform float uTime,uRoadWet,uDry,uSel;varying vec4 vK;varying float vIn;varying vec3 vW;\n'+NOISE_GLSL+sh.fragmentShader.replace('vec4 diffuseColor = vec4( diffuse, opacity );',`
+    sh.fragmentShader='uniform sampler2D uZm,uWt;uniform vec4 uBox;uniform float uTime,uRoadWet,uDry,uSel,uTint;varying vec4 vK;varying float vIn;varying vec3 vW;\n'+NOISE_GLSL+sh.fragmentShader.replace('vec4 diffuseColor = vec4( diffuse, opacity );',`
       if(vIn<.5)discard;
       vec2 zuv=(vW.xz-uBox.xy)/uBox.zw;
       float zid=floor(texture2D(uZm,zuv).r*255.+.5);
       vec4 wt=texture2D(uWt,vec2((min(zid,15.)+.5)/16.,.5));
       float wet=wt.r;
       float n=fbm(vW.xz*1.6),n2=vn(vW.xz*9.),n3=vn(vW.xz*22.);
-      vec3 soil=mix(vec3(.62,.42,.26),vec3(.30,.18,.11),wet)*(.78+.38*n)*(.9+.14*n2);
+      vec3 soil=mix(vec3(.66,.36,.23),vec3(.34,.15,.09),wet)*(.78+.38*n)*(.9+.14*n2);
       soil=mix(soil,soil*vec3(.85,.9,.7),smoothstep(.55,.8,n3)*.35);
       float dry=uDry*(1.-wet);
       float cr=smoothstep(.035,0.,abs(vn(vW.xz*3.3)-.5))+smoothstep(.03,0.,abs(vn(vW.xz*7.1+5.)-.5))*.6;
       soil=mix(soil,soil*1.22+vec3(.07,.05,.03),dry*.55);
       soil=mix(soil,soil*.42,clamp(cr,0.,1.)*dry);
-      vec3 road=mix(vec3(.82,.68,.50),vec3(.50,.37,.25),uRoadWet*.75)*(.86+.22*n)*(.94+.12*n2);
+      vec3 road=mix(vec3(.80,.58,.42),vec3(.50,.30,.20),uRoadWet*.75)*(.86+.22*n)*(.94+.12*n2);
       float pud=smoothstep(.56,.68,fbm(vW.xz*.8+3.))*uRoadWet;
       road=mix(road,vec3(.30,.26,.22),pud*.85);
       vec3 grass=mix(vec3(.44,.52,.24),vec3(.29,.44,.17),clamp(uRoadWet*.6+n*.5,0.,1.));
       grass=mix(grass,vec3(.66,.58,.34),uDry*.65)*(.82+.3*n2)*(.92+.16*n3);
-      vec3 bare=mix(vec3(.84,.70,.53),vec3(.50,.35,.23),wet)*(.88+.2*n);
+      vec3 bare=mix(vec3(.76,.50,.35),vec3(.46,.25,.16),wet)*(.88+.2*n);
       float fur=sin(dot(vW.xz,vec2(.31,.95))*26.+n*2.);
       bare*=.9+.1*fur;
       bare=mix(bare,bare*1.12+vec3(.05),uDry*.4);
@@ -870,13 +1230,15 @@ function buildGround(){
       if(abs(zid-9.)<.5)col=mix(col,vec3(.70,.68,.62)*(.88+.18*n2),vK.x);
       col+=vec3(.55,.85,.30)*wt.b*(.07+.05*sin(uTime*3.))*(vK.x+vK.w);
       col=mix(col,col*vec3(.62,.82,1.08)+vec3(0.,.02,.05),wt.g*(.45+.15*sin(uTime*4.+vW.x*2.))*vK.x);
+      float ta=wt.a,tk=abs(ta*2.-1.);vec3 tc=ta<.5?mix(vec3(.86,.60,.30),vec3(.60,.42,.24),ta*2.):mix(vec3(.60,.42,.24),vec3(.15,.36,.50),ta*2.-1.);
+      col=mix(col,tc,uTint*(.15+.5*tk)*step(.01,ta)*(vK.x+vK.w));
       float gRough=.96-.4*wet*(vK.x+vK.w)-.6*pud*vK.y-.12*uRoadWet;
       vec4 diffuseColor=vec4(pow(col,vec3(2.2)),1.);`).replace('float roughnessFactor = roughness;','float roughnessFactor = clamp(gRough,.25,1.);');
   };
   ground=new THREE.Mesh(g,m);ground.receiveShadow=true;ground.name='ground';
   scene.add(ground);
 }
-const GU={uDry:{value:0},uSel:{value:-1}};
+const GU={uDry:{value:0},uSel:{value:-1},uTint:{value:0}};
 
 /* ---------- khối đế (lát cắt đất) + mặt bàn ---------- */
 function buildBase(){
@@ -935,7 +1297,7 @@ function ribbon(L,width,yOff){
 }
 function buildWater(){
   waterMat=mkWaterMat();
-  [[CR1,.42],[CR2,.32]].forEach(([L,w])=>{
+  [[CR1,.42]].forEach(([L,w])=>{
     const bank=new THREE.Mesh(ribbon(L,w+.22,.03),new THREE.MeshStandardMaterial({color:'#7C6A4E',roughness:1}));bank.receiveShadow=true;scene.add(bank);
     const m=new THREE.Mesh(ribbon(L,w,.07),waterMat);m.receiveShadow=true;scene.add(m);
   });
@@ -962,101 +1324,59 @@ const lin=c=>{const k=new THREE.Color(c);return[k.r,k.g,k.b]};
 const mixc=(a,b,t)=>[lerp(a[0],b[0],t),lerp(a[1],b[1],t),lerp(a[2],b[2],t)];
 function glowTex(){const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.25,'rgba(255,255,255,.65)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,64,64);const t=new THREE.CanvasTexture(c);return t}
 function blobTex(){const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(0,0,0,.62)');g.addColorStop(.55,'rgba(0,0,0,.28)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c)}
+function basinTex(){const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(58,26,14,.0)');g.addColorStop(.18,'rgba(58,26,14,.55)');g.addColorStop(.72,'rgba(70,32,18,.42)');g.addColorStop(.86,'rgba(150,80,45,.35)');g.addColorStop(1,'rgba(150,80,45,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c)}
 function discTex(){const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');const g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,255,255,.28)');g.addColorStop(.86,'rgba(255,255,255,.12)');g.addColorStop(.94,'rgba(255,255,255,.55)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(c)}
 let GLOW;
 
-/* ---------- cây cà phê / cau / cây rừng ---------- */
+/* ---------- cà phê cây con (trồng 7/2026) ---------- */
+// Vườn mới trồng: cây con cao khoảng nửa mét, vài tầng lá đối, chưa có quả. Không vẽ cây cau hay cây đã lớn.
 function coffeeGeo(det){
-  const L0=lin('#0F2E0D'),L1=lin('#2F6A1A'),parts=[];
-  const leaf=(r,x,y,z,sy,s)=>{const g=new THREE.IcosahedronGeometry(r,det);jitter(g,r*.32,s);g.scale(1,sy,1);g.translate(x,y,z);return g};
-  [[.27,0,.38,0,1.15],[.21,.07,.66,-.03,1.05],[.19,-.12,.28,.1,1],[.17,.13,.3,.11,1]].forEach((a,i)=>parts.push(paint(leaf(a[0],a[1],a[2],a[3],a[4],i+1),(x,y)=>mixc(L0,L1,clamp(y/.85,0,1)))));
-  const tr=new THREE.CylinderGeometry(.022,.032,.18,5);tr.translate(0,.09,0);parts.push(paint(tr,()=>lin('#4A3322')));
-  const red=lin('#B3261E'),yel=lin('#C9A227');
-  [[.2,.42,.12],[-.18,.35,.16],[.05,.55,.2],[.24,.62,-.02],[-.06,.22,-.25],[-.24,.5,-.06]].forEach((p,i)=>{const g=new THREE.IcosahedronGeometry(.04,0);g.translate(p[0],p[1],p[2]);parts.push(paint(g,()=>i%3===2?yel:red))});
-  return merge(parts);
-}
-function palmGeo(){
-  const parts=[];
-  const tr=new THREE.CylinderGeometry(.035,.055,3.1,6,8);tr.translate(0,1.55,0);
-  parts.push(paint(tr,(x,y)=>{const b=(Math.sin(y*26)>.6)?.82:1;return mixc(lin('#8C8172'),lin('#B5AD9C'),y/3.1).map(v=>v*b)}));
-  const cs=new THREE.CylinderGeometry(.072,.06,.5,6);cs.translate(0,3.32,0);parts.push(paint(cs,()=>lin('#5E8A2C')));
-  const G0=lin('#1E4211'),G1=lin('#4E7A22');
-  for(let k=0;k<9;k++){
-    const a=k/9*Math.PI*2+Math.sin(k*3.1)*.25,ca=Math.cos(a),sa=Math.sin(a),px=-sa,pz=ca;
-    const len=.78+((k*37)%5)*.05,up=.42+((k*13)%4)*.06;const n=7,pos=[],col=[];
-    for(let i=0;i<=n;i++){const t=i/n,r=t*len,y=3.5+up*t-1.25*t*t,w=.15*Math.sin(Math.PI*Math.min(1,t*1.08))+.015;
-      const cx=ca*r,cz=sa*r;pos.push([cx+px*w,y-.06*t,cz+pz*w],[cx,y+.05,cz],[cx-px*w,y-.06*t,cz-pz*w]);col.push(mixc(G0,G1,t),mixc(G0,G1,t*.8),mixc(G0,G1,t))}
-    const P=[],C=[];
-    const tri=(a,b,c)=>{[a,b,c].forEach(q=>{P.push(...pos[q]);C.push(...col[q])})};
-    for(let i=0;i<n;i++){const o=i*3,q=o+3;tri(o,q,o+1);tri(o+1,q,q+1);tri(o+1,q+1,o+2);tri(o+2,q+1,q+2);
-      tri(o,o+1,q);tri(o+1,q+1,q);tri(o+1,o+2,q+1);tri(o+2,q+2,q+1)}
-    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('color',new THREE.Float32BufferAttribute(C,3));g.computeVertexNormals();parts.push(g);
-  }
-  return merge(parts);
-}
-function treeGeo(det,s){
-  const A=lin('#0E2A0D'),B=lin('#3A6A1E'),parts=[];
-  const c1=new THREE.IcosahedronGeometry(1,det);jitter(c1,.32,s);c1.scale(1,.86,1);c1.translate(0,1.75,0);
-  const c2=new THREE.IcosahedronGeometry(.7,det);jitter(c2,.3,s+2);c2.translate(.45,2.25,.15);
-  const c3=new THREE.IcosahedronGeometry(.62,det);jitter(c3,.3,s+4);c3.translate(-.5,1.45,-.25);
-  [c1,c2,c3].forEach(g=>parts.push(paint(g,(x,y)=>mixc(A,B,clamp((y-.9)/2.1,0,1)))));
-  const t=new THREE.CylinderGeometry(.07,.12,1.3,6);t.translate(0,.65,0);parts.push(paint(t,()=>lin('#5A4330')));
+  const L0=lin('#0B2A0C'),L1=lin('#2C6418'),parts=[];
+  const st=new THREE.CylinderGeometry(.009,.014,.30,4);st.translate(0,.15,0);parts.push(paint(st,()=>lin('#5C6B2E')));
+  // tầng lá đối, mỗi tầng xoay 90°, lá dưới to hơn và chúc xuống
+  const tiers=[[.07,.115,.0,-.28],[.13,.10,Math.PI/2,-.2],[.19,.085,0,-.08],[.25,.06,Math.PI/2,.12]];
+  tiers.forEach((t,ti)=>{[1,-1].forEach((sd,j)=>{
+    const g=new THREE.SphereGeometry(1,det?6:4,2);g.scale(t[1],.008,t[1]*.42);
+    g.translate(t[1]*.95,0,0);g.rotateZ(t[3]);g.rotateY(t[2]+(sd<0?Math.PI:0)+(ti*.35));g.translate(0,t[0],0);
+    parts.push(paint(g,(x,y,z)=>mixc(L0,L1,clamp(.35+ti*.18+Math.abs(x+z)*1.5,0,1))))})});
+  const tip=new THREE.SphereGeometry(.028,4,2);tip.scale(1,1.6,1);tip.translate(0,.31,0);parts.push(paint(tip,()=>lin('#6FA83A')));
   return merge(parts);
 }
 
 const DV=[];// thiết bị (toạ độ cảnh)
-let coffeeMesh,palmMesh,treeMeshes=[],blobMesh,coffeeByZone=[];
+let coffeeMesh,basinMesh,blobMesh,coffeeByZone=[];
 function placeVeg(){
   DEV.forEach(d=>{const w=toW(d.uv);d.x=w[0];d.z=w[1];d.y=H(d.x,d.z);d.zone=zoneAt(d.x,d.z)});
   const nearDev=(x,z,r)=>DEV.some(d=>(d.x-x)**2+(d.z-z)**2<r*r);
-  const coffee=[],palm=[],trees=[];
+  const coffee=[];
   for(let zi=0;zi<NZ;zi++){
     coffeeByZone[zi]=[];
     const P=ZP[zi],a=ZD[zi].ang,d0=Math.cos(a),d1=Math.sin(a),p0=-d1,p1=d0;
     let umin=1e9,umax=-1e9,vmin=1e9,vmax=-1e9;
     P.forEach(q=>{const u=q[0]*d0+q[1]*d1,v=q[0]*p0+q[1]*p1;umin=Math.min(umin,u);umax=Math.max(umax,u);vmin=Math.min(vmin,v);vmax=Math.max(vmax,v)});
-    const sr=LOW?.8:.62,sa=LOW?.6:.45;let row=0;
+    const sr=LOW?.74:.62,sa=LOW?.56:.47;let row=0;
     for(let v=vmin+sr*.5;v<vmax;v+=sr,row++){let k=0;
       for(let u=umin+((row%2)*sa*.5);u<umax;u+=sa,k++){
         const x=u*d0+v*p0+(rnd()-.5)*.06,z=u*d1+v*p1+(rnd()-.5)*.06;
-        if(!inPoly(x,z,P)||dPoly(x,z,P)<RW+.26||nearDev(x,z,.7))continue;
-        if(rnd()<.03)continue;
-        const o={x,z,y:H(x,z),s:.82+rnd()*.36,r:rnd()*6.28,zi};coffee.push(o);coffeeByZone[zi].push(o);
-        if(row%5===2&&k%6===3){const px=x+p0*sr*.5,pz=z+p1*sr*.5;if(inPoly(px,pz,P)&&dPoly(px,pz,P)>RW+.4&&!nearDev(px,pz,1))palm.push({x:px,z:pz,y:H(px,pz),s:.85+rnd()*.3,r:rnd()*6.28})}
+        if(!inPoly(x,z,P)||dPoly(x,z,P)<RW+.12||dRoad(x,z)<RW+.12||DEV.some(d=>d.k!=='cam'&&(d.x-x)**2+(d.z-z)**2<.144))continue;
+        const o={x,z,y:H(x,z),s:.82+rnd()*.36,r:rnd()*6.28,zi,i:coffee.length};coffee.push(o);coffeeByZone[zi].push(o);
       }}
   }
-  const okTree=(x,z,cl)=>inPoly(x,z,OUT)&&dLine(x,z,CR1)>.75&&dLine(x,z,CR2)>.6&&!inPond(x,z,.9)&&!nearDev(x,z,cl||1.1)&&!(Math.abs(x-PC[0]+1.5)<3.5&&Math.abs(z-PC[1]+1.9)<3.4&&x<PC[0]-1.2);
-  const notCrop=(x,z)=>{const zi=zoneAt(x,z);return zi<0||(zi<8&&dPoly(x,z,ZP[zi])<RW-.05)};
-  // hàng cây viền
-  const st=LOW?1.25:.85;
-  for(let i=0;i<OUT.length;i++){const a=OUT[i],b=OUT[(i+1)%OUT.length];const L=Math.hypot(b[0]-a[0],b[1]-a[1]);let nx=-(b[1]-a[1])/L,nz=(b[0]-a[0])/L;
-    const mx=(a[0]+b[0])/2,mz=(a[1]+b[1])/2;if(!inPoly(mx+nx*.5,mz+nz*.5,OUT)){nx=-nx;nz=-nz}
-    for(let t=0;t<L;t+=st*(.7+rnd()*.6)){const o=.45+rnd()*.5;const x=a[0]+(b[0]-a[0])*t/L+nx*o,z=a[1]+(b[1]-a[1])*t/L+nz*o;
-      if(okTree(x,z)&&notCrop(x,z))trees.push({x,z,y:H(x,z),s:.45+rnd()*.45,r:rnd()*6.28})}}
-  // cây rải trong khoảng cỏ
-  for(let i=0;i<(LOW?900:1800);i++){const x=BOX.x0+rnd()*(BOX.x1-BOX.x0),z=BOX.z0+rnd()*(BOX.z1-BOX.z0);
-    if(zoneAt(x,z)>=0||!okTree(x,z,1.3))continue;let dm=1e9;for(const P of ZP)dm=Math.min(dm,dPoly(x,z,P));if(dm<RW+.3)continue;
-    if(rnd()<.7)trees.push({x,z,y:H(x,z),s:.5+rnd()*.55,r:rnd()*6.28})}
-  // dải rừng trong khu đất trống
-  const f0=FOR[0],f1=FOR[1],fl=Math.hypot(f1[0]-f0[0],f1[1]-f0[1]);
-  for(let t=0;t<fl;t+=.55){const s=(rnd()-.5)*1.3,x=f0[0]+(f1[0]-f0[0])*t/fl+s*.95,z=f0[1]+(f1[1]-f0[1])*t/fl-s*.3;trees.push({x,z,y:H(x,z),s:.55+rnd()*.5,r:rnd()*6.28})}
 
   const M=new THREE.Matrix4(),Q=new THREE.Quaternion(),S=new THREE.Vector3(),T=new THREE.Vector3(),E=new THREE.Euler(),C=new THREE.Color();
-  const fill=(mesh,arr,colorFn)=>{arr.forEach((o,i)=>{E.set((rnd()-.5)*.08,o.r,(rnd()-.5)*.08);Q.setFromEuler(E);S.setScalar(o.s);T.set(o.x,o.y-.02,o.z);M.compose(T,Q,S);mesh.setMatrixAt(i,M);if(colorFn){colorFn(C,o);mesh.setColorAt(i,C)}});mesh.instanceMatrix.needsUpdate=true;if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true;mesh.castShadow=true;mesh.receiveShadow=true;scene.add(mesh)};
-  coffeeMesh=new THREE.InstancedMesh(coffeeGeo(LOW?0:1),swayMat({},1/.85,.2,1,9),coffee.length);
-  fill(coffeeMesh,coffee,(c,o)=>{const v=.82+rnd()*.3;c.setRGB(v*(.95+rnd()*.12),v,v*(.9+rnd()*.15))});
-  palmMesh=new THREE.InstancedMesh(palmGeo(),swayMat({side:THREE.DoubleSide,roughness:.6},1/3.6,.45,.6,3),palm.length);
-  fill(palmMesh,palm,(c)=>{const v=.85+rnd()*.25;c.setRGB(v,v,v*.95)});
-  const tg=[treeGeo(LOW?0:1,1),treeGeo(LOW?0:1,5)];const tm=swayMat({roughness:.8},1/3,.25,.35,2.6);
-  const halves=[trees.filter((_,i)=>i%2===0),trees.filter((_,i)=>i%2===1)];
-  halves.forEach((arr,h)=>{const m=new THREE.InstancedMesh(tg[h],tm,arr.length);fill(m,arr,(c)=>{const t=rnd();c.setRGB(.75+t*.3,.78+t*.22,.62+rnd()*.25)});treeMeshes.push(m)});
-  // bóng tiếp xúc dưới gốc
-  const all=coffee.concat(palm.map(p=>({x:p.x,z:p.z,y:p.y,s:.5}))).concat(trees.map(t=>({x:t.x,z:t.z,y:t.y,s:t.s*2.6})));
-  const bg=new THREE.PlaneGeometry(1,1);bg.rotateX(-Math.PI/2);
-  blobMesh=new THREE.InstancedMesh(bg,new THREE.MeshBasicMaterial({map:blobTex(),transparent:true,depthWrite:false,opacity:.75,polygonOffset:true,polygonOffsetFactor:-2}),all.length);
-  all.forEach((o,i)=>{T.set(o.x,o.y+.03,o.z);S.set(o.s*.95,1,o.s*.95);Q.identity();M.compose(T,Q,S);blobMesh.setMatrixAt(i,M)});
-  blobMesh.renderOrder=1;scene.add(blobMesh);
-  STATS.coffee=coffee.length;STATS.palm=palm.length;STATS.tree=trees.length;
+  const fill=(mesh,arr,colorFn)=>{arr.forEach((o,i)=>{E.set((rnd()-.5)*.08,o.r,(rnd()-.5)*.08);Q.setFromEuler(E);S.setScalar(o.s);T.set(o.x,o.y-.02,o.z);M.compose(T,Q,S);mesh.setMatrixAt(i,M);if(colorFn){colorFn(C,o);mesh.setColorAt(i,C)}});mesh.instanceMatrix.needsUpdate=true;if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true;mesh.castShadow=!LOW;mesh.receiveShadow=true;scene.add(mesh)};
+  coffeeMesh=new THREE.InstancedMesh(coffeeGeo(LOW?0:1),swayMat({roughness:.5},1/.32,.12,1,14),coffee.length);
+  fill(coffeeMesh,coffee,(c,o)=>{const v=.62+rnd()*.2;o.b=[v*(.95+rnd()*.12),v,v*(.9+rnd()*.15)];c.setRGB(o.b[0],o.b[1],o.b[2])});
+  // bồn gốc: vòng đất xới sẫm màu quanh mỗi cây con
+  const bg=new THREE.CircleGeometry(.5,14);bg.rotateX(-Math.PI/2);
+  basinMesh=new THREE.InstancedMesh(bg,new THREE.MeshBasicMaterial({map:basinTex(),transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2}),coffee.length);
+  coffee.forEach((o,i)=>{T.set(o.x,o.y+.025,o.z);S.set(.34,1,.34);Q.identity();M.compose(T,Q,S);basinMesh.setMatrixAt(i,M)});
+  basinMesh.renderOrder=1;scene.add(basinMesh);
+  const sh=new THREE.PlaneGeometry(1,1);sh.rotateX(-Math.PI/2);
+  blobMesh=new THREE.InstancedMesh(sh,new THREE.MeshBasicMaterial({map:blobTex(),transparent:true,depthWrite:false,opacity:.55,polygonOffset:true,polygonOffsetFactor:-3}),coffee.length);
+  coffee.forEach((o,i)=>{T.set(o.x,o.y+.03,o.z);S.set(.3*o.s,1,.3*o.s);Q.identity();M.compose(T,Q,S);blobMesh.setMatrixAt(i,M)});
+  blobMesh.renderOrder=2;scene.add(blobMesh);
+  STATS.coffee=coffee.length;
 }
 const STATS={};
 
@@ -1204,39 +1524,39 @@ function ripple(x,y,z,color,r,dur,vertical,wave){
   const par=wave?LORA_G:scene;if(!vertical)m.rotation.x=-Math.PI/2;m.position.set(x,y,z);m.renderOrder=4;par.add(m);let t=0;
   FX.push(dt=>{t+=dt/dur;const e=wave?Math.min(t,1):1-Math.pow(1-Math.min(t,1),3);m.scale.setScalar(.15+e*r);m.material.opacity=(1-t)*.95;if(t>=1){par.remove(m);m.material.dispose();return false}return true});
 }
-/* đường sóng LoRa: mỗi cảm biến một cung nối về trạm IoT, vạch sáng chạy về trạm */
-const LINKS=[];let hubWave=0,hubBase=null;
+/* sóng LoRa: cung mảnh về trạm, vệt sáng có đuôi chạy dọc cung, vòng phát sóng tại điểm đo */
+const LINKS=[];let hubBase=null;
 function buildLinks(){
   scene.add(LORA_G);
-  const vs=`uniform float uW;varying float vX;void main(){vX=uv.x;vec4 c=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*modelViewMatrix*vec4(position+normal*uW*-c.z,1.);}`;
-  const W0=MOB?.0032:.0016,W1=MOB?.0052:.0026;
-  const fs=`uniform float uTime,uHot,uN;uniform vec3 uC;varying float vX;
-    void main(){float d=fract(vX*uN-uTime*.8);float a=smoothstep(0.,.15,d)*smoothstep(.65,.45,d);
-      gl_FragColor=vec4(mix(uC,vec3(1.),uHot*.65),.62+.38*max(a,uHot));}`;
+  const SP=.26,W0=MOB?.0016:.00085;
+  const head=`float hd(){return fract(uTime*uS+uP)/.8;}`;
+  const vs=`uniform float uW,uTime,uS,uP,uHot;varying float vX;${head}
+    void main(){vX=uv.x;float d=hd()-vX;float k=(d>=0.&&d<.2)?1.-d/.2:0.;vec4 c=modelViewMatrix*vec4(position,1.);
+      float w=uW*(1.+k*k*2.4+uHot*1.4);gl_Position=projectionMatrix*modelViewMatrix*vec4(position+normal*w*-c.z,1.);}`;
+  const fs=`uniform float uTime,uS,uP,uHot,uBase;uniform vec3 uC;varying float vX;${head}
+    void main(){float d=hd()-vX;float tail=d>=0.?exp(-d*11.):0.;float core=smoothstep(.022,0.,abs(d));
+      float a=uBase*smoothstep(0.,.06,vX)+tail*.95+uHot*.3;
+      gl_FragColor=vec4(mix(uC,vec3(1.),clamp(core*.95+uHot*.25,0.,1.)),clamp(a,0.,1.));}`;
+  const rs=`uniform float uTime,uS,uP,uHub;uniform vec3 uC;varying vec2 vU;
+    void main(){float r=length(vU-.5)*2.;float p=fract(uTime*uS+uP);float a=0.;
+      for(int i=0;i<3;i++){float e=uHub>.5?fract(p*1.5+float(i)/3.):(p-float(i)*.05)/.3;if(e>0.&&e<1.)a+=smoothstep(.05,0.,abs(r-e))*(1.-e)*(1.-e);}
+      gl_FragColor=vec4(uC,clamp(a,0.,1.)*.9);}`;
+  const rv=`varying vec2 vU;void main(){vU=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+  const col=new THREE.Color('#12B5C9');let i=0;
+  const disc=(x,y,z,r,u)=>{const g=new THREE.CircleGeometry(r,40);const m=new THREE.Mesh(g,new THREE.ShaderMaterial({uniforms:u,vertexShader:rv,fragmentShader:rs,transparent:true,depthTest:false,depthWrite:false,side:THREE.DoubleSide}));m.rotation.x=-Math.PI/2;m.position.set(x,y,z);m.renderOrder=3;m.frustumCulled=false;return m};
   DEV.forEach(d=>{if(d.k!=='soil'&&d.k!=='water'&&d.k!=='weather')return;
-    const from=d.top,c=new THREE.Vector3().addVectors(from,hubTop).multiplyScalar(.5);const len=from.distanceTo(hubTop);c.y=Math.max(from.y,hubTop.y)+2.2+len*.12;
-    const cv=new THREE.QuadraticBezierCurve3(from.clone(),c,hubTop.clone());
-    const u={uW:{value:W0},uTime:U.uTime,uHot:{value:0},uN:{value:Math.max(2,Math.round(len/2.2))},uC:{value:new THREE.Color(KCOL[d.k])}};
+    const from=d.top,c=new THREE.Vector3().addVectors(from,hubTop).multiplyScalar(.5),len=from.distanceTo(hubTop);c.y=Math.max(from.y,hubTop.y)+1.2+len*.2;
+    const cv=new THREE.QuadraticBezierCurve3(from.clone(),c,hubTop.clone());const P={value:(i++*.137)%1};
+    const u={uW:{value:W0},uTime:U.uTime,uS:{value:SP},uP:P,uHot:{value:0},uBase:{value:.24},uC:{value:col}};
     const g=new THREE.Group();
-    const tb=new THREE.TubeGeometry(cv,48,.001,6,false);
-    const cs=new THREE.Mesh(tb,new THREE.ShaderMaterial({uniforms:{uW:{value:W1}},vertexShader:vs,fragmentShader:`void main(){gl_FragColor=vec4(.03,.07,.04,.5);}`,transparent:true,depthTest:false,depthWrite:false}));cs.renderOrder=3;cs.frustumCulled=false;g.add(cs);
-    const ln=new THREE.Mesh(tb,new THREE.ShaderMaterial({uniforms:u,vertexShader:vs,fragmentShader:fs,transparent:true,depthTest:false,depthWrite:false}));ln.renderOrder=4;ln.frustumCulled=false;g.add(ln);
+    const ln=new THREE.Mesh(new THREE.TubeGeometry(cv,96,.001,5,false),new THREE.ShaderMaterial({uniforms:u,vertexShader:vs,fragmentShader:fs,transparent:true,depthTest:false,depthWrite:false}));ln.renderOrder=4;ln.frustumCulled=false;g.add(ln);
+    g.add(disc(d.x,d.y+.25,d.z,2.1,{uTime:U.uTime,uS:{value:SP},uP:P,uHub:{value:0},uC:{value:col}}));
     LORA_G.add(g);LINKS.push({d,g,u,hot:0})});
   const h=DEV.find(d=>d.k==='iot');hubBase=new THREE.Vector3(h.x,h.y+.4,h.z);
+  LORA_G.add(disc(h.x,h.y+.3,h.z,3.4,{uTime:U.uTime,uS:{value:.18},uP:{value:0},uHub:{value:1},uC:{value:col}}));
 }
 function updLinks(dt){if(!UI.lora||!SHOW.iot)return;
-  LINKS.forEach(l=>{if(l.hot>0){l.hot=Math.max(0,l.hot-dt/1.5);l.u.uHot.value=l.hot}});
-  hubWave-=dt;if(hubWave<=0){hubWave=2.2;ripple(hubBase.x,hubBase.y,hubBase.z,'#F2FFF9',34,3.4,false,true)}}
-const pkPool=[];
-function packet(from,to,color,dur,done){
-  const lg=(c,z)=>{const x=glowSprite(c,z);x.material.blending=THREE.NormalBlending;x.material.depthTest=false;x.renderOrder=6;return x};
-  const sp=lg(color,2.2),tr=[lg('#ffffff',1),lg(color,1.4),lg(color,.9)];scene.add(sp);tr.forEach(s=>scene.add(s));
-  const c=new THREE.Vector3().addVectors(from,to).multiplyScalar(.5);c.y=Math.max(from.y,to.y)+2.2+from.distanceTo(to)*.12;
-  const P=t=>{const u=1-t;return new THREE.Vector3(u*u*from.x+2*u*t*c.x+t*t*to.x,u*u*from.y+2*u*t*c.y+t*t*to.y,u*u*from.z+2*u*t*c.z+t*t*to.z)};
-  let t=0;
-  FX.push(dt=>{t+=dt/dur;const k=Math.min(t,1);sp.position.copy(P(k));tr[0].position.copy(P(k));tr[1].position.copy(P(Math.max(0,k-.05)));tr[2].position.copy(P(Math.max(0,k-.1)));
-    if(t>=1){[sp,...tr].forEach(s=>{scene.remove(s);s.material.dispose()});done&&done();return false}return true});
-}
+  LINKS.forEach(l=>{if(l.hot>0){l.hot=Math.max(0,l.hot-dt/1.6);l.u.uHot.value=l.hot}})}
 function beam(p,color){
   const m=new THREE.Mesh(new THREE.CylinderGeometry(.07,.07,1,8,1,true),new THREE.MeshBasicMaterial({color,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));
   scene.add(m);let t=0;
@@ -1366,7 +1686,7 @@ function buildLedGlows(){LEDS.forEach(l=>{const c=l.k==='rec'?'#FF4A3A':l.k==='l
 /* ================= MÔ PHỎNG DỮ LIỆU ================= */
 const ENV={min:450,play:false,w:'clear',ws:3,wd:45,wsNow:3,T:19.5,RH:92,rain:0,lux:0,P:927.6,flash:0,nextFlash:3,smkE:0,pk:0,sync:0};
 const WX={
-  clear:{cl:1,rain:0,dT:0,rh:0,gray:0,fog:[120,440],clouds:3,dry:0},
+  clear:{cl:1,rain:0,dT:0,rh:0,gray:0,fog:[120,440],clouds:0,dry:0},
   cloud:{cl:.42,rain:0,dT:-2,rh:6,gray:.22,fog:[95,380],clouds:13,dry:0},
   rain:{cl:.2,rain:9,dT:-4.5,rh:14,gray:.48,fog:[55,250],clouds:16,dry:0},
   storm:{cl:.1,rain:36,dT:-5.5,rh:16,gray:.68,fog:[45,210],clouds:16,dry:0},
@@ -1388,24 +1708,23 @@ function readDev(d){
 }
 function pinVal(d){
   const r=d.r;if(!r)return'…';
+  if(d.k==='soil'){const m=METRIC[LM.metric],v=LM.on?d.node&&d.node[LM.metric]:r[{moisture:'vwc',temperature:'t',ph:'ph',ec:'ec'}[LM.metric]];return v==null?'–':fmt(v,m.d)+m.u.replace(' µS/cm','')}
   if(d.k==='soil')return fmt(r.vwc)+'%';
   if(d.k==='water')return'pH '+fmt(r.ph,1);
   if(d.k==='weather')return fmt(r.T)+'°C';
   return'';
 }
 function sendPacket(d,cb){
-  const from=d.top.clone();
-  if(UI.lora&&SHOW.iot&&devOn(d)){ripple(d.x,d.y+.3,d.z,KCOL[d.k],5,1.1,false,true);const l=LINKS.find(l=>l.d===d);if(l)l.hot=1;
-    packet(from,hubTop,KCOL[d.k],1.05+from.distanceTo(hubTop)*.02,()=>{ripple(hubBase.x,hubBase.y,hubBase.z,'#7ED8C8',6,1.1,false,true);arrived(cb)})}
-  else setTimeout(()=>arrived(cb),700);
+  const l=LINKS.find(l=>l.d===d);if(l&&UI.lora&&SHOW.iot&&devOn(d))l.hot=1;
+  setTimeout(()=>arrived(cb),800);
 }
 function arrived(cb){ENV.pk++;ENV.sync++;$('#pk').textContent=fmtI(ENV.pk);cb&&cb();
-  if(ENV.sync>=9){ENV.sync=0;if(SHOW.iot)beam(hubTop,'#B5E383');log('s','<b>IOT-HUB</b> → Farmblock Cloud: đồng bộ 9 bản ghi')}}
+  if(ENV.sync>=9&&!LM.on){ENV.sync=0;if(SHOW.iot)beam(hubTop,'#B5E383');log('s','<b>IOT-HUB</b> → Farmblock Cloud: đồng bộ 9 bản ghi')}}
 function measure(d,manual){
   if(d.busy)return;d.busy=true;setPin(d);
   if(devOn(d)){ripple(d.x,d.y+.08,d.z,KCOL[d.k],2.6,1.2);
   if(manual)setTimeout(()=>ripple(d.x,d.y+.08,d.z,KCOL[d.k],2.6,1.2),350)}
-  sound.blip();
+  if(manual)sound.blip();
   setTimeout(()=>sendPacket(d,()=>{
     const prev=d.r;d.r=readDev(d);d.at=clockStr(ENV.min);d.busy=false;
     const hv=d.k==='soil'?d.r.vwc:d.k==='water'?d.r.ec:d.r.T;d.hist.push(hv);if(d.hist.length>40)d.hist.shift();
@@ -1428,16 +1747,7 @@ function autoTelemetry(dt){
 }
 
 /* ---------- tưới ---------- */
-function irrigating(zs){return zs.some(i=>ZS[i].irr>0)}
 function selZones(){return SEL.z<0?[0,1,2,3,4,5,6,7]:SEL.z<NZ?[SEL.z]:[]}
-function startIrr(zs){
-  const fert=$('#fert').checked;
-  zs.forEach(i=>{const z=ZS[i];z.irr=LOW?12:14;z.irrT=z.irr;z.fert=fert;z.v0=z.vwc;IRR[i].visible=true;z.lastIrr=clockStr(ENV.min)});
-  log('i',`Bắt đầu tưới thử <b>${zs.length===8?'toàn vườn':ZNAME[zs[0]]}</b>${fert?' kèm châm phân':''} · van mở từ hồ chứa`);
-  ripple(PC[0],pondWater.position.y+.05,PC[1],'#51ADCA',3,1.4);
-  sound.sprinkle(true);updButtons();
-}
-function stopIrr(zs){zs.forEach(i=>{if(ZS[i].irr>0)ZS[i].irr=.01});}
 function endIrr(i){
   const z=ZS[i];
   log('i',`Kết thúc tưới <b>${ZNAME[i]}</b> · độ ẩm đất ${fmt(z.v0)}% → ${fmt(z.vwc)}%`);
@@ -1508,36 +1818,39 @@ function applyLight(dt){
 
 /* ================= ÂM THANH (tự tổng hợp, không tải file) ================= */
 const sound=(()=>{
-  let ctx=null,on=false,master,wind,rainG,spr,nb;
-  function noise(){const b=ctx.createBuffer(1,ctx.sampleRate*2,ctx.sampleRate),d=b.getChannelData(0);let l=0;for(let i=0;i<d.length;i++){const w=Math.random()*2-1;l=(l+.02*w)/1.02;d[i]=w*.5+l*3}return b}
-  function loop(filterType,freq,q){const s=ctx.createBufferSource();s.buffer=nb;s.loop=true;const f=ctx.createBiquadFilter();f.type=filterType;f.frequency.value=freq;f.Q.value=q||.7;const g=ctx.createGain();g.gain.value=0;s.connect(f);f.connect(g);g.connect(master);s.start();return{g,f}}
-  function init(){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=.8;master.connect(ctx.destination);nb=noise();
-    wind=loop('lowpass',380,.6);rainG=loop('highpass',1400,.5);spr=loop('bandpass',3200,1.2)}
-  function tone(f0,f1,dur,type,vol,delay){if(!on)return;const t=ctx.currentTime+(delay||0);const o=ctx.createOscillator(),g=ctx.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+dur);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);g.connect(master);o.start(t);o.stop(t+dur+.05)}
-  let birdT=2,crT=1,sprOn=false;
+  let ctx=null,on=false,master,wet,wind,rainG,nb;
+  const MV=.4;
+  function noise(){const b=ctx.createBuffer(1,ctx.sampleRate*2,ctx.sampleRate),d=b.getChannelData(0);let l=0;for(let i=0;i<d.length;i++){const w=Math.random()*2-1;l=(l+.02*w)/1.02;d[i]=l*3.2}return b}
+  function loop(freq){const s=ctx.createBufferSource();s.buffer=nb;s.loop=true;const f=ctx.createBiquadFilter();f.type='lowpass';f.frequency.value=freq;const g=ctx.createGain();g.gain.value=0;s.connect(f);f.connect(g);g.connect(master);s.start();return{g,f}}
+  function init(){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=0;master.connect(ctx.destination);
+    // tiếng vọng nhẹ cho không gian rộng
+    wet=ctx.createGain();wet.gain.value=.12;const dl=ctx.createDelay(2);dl.delayTime.value=.42;const fb=ctx.createGain();fb.gain.value=.34;const dp=ctx.createBiquadFilter();dp.type='lowpass';dp.frequency.value=1800;wet.connect(dl);dl.connect(dp);dp.connect(fb);fb.connect(dl);dp.connect(master);
+    nb=noise();wind=loop(900);rainG=loop(2600)}
+  function tone(f0,f1,dur,vol,delay,atk){if(!on)return;const t=ctx.currentTime+(delay||0),a=atk||.03;const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+dur);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);g.connect(master);g.connect(wet);o.start(t);o.stop(t+dur+.05)}
+  let birdT=4,crT=4;
   return{
-    set(v){on=v;if(v&&!ctx)init();if(ctx){if(v)ctx.resume();master.gain.setTargetAtTime(v?.8:0,ctx.currentTime,.2)}},
+    set(v){on=v;if(v&&!ctx)init();if(ctx){if(v)ctx.resume();master.gain.setTargetAtTime(v?MV:0,ctx.currentTime,.8)}},
     upd(dt){if(!on||!ctx)return;const t=ctx.currentTime;
-      wind.g.gain.setTargetAtTime(Math.min(.5,.015+ENV.wsNow*.022),t,.3);wind.f.frequency.setTargetAtTime(260+ENV.wsNow*45,t,.3);
-      rainG.g.gain.setTargetAtTime(Math.min(.35,ENV.rain*.012),t,.4);spr.g.gain.setTargetAtTime(sprOn?.06:0,t,.3);
-      birdT-=dt;if(birdT<0){birdT=1.5+Math.random()*4;if(LT.day>.4&&ENV.rain<1&&ENV.wsNow<12){const f=2400+Math.random()*1600;for(let i=0;i<2+Math.floor(Math.random()*3);i++)tone(f,f*1.35,.09,'sine',.05,i*.13)}}
-      crT-=dt;if(crT<0){crT=.35+Math.random()*.4;if(LT.night>.5&&ENV.rain<1)for(let i=0;i<3;i++)tone(4300,4250,.035,'triangle',.018,i*.05)}
-      if(SMK.k>.3&&Math.random()<dt*14)tone(800+Math.random()*1500,200,.03,'square',.02);},
-    blip(){tone(1500,2300,.07,'sine',.04)},
-    thunder(){if(!on)return;const t=ctx.currentTime+.3+Math.random()*.6;const s=ctx.createBufferSource();s.buffer=nb;const f=ctx.createBiquadFilter();f.type='lowpass';f.frequency.value=140;const g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(1.4,t+.08);g.gain.exponentialRampToValueAtTime(.001,t+3);s.connect(f);f.connect(g);g.connect(master);s.start(t);s.stop(t+3.2)},
-    sprinkle(v){sprOn=v},
-    alarm(sec){for(let i=0;i<sec*2;i++){tone(880,880,.24,'square',.05,i*.5);tone(660,660,.24,'square',.05,i*.5+.25)}}
+      wind.g.gain.setTargetAtTime(Math.min(.03,.006+ENV.wsNow*.002),t,1.5);
+      rainG.g.gain.setTargetAtTime(Math.min(.04,ENV.rain*.003),t,1.5);
+      birdT-=dt;if(birdT<0){birdT=6+Math.random()*10;if(LT.day>.4&&ENV.rain<1&&ENV.wsNow<10){const f=2500+Math.random()*800;for(let i=0;i<2;i++)tone(f,f*1.1,.16,.006,i*.2,.04)}}
+      crT-=dt;if(crT<0){crT=2.2+Math.random()*2.5;if(LT.night>.5&&ENV.rain<1)tone(3800,3780,.2,.0015,0,.06)}
+      if(SMK.k>.3&&Math.random()<dt*2)tone(500+Math.random()*300,300,.08,.004);},
+    blip(){tone(1040,1040,.3,.006,0,.01)},
+    thunder(){if(!on)return;const t=ctx.currentTime+.3+Math.random()*.6;const s=ctx.createBufferSource();s.buffer=nb;const f=ctx.createBiquadFilter();f.type='lowpass';f.frequency.value=110;const g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.1,t+.5);g.gain.exponentialRampToValueAtTime(.001,t+4);s.connect(f);f.connect(g);g.connect(master);s.start(t);s.stop(t+4.2)},
+    sprinkle(){},
+    alarm(sec){for(let i=0;i<sec;i++){tone(880,880,.7,.014,i*1.1,.01);tone(698.46,698.46,.8,.012,i*1.1+.28,.01)}}
   }
 })();
 
 /* ================= GIAO DIỆN ================= */
-const UI={pins:true,zt:true,cov:false,tilt:!LOW,sound:false,lora:true};
+const UI={pins:true,zt:true,cov:false,sound:false,lora:true};
 // bật tắt theo loại thiết bị; điện thoại mặc định ẩn camera cho đỡ rối
-const SHOW={soil:true,water:true,weather:true,iot:true,cam:!MOB};
-const devOn=d=>SHOW[d.k]!==false||!!d.alarm;
+const SHOW={soil:true,water:true,weather:true,iot:true,cam:false};
+const devOn=d=>(SHOW[d.k]!==false&&!(LM.on&&(d.id==='WTR-02'||(d.k==='cam'&&!d.live))))||!!d.alarm;
 function applyDev(d){const on=devOn(d);if(d.obj)d.obj.visible=on;if(d.pin)d.pin.classList.toggle('off',!on);if(d.disc)d.disc.visible=UI.cov&&on}
 function syncLinks(){LINKS.forEach(l=>{l.g.visible=UI.lora&&SHOW.iot&&devOn(l.d)})}
-function setShow(k,v){SHOW[k]=v;const b=$(`.dc[data-k="${k}"]`);if(b)b.setAttribute('aria-pressed',String(v));DEV.forEach(d=>{if(d.k===k)applyDev(d)});syncLinks();if(!v&&INS.d&&INS.d.k===k&&!INS.d.alarm)closeInsp()}
+function setShow(k,v,quiet){SHOW[k]=v;if(!quiet){PREF.show=SHOW;savePref()}const b=$(`.dc[data-k="${k}"]`);if(b)b.setAttribute('aria-pressed',String(v));DEV.forEach(d=>{if(d.k===k)applyDev(d)});syncLinks();if(!v&&INS.d&&INS.d.k===k&&!INS.d.alarm)closeInsp()}
 const SEL={z:-1,d:-1};
 const INS={d:null,patrol:true,pan:0};
 
@@ -1553,15 +1866,15 @@ const LB=[];
 function buildLabels(){
   const root=$('#labels');
   ZD.forEach((z,i)=>{if(i===9)return;const el=document.createElement('button');el.className='zt'+(i===8?' bare':'');
-    el.innerHTML=i===8?'<b style="font-size:13px">Đất trống</b>':`<b>${z.id}</b><span>KHU ${z.id}</span>`;el.setAttribute('aria-label',ZNAME[i]);
+    el.innerHTML=i===8?'<b>Đất trống</b>':`<b>${z.id}</b><span></span>`;el.setAttribute('aria-label',ZNAME[i]);
     el.addEventListener('click',()=>selectZone(i));root.appendChild(el);
     const w=toW(z.lab);LB.push({el,p:new THREE.Vector3(w[0],H(w[0],w[1])+(i===8?1.6:1.9),w[1]),z:i,ox:0})});
-  DEV.forEach((d,i)=>{const el=document.createElement('button');el.className='dp '+d.k;el.style.setProperty('--c',KCOL[d.k]);
+  DEV.forEach((d,i)=>{const el=document.createElement('button');el.className='dp '+d.k;
     el.innerHTML=`<span class="gem"><svg aria-hidden="true"><use href="#${KICON[d.k]}"/></svg></span>${d.k==='soil'||d.k==='water'||d.k==='weather'?'<span class="vl" hidden>…</span>':''}`;
     el.setAttribute('aria-label',KNAME[d.k]+' '+d.id);el.addEventListener('click',e=>{e.stopPropagation();openInsp(i)});
     root.appendChild(el);d.pin=el;LB.push({el,p:d.top.clone().add(new THREE.Vector3(0,.35,0)),d:i})});
 }
-function setPin(d){if(!d.pin)return;d.pin.classList.toggle('busy',!!d.busy);d.pin.classList.toggle('alarm',!!d.alarm);d.pin.classList.toggle('on',INS.d===d);const v=d.pin.querySelector('.vl');if(v){v.textContent=pinVal(d);v.hidden=!d.r}applyDev(d)}
+function setPin(d){if(!d.pin)return;d.pin.classList.toggle('busy',!!d.busy);d.pin.classList.toggle('alarm',!!d.alarm);d.pin.classList.toggle('on',INS.d===d);const v=d.pin.querySelector('.vl');if(v){v.textContent=pinVal(d);v.hidden=!d.r;const lv=LM.on&&d.node&&d.node.levels[LM.metric];v.classList.toggle('red',!!lv&&lv.level==='red');v.classList.toggle('yellow',!!lv&&lv.level==='yellow')}applyDev(d)}
 const _v=new THREE.Vector3();
 function updLabels(){
   const w=innerWidth,h=innerHeight;let fr=null;if(INS.d&&INS.d.k==='cam'){const f=$('#feed');if(f){fr=f.getBoundingClientRect()}}
@@ -1573,54 +1886,42 @@ function updLabels(){
     l.el.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) translate(-50%,-100%)`;
     l.el.style.zIndex=String(1000-Math.round(_v.z*1000));
   });
+  updInsp();
 }
+// thẻ thiết bị bám theo ghim vừa bấm, tự lật khi sát mép màn hình
+function updInsp(){
+  const d=INS.d;if(!d)return;const el=$('#insp'),W=innerWidth,Ht=innerHeight,w=el.offsetWidth,h=el.offsetHeight,G=20;
+  _v.copy(d.top).add(_up).project(camera);const sx=(_v.x*.5+.5)*W,sy=(-_v.y*.5+.5)*Ht;
+  let x=sx+G,flip=false;if(x+w>W-8){x=sx-G-w;flip=true}if(x<8){x=8;flip=false}
+  const y=clamp(sy-Math.min(56,h*.3),8,Math.max(8,Ht-h-8));
+  el.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;
+  el.classList.toggle('flip',flip);el.style.setProperty('--ay',clamp(sy-y,16,h-16).toFixed(1)+'px');
+}
+const _up=new THREE.Vector3(0,.35,0);
 function floatFx(d,txt,cls){_v.copy(d.top).project(camera);if(_v.z>1)return;const el=document.createElement('div');el.className='fx '+(cls||'');el.textContent=txt;
   el.style.left=((_v.x*.5+.5)*innerWidth)+'px';el.style.top=((-_v.y*.5+.5)*innerHeight-44)+'px';el.style.transform='translateX(-50%)';$('#labels').appendChild(el);setTimeout(()=>el.remove(),2300)}
-
-/* đồng hồ */
-function arcD(cx,cy,r,a0,a1){const p=a=>[cx+r*Math.cos(a*Math.PI/180),cy+r*Math.sin(a*Math.PI/180)];const s=p(a0),e=p(a1);return`M${s[0].toFixed(2)} ${s[1].toFixed(2)}A${r} ${r} 0 ${a1-a0>180?1:0} 1 ${e[0].toFixed(2)} ${e[1].toFixed(2)}`}
-const GA={};
-function gauge(id,o){
-  const el=$(id),A0=150,A1=390,r=74;let ticks='';
-  for(let i=0;i<=8;i++){const a=(A0+(A1-A0)*i/8)*Math.PI/180;ticks+=`<line class="tick" x1="${100+(r-14)*Math.cos(a)}" y1="${100+(r-14)*Math.sin(a)}" x2="${100+(r-(i%2?18:22))*Math.cos(a)}" y2="${100+(r-(i%2?18:22))*Math.sin(a)}"/>`}
-  const band=o.band?`<path class="band" d="${arcD(100,100,r+9,A0+(A1-A0)*(o.band[0]-o.min)/(o.max-o.min),A0+(A1-A0)*(o.band[1]-o.min)/(o.max-o.min))}"/>`:'';
-  el.innerHTML=`<svg viewBox="0 0 200 150" aria-hidden="true"><defs><linearGradient id="gg${id.slice(1)}" x1="0" x2="1"><stop offset="0" stop-color="${o.c0}"/><stop offset="1" stop-color="${o.c1}"/></linearGradient></defs>
-    ${band}<path class="trk" d="${arcD(100,100,r,A0,A1)}"/>${ticks}
-    <path class="arc" d="${arcD(100,100,r,A0,A1)}" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" stroke="url(#gg${id.slice(1)})"/>
-    <circle class="dot" r="6" fill="#fff" cx="0" cy="0"/>${o.dir?'<g class="needle"><path d="M100 50l7 14h-14z" fill="#FFB547"/></g>':''}</svg>
-    <div class="gv"><b class="num">–</b><small>${o.unit}</small></div><div class="gl">${o.label}</div>`;
-  GA[id]={o,arc:el.querySelector('.arc'),dot:el.querySelector('.dot'),b:el.querySelector('.gv b'),gl:el.querySelector('.gl'),nd:el.querySelector('.needle'),A0,A1,r};
-}
-function setGauge(id,v,txt,dirDeg){const g=GA[id];if(!g)return;const k=clamp((v-g.o.min)/(g.o.max-g.o.min),0,1);g.arc.setAttribute('stroke-dashoffset',(100-k*100).toFixed(1));
-  const a=(g.A0+(g.A1-g.A0)*k)*Math.PI/180;g.dot.setAttribute('cx',(100+g.r*Math.cos(a)).toFixed(1));g.dot.setAttribute('cy',(100+g.r*Math.sin(a)).toFixed(1));g.b.textContent=txt;
-  if(g.nd&&dirDeg!=null)g.nd.style.transform=`rotate(${dirDeg+180}deg)`}
 
 /* bảng khu */
 function zoneDevs(zi){const c={soil:0,water:0,weather:0,cam:0,iot:0};DEV.forEach(d=>{if((zi<0||d.zone===zi)&&c[d.k]!=null)c[d.k]++});return c}
 function renderZone(){
   const zi=SEL.z,el=$('#zinfo');let html;
+  if(LM.on){el.innerHTML=lvZone(zi);updButtons();return}
   const devs=zoneDevs(zi);const dl=Object.keys(devs).filter(k=>devs[k]).map(k=>`<span><svg aria-hidden="true"><use href="#${KICON[k]}"/></svg>${devs[k]} ${({soil:'đất',water:'nước',weather:'thời tiết',cam:'camera',iot:'trạm IoT'})[k]}</span>`).join('');
-  if(zi<0){html=`<h3>Vườn cà phê Ia Ko</h3><p>Thôn Cây Xoài, xã Ia Ko, Chư Pưh, Gia Lai · 22 ha · 8 khu · cà phê xen cau, 2.200 gốc/ha</p><div class="devs">${dl}</div>`}
-  else if(zi<NZ){html=`<h3>${ZNAME[zi]}</h3><p>Cà phê xen cau · giống Thiện Trường</p>
-      <dl class="kv"><dt>Diện tích ước tính</dt><dd>≈ ${fmt(ZHA[zi])} ha</dd><dt>Số gốc ước tính</dt><dd>≈ ${fmtI(Math.round(ZHA[zi]*2200/50)*50)}</dd><dt>Lần tưới gần nhất</dt><dd id="zL">${ZS[zi].lastIrr||'Chưa tưới'}</dd></dl><div class="devs">${dl}</div>`}
+  if(zi<0){html=`<h3>Vườn cà phê Ia Ko</h3><p>Thôn Cây Xoài, xã Ia Ko, Chư Pưh, Gia Lai · 22 ha · 8 khu · cà phê Robusta ghép trồng 7/2026, khoảng 2.200 cây/ha</p>${stageHTML()}<div class="devs">${dl}</div>`}
+  else if(zi<NZ){html=`<h3>${ZNAME[zi]}</h3><p>Cà phê Robusta ghép Thiện Trường · cây con, trồng 7/2026</p>
+      <dl class="kv"><dt>Diện tích</dt><dd>${fmt(ZHA[zi],2)} ha</dd><dt>Số gốc ước tính</dt><dd>≈ ${fmtI(Math.round(ZHA[zi]*2200/50)*50)}</dd><dt>Lần tưới gần nhất</dt><dd id="zL">${ZS[zi].lastIrr||'Chưa tưới'}</dd></dl><div class="devs">${dl}</div>`}
   else if(zi===8){html=`<h3>Khu đất chưa trồng</h3><p>Đất đã cày, chưa xuống giống. Dải cây rừng chạy chéo giữa khu.</p><dl class="kv"><dt>Diện tích (ước tính theo sơ đồ)</dt><dd>≈ ${fmt(ZHA[8])} ha</dd></dl>`}
   else{html=`<h3>Khu nhà điều hành</h3><p>Nhà điều hành, trạm IoT trung tâm, trạm thời tiết và hồ chứa nước tưới.</p><div class="devs">${dl}</div>`}
-  if(zi<NZ)html+=`<div class="meter"><div class="row"><span>Độ ẩm đất ${zi<0?'trung bình':''}</span><b id="zV">–</b></div><div class="tr"><i class="ok" style="left:${25/60*100}%;width:${15/60*100}%"></i><i class="v" id="zBar"></i></div><small>Vạch xanh: vùng ẩm phù hợp 25–40% (minh hoạ)</small></div>`;
+  if(zi<NZ)html+=`<div class="meter"><div class="row"><span>Độ ẩm đất ${zi<0?'trung bình':''}</span><b id="zV">–</b></div><div class="tr"><i class="ok" style="left:${25/60*100}%;width:${15/60*100}%"></i><i class="v" id="zBar"></i></div><small>Vạch xanh: vùng ẩm phù hợp 25–40%</small></div>`;
   el.innerHTML=html;updButtons();updZoneLive();
 }
 function avgVwc(zs){return zs.reduce((s,i)=>s+ZS[i].vwc,0)/zs.length}
 function updZoneLive(){
-  const zi=SEL.z;if(zi>=NZ)return;const zs=selZones();const v=avgVwc(zs);
+  const zi=SEL.z;if(zi>=NZ||LM.on)return;const zs=selZones();const v=avgVwc(zs);
   const zv=$('#zV');if(zv)zv.textContent=fmt(v)+'%';const zb=$('#zBar');if(zb)zb.style.width=clamp(v/60*100,0,100)+'%';
   const zt=$('#zT');if(zt&&zi>=0)zt.textContent=fmt(ZS[zi].tS)+'°C';const zl=$('#zL');if(zl&&zi>=0)zl.textContent=ZS[zi].lastIrr||'Chưa tưới';
 }
-function updButtons(){
-  const zs=selZones(),b=$('#bIrr');const on=zs.length&&irrigating(zs);
-  b.disabled=!zs.length;b.classList.toggle('on',!!on);
-  b.querySelector('span').textContent=!zs.length?'Chọn khu A–C5 để tưới':on?'Dừng tưới':(SEL.z<0?'Tưới thử toàn vườn':'Tưới thử '+ZNAME[SEL.z]);
-  $('#bSoil').disabled=!(SEL.z<NZ);
-  const h=$('#ahint');if(h)h.textContent=!zs.length?'Khu này không trồng cây. Bấm một khu A–C5 (hoặc Toàn vườn) để thử tưới và đo đất.':on?'Đang phun nước khoảng 14 giây: đất trong khu sẫm dần, độ ẩm trên đồng hồ giữa tăng lên. Xong sẽ tự đo lại.':'Tưới thử: nước phun khoảng 14 giây, đất sẫm lại và độ ẩm tăng. Đo đất: cảm biến trong khu đo rồi gửi số về trạm IoT.';
-}
+function updButtons(){}
 function selectZone(i,noFly){
   SEL.z=i;GU.uSel.value=i;
   $$('#zgrid .zb').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.z===i)));
@@ -1639,58 +1940,49 @@ function buildZoneLines(){
 function rdCell(lab,val,unit,cls,wide){return`<div class="${(cls||'')+(wide?' wide':'')}"><span>${lab}</span><b>${val}<small>${unit||''}</small></b></div>`}
 function spark(arr,col){if(arr.length<2)return'';const mn=Math.min(...arr),mx=Math.max(...arr),r=mx-mn||1;const pts=arr.map((v,i)=>`${(i/(arr.length-1)*300).toFixed(1)},${(42-(v-mn)/r*36).toFixed(1)}`).join(' ');
   return`<svg class="spark" viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`}
-function openInsp(i){
+function openInsp(i,fly){
   const d=DEV[i];const prev=INS.d;INS.d=d;SEL.d=i;if(prev)setPin(prev);setPin(d);
-  $('#iGem').style.setProperty('--c',KCOL[d.k]);$('#iGem use').setAttribute('href','#'+KICON[d.k]);
-  $('#iName').textContent=KNAME[d.k];
-  const zn=d.zone>=0?ZNAME[d.zone]:'';$('#iId').textContent=d.id+(zn?' · '+zn.toUpperCase():'');
+  $('#iGem use').setAttribute('href','#'+KICON[d.k]);
+  $('#iName').textContent=LM.on&&d.node?'Điểm đo '+d.node.id.slice(-1):KNAME[d.k];
+  const zn=d.zone>=0?ZNAME[d.zone]:'';$('#iId').textContent=LM.on&&d.node?(d.node.zone?'Khu '+d.node.zone:'Chưa xác nhận vị trí'):d.id+(zn?' · '+zn:'');
   INS.pan=d.pan||0;
-  renderInsp(false);$('#insp').classList.add('open');$('#insp').classList.toggle('cam',d.k==='cam');
+  renderInsp(false);$('#insp').classList.add('open');$('#insp').classList.toggle('cam',d.k==='cam'&&!LM.on);
   if(!devOn(d))setShow(d.k,true);
   if(MOB)setTab('');
-  focusDev(d);
-  if((d.k==='soil'||d.k==='water'||d.k==='weather')&&!d.r)measure(d,true);
+  if(fly)focusDev(d);
+  updInsp();
+  if(!LM.on&&(d.k==='soil'||d.k==='water'||d.k==='weather')&&!d.r)measure(d,true);
 }
 function closeInsp(){const d=INS.d;INS.d=null;SEL.d=-1;if(d)setPin(d);$('#insp').classList.remove('open');fovCone.visible=false}
 function renderInsp(live){
   const d=INS.d;if(!d)return;const b=$('#iBody');const r=d.r;
+  if(LM.on){b.innerHTML=lvInsp(d);b.querySelectorAll('[data-m2]').forEach(x=>x.addEventListener('click',()=>lvMetric(x.dataset.m2)));return}
   if(live&&d.k==='cam'){updCamInsp();return}
   let h='';
   if(d.k==='soil'){
-    h=r?`<div class="rd">${rdCell('Độ ẩm đất',fmt(r.vwc),'%','up')}${rdCell('Nhiệt độ đất',fmt(r.t),'°C')}${rdCell('pH đất',fmt(r.ph,2),'')}${rdCell('EC',fmtI(r.ec),'µS/cm')}${rdCell('N',fmtI(r.n),'mg/kg')}${rdCell('P · K',fmtI(r.p)+' · '+fmtI(r.k),'mg/kg')}</div>${spark(d.hist,'#B5E383')}`:'<p class="note">Đang đo…</p>';
-    h+=`<div class="imeta"><span>Đo lúc <b>${d.at||'–'}</b></span><span>Pin <b>${88-d.idx%7}%</b></span><span>LoRa <b>−${86+d.idx%9} dBm</b></span></div>
-      <div class="iacts"><button class="ab" data-a="measure"><svg aria-hidden="true"><use href="#a-probe"/></svg>Đo ngay</button><button class="ab" data-a="irr"><svg aria-hidden="true"><use href="#a-drop"/></svg>${irrigating([d.zone])?'Dừng tưới':'Tưới khu này'}</button></div>`;
+    h=r?`<div class="rd">${rdCell('Độ ẩm đất',fmt(r.vwc),'%','up')}${rdCell('Nhiệt độ đất',fmt(r.t),'°C')}${rdCell('pH đất',fmt(r.ph,2),'')}${rdCell('EC',fmtI(r.ec),'µS/cm')}${rdCell('N',fmtI(r.n),'mg/kg')}${rdCell('P · K',fmtI(r.p)+' · '+fmtI(r.k),'mg/kg')}</div>${spark(d.hist,'#3A8047')}`:'<p class="note">Đang đo…</p>';
+    h+=`<div class="imeta"><span>Đo lúc <b>${d.at||'–'}</b></span><span>Pin <b>${88-d.idx%7}%</b></span><span>LoRa <b>−${86+d.idx%9} dBm</b></span></div>`;
   }else if(d.k==='water'){
     h=r?`<div class="rd">${rdCell('Nhiệt độ nước',fmt(r.t),'°C')}${rdCell('pH nước',fmt(r.ph,2),'')}${rdCell('EC nước',fmt(r.ec),'µS/cm','',true)}</div>${spark(d.hist,'#51ADCA')}`:'<p class="note">Đang đo…</p>';
-    h+=`<div class="imeta"><span>Đo lúc <b>${d.at||'–'}</b></span><span>Mực hồ <b>${fmt(WSt.lvl*100,0)}%</b></span></div><div class="iacts"><button class="ab" data-a="measure" style="grid-column:1/-1"><svg aria-hidden="true"><use href="#a-probe"/></svg>Đo ngay</button></div>`;
+    h+=`<div class="imeta"><span>Đo lúc <b>${d.at||'–'}</b></span><span>Mực hồ <b>${fmt(WSt.lvl*100,0)}%</b></span></div>`;
   }else if(d.k==='weather'){
-    h=r?`<div class="rd">${rdCell('Nhiệt độ',fmt(r.T),'°C')}${rdCell('Độ ẩm',fmt(r.RH,0),'%')}${rdCell('Gió',fmt(r.ws),'m/s')}${rdCell('Hướng gió',fmtI(r.wd),'°')}${rdCell('Lượng mưa',fmt(r.rain),'mm/h')}${rdCell('Áp suất',fmt(r.P),'hPa')}${rdCell('Cường độ sáng',fmtI(r.lux),'lux','',true)}</div>${spark(d.hist,'#F2D35B')}`:'<p class="note">Đang đo…</p>';
-    h+=`<div class="imeta"><span>Đo lúc <b>${d.at||'–'}</b></span><span>Đặt tại khu nhà điều hành</span></div><div class="iacts"><button class="ab" data-a="measure" style="grid-column:1/-1"><svg aria-hidden="true"><use href="#a-probe"/></svg>Đo ngay</button></div>`;
+    h=r?`<div class="rd">${rdCell('Nhiệt độ',fmt(r.T),'°C')}${rdCell('Độ ẩm',fmt(r.RH,0),'%')}${rdCell('Gió',fmt(r.ws),'m/s')}${rdCell('Hướng gió',fmtI(r.wd),'°')}${rdCell('Lượng mưa',fmt(r.rain),'mm/h')}${rdCell('Áp suất',fmt(r.P),'hPa')}${rdCell('Cường độ sáng',fmtI(r.lux),'lux','',true)}</div>${spark(d.hist,'#3A8047')}`:'<p class="note">Đang đo…</p>';
+    h+=`<div class="imeta"><span>Đo lúc <b>${d.at||'–'}</b></span><span>Đặt tại khu nhà điều hành</span></div>`;
   }else if(d.k==='cam'){
-    h=`<div class="feed" id="feed"><span class="tl">${d.id} · LIVE</span><span class="tr"><i></i>REC</span><span class="bl" id="fT">${clockStr(ENV.min)}</span><span class="br" id="fP">Xoay 0°</span><span class="cross"></span><span class="ai">PHÁT HIỆN KHÓI</span></div>
-      <div class="pan"><button class="tplay" id="patrol" aria-pressed="${INS.patrol}">Tự quét</button><input type="range" id="panR" min="-180" max="180" value="${Math.round((INS.pan*180/Math.PI+540)%360-180)}" aria-label="Xoay camera"></div>
+    h=`<div class="feed" id="feed"><span class="tl">${d.id} · LIVE</span><span class="bl" id="fT">${clockStr(ENV.min)}</span><span class="br" id="fP">Xoay 0°</span><span class="ai">PHÁT HIỆN KHÓI</span></div>
       <div class="imeta"><span>Nguồn <b>pin mặt trời</b></span><span>Chế độ <b>24/7</b></span><span>Xoay <b>360°</b></span></div>
-      <div class="iacts"><button class="ab" data-a="speaker"><svg aria-hidden="true"><use href="#a-spk"/></svg>Phát loa</button><button class="ab" data-a="look"><svg aria-hidden="true"><use href="#u-top"/></svg>Bay tới cột</button></div>`;
+      <div class="iacts"><button class="ab" data-a="look" style="grid-column:1/-1">Xem gần</button></div>`;
   }else if(d.k==='iot'){
     h=`<div class="rd">${rdCell('Gói dữ liệu đã nhận',fmtI(ENV.pk),'')}${rdCell('Thiết bị trực tuyến','35','/35')}${rdCell('Kết nối Cloud','Ổn định','','up',true)}</div>
-      <p class="note">Gom dữ liệu từ cảm biến đất, nước và trạm thời tiết qua LoRa, rồi đẩy lên Farmblock Cloud → Dashboard và Sổ Rẫy.</p>
-      <div class="iacts"><button class="ab" data-a="sync" style="grid-column:1/-1"><svg aria-hidden="true"><use href="#i-cloud"/></svg>Đồng bộ lên Cloud</button></div>`;
+      <p class="note">Gom dữ liệu từ cảm biến đất, nước và trạm thời tiết qua LoRa, rồi đẩy lên Farmblock Cloud → Dashboard và Sổ Rẫy.</p>`;
   }else{
     h=`<p class="note" style="margin-top:0">Nơi đội vận hành tại chỗ làm việc: 01 quản lý và 02 kỹ sư thường trực. Bên cạnh là trạm IoT, trạm thời tiết, dàn pin mặt trời và hồ chứa nước tưới.</p>`;
   }
   b.innerHTML=h;
   b.querySelectorAll('[data-a]').forEach(btn=>btn.addEventListener('click',()=>insAct(btn.dataset.a)));
-  if(d.k==='cam'){$('#patrol').addEventListener('click',e=>{INS.patrol=!INS.patrol;e.currentTarget.setAttribute('aria-pressed',String(INS.patrol))});
-    $('#panR').addEventListener('input',e=>{INS.patrol=false;$('#patrol').setAttribute('aria-pressed','false');INS.pan=d.pan0+(+e.target.value)*Math.PI/180})}
 }
-function updCamInsp(){const d=INS.d;const f=$('#fT');if(f)f.textContent=clockStr(ENV.min);const p=$('#fP');if(p)p.textContent='Xoay '+Math.round(((d.head.rotation.y-d.pan0)*180/Math.PI+540)%360-180)+'°';const fd=$('#feed');if(fd)fd.classList.toggle('smk',!!d.alarm)}
-function insAct(a){const d=INS.d;if(!d)return;
-  if(a==='measure')measure(d,true);
-  else if(a==='irr'){const zs=[d.zone];irrigating(zs)?stopIrr(zs):startIrr(zs);setTimeout(()=>renderInsp(false),50)}
-  else if(a==='speaker'){sound.alarm(1.5);ripple(d.top.x,d.top.y-.6,d.top.z,'#FFB547',2.2,1,true);setTimeout(()=>ripple(d.top.x,d.top.y-.6,d.top.z,'#FFB547',2.2,1,true),400);log('w',`<b>${d.id}</b> phát loa cảnh báo tại hiện trường`)}
-  else if(a==='look')focusDev(d,true);
-  else if(a==='sync'){beam(hubTop,'#B5E383');log('s','<b>IOT-HUB</b> → Farmblock Cloud: đồng bộ thủ công');ENV.sync=0}
-}
+function updCamInsp(){const d=INS.d;const f=$('#fT');if(f)f.textContent=clockStr(ENV.min);const p=$('#fP');if(p)p.textContent='Hướng '+Math.round(((d.head.rotation.y-d.pan0)*180/Math.PI+540)%360-180)+'°';const fd=$('#feed');if(fd)fd.classList.toggle('smk',!!d.alarm)}
+function insAct(a){const d=INS.d;if(d&&a==='look')focusDev(d,true)}
 
 /* ---------- camera điều hướng ---------- */
 const SPH=new THREE.Spherical();let FLY=null;
@@ -1701,7 +1993,17 @@ function updFly(dt){if(!FLY)return;FLY.t+=dt/FLY.dur;const k=ease(Math.min(1,FLY
   controls.target.lerpVectors(FLY.t0,FLY.t1,k);SPH.set(lerp(FLY.r0,FLY.r1,k),lerp(FLY.p0,FLY.p1,k),lerp(FLY.h0,FLY.h1,k));
   camera.position.setFromSpherical(SPH).add(controls.target);if(FLY.t>=1)FLY=null}
 const LAND=()=>MOB&&innerWidth>innerHeight;
-const HOME=()=>LAND()?{t:new THREE.Vector3(-.5,0,3),r:innerWidth/innerHeight>1.9?60:66,phi:.6,th:0}:({t:new THREE.Vector3(MOB?-2.5:-.5,0,MOB?4:6.5),r:MOB?(innerWidth/innerHeight<.6?170:130):(innerWidth/innerHeight<1.6?112:100),phi:MOB?.5:.68,th:0});
+let userMoved=false;
+// khung nhìn mở đầu: tính theo chỗ trống thực tế giữa các box để sa bàn luôn vừa màn hình
+const HOME=()=>{
+  const W=innerWidth,Ht=innerHeight,desk=!MOB,land=LAND(),phi=land?.82:desk?.68:.5;
+  const cl=$('.cluster'),cb=cl&&cl.offsetHeight?cl.offsetHeight+22:0,pw=desk?parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pw'))||272:0;
+  const L=desk?pw+22:land?70:8,Rr=desk?pw+22:land?50:8,T=desk?70:land?52:60,B=desk?cb:land?cb+2:cb+84;
+  const aw=Math.max(200,W-L-Rr),ah=Math.max(160,Ht-T-B),tv=Math.tan(camera.fov*Math.PI/360),th=tv*W/Ht;
+  const r=Math.max(28.5/(th*aw/W),(18.5*Math.cos(phi)/.78+1)/(tv*ah/Ht));
+  const dx=-((L-Rr)/2)/W*2*r*th,dz=-((T-B)/2)/Ht*2*r*tv/Math.cos(phi);
+  return{t:new THREE.Vector3(-2.7+dx,0,2.6+dz),r,phi,th:0};
+};
 function goHome(){const h=HOME();flyTo(h.t,h.r,h.phi,h.th,1.6);setTop(false)}
 function frameZone(i){const P=ZP[i],c=centroid(P);let r=0;P.forEach(p=>r=Math.max(r,Math.hypot(p[0]-c[0],p[1]-c[1])));
   flyTo(new THREE.Vector3(c[0],H(c[0],c[1]),c[1]+(MOB?0:1.5)),clamp(r*(MOB?6.5:4.6),24,80),MOB?.74:.78,null,1.4);setTop(false)}
@@ -1717,13 +2019,13 @@ function pick(cx,cy,groundToo){mp.set(cx/innerWidth*2-1,-cy/innerHeight*2+1);ray
   if(groundToo){const g=ray.intersectObject(ground,false);if(g.length){const p=g[0].point;return{zone:zoneAt(p.x,p.z)}}}return null}
 function bindPointer(){
   const cv=$('#gl');let dn=null;
-  cv.addEventListener('pointerdown',e=>{dn={x:e.clientX,y:e.clientY,t:performance.now()};cv.classList.add('drag');hideHint();FLY=null;if(controls.autoRotate&&e.isPrimary){}});
+  cv.addEventListener('pointerdown',e=>{userMoved=true;dn={x:e.clientX,y:e.clientY,t:performance.now()};cv.classList.add('drag');hideHint();FLY=null;if(controls.autoRotate&&e.isPrimary){}});
   addEventListener('pointerup',e=>{cv.classList.remove('drag');if(!dn)return;const m=Math.hypot(e.clientX-dn.x,e.clientY-dn.y),dt=performance.now()-dn.t;dn=null;
-    if(e.target!==cv||m>7||dt>600)return;const r=pick(e.clientX,e.clientY,true);if(!r)return;
-    if(r.dev!=null)openInsp(r.dev);else if(r.zone!=null&&r.zone>=0&&r.zone!==SEL.z)selectZone(r.zone)});
+    if(e.target!==cv||m>7||dt>600)return;const r=pick(e.clientX,e.clientY,true);if(!r){closeInsp();return}
+    if(r.dev!=null)openInsp(r.dev);else{closeInsp();if(r.zone!=null&&r.zone>=0&&r.zone!==SEL.z)selectZone(r.zone)}});
   let hv=0;cv.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||dn)return;const now=performance.now();if(now-hv<70)return;hv=now;const r=pick(e.clientX,e.clientY,false);cv.classList.toggle('hov',!!r);
     DEV.forEach(d=>d.pin&&d.pin.classList.toggle('hl',r&&r.dev===d.idx))});
-  cv.addEventListener('wheel',()=>{FLY=null;hideHint()},{passive:true});
+  cv.addEventListener('wheel',()=>{userMoved=true;FLY=null;hideHint()},{passive:true});
 }
 let hintT=0;function hideHint(){if(!hintT){hintT=1;$('#hint').classList.add('off')}}
 
@@ -1741,11 +2043,6 @@ function onWs(){ENV.ws=+$('#ws').value;$('#wsv').textContent=fmt(ENV.ws)+' m/s'}
 function bindUI(){
   const zg=$('#zgrid');for(let i=0;i<NZ;i++){const b=document.createElement('button');b.className='zb';b.dataset.z=i;b.setAttribute('aria-pressed','false');b.textContent=ZD[i].id;zg.appendChild(b)}
   zg.addEventListener('click',e=>{const b=e.target.closest('.zb');if(b)selectZone(+b.dataset.z)});
-  $('#bIrr').addEventListener('click',()=>{const zs=selZones();if(!zs.length)return;irrigating(zs)?stopIrr(zs):startIrr(zs);updButtons()});
-  $('#bSoil').addEventListener('click',()=>{const zs=SEL.z<0?null:SEL.z;const ds=DEV.filter(d=>d.k==='soil'&&(zs==null||d.zone===zs));
-    if(!ds.length){log('','Khu này chưa có cảm biến đất');return}
-    log('','Lệnh đo đất: <b>'+(zs==null?'9 cảm biến':ds.map(d=>d.id).join(', '))+'</b>');ds.forEach((d,k)=>setTimeout(()=>measure(d,true),k*380));if(ds.length===1)openInsp(ds[0].idx)});
-  $('#bWater').addEventListener('click',()=>{const ds=DEV.filter(d=>d.k==='water');log('','Lệnh đo nước hồ chứa: <b>WTR-01, WTR-02</b>');ds.forEach((d,k)=>setTimeout(()=>measure(d,true),k*500));openInsp(ds[0].idx)});
   $('#wgrid').addEventListener('click',e=>{const b=e.target.closest('.wb');if(b)setWeather(b.dataset.w)});
   const tod=$('#tod');tod.addEventListener('input',()=>{ENV.min=+tod.value;setPlay(false)});
   const setPlay=v=>{ENV.play=v;const b=$('#tplay');b.setAttribute('aria-pressed',String(v));b.querySelector('use').setAttribute('href',v?'#u-pause':'#u-play');b.querySelector('span').textContent=v?'Tạm dừng':'Tua nhanh'};
@@ -1758,42 +2055,268 @@ function bindUI(){
   $('#alB').addEventListener('click',()=>{if(SMK.det>=0)openInsp(SMK.det);$('#alert').classList.add('mini')});
   $('#alX').addEventListener('click',()=>{const a=$('#alert');a.classList.contains('mini')?a.classList.remove('on'):a.classList.add('mini')});
   $('#alert').addEventListener('click',e=>{const a=$('#alert');if(a.classList.contains('mini')&&!e.target.closest('#alX'))a.classList.remove('mini')});
-  const tg=(id,f)=>{const el=$(id);el.addEventListener('change',()=>f(el.checked));f(el.checked)};
-  $('#tTilt').checked=UI.tilt;
+  PREF.t=PREF.t||{};
+  const tg=(id,f)=>{const el=$(id);if(id in PREF.t)el.checked=PREF.t[id];el.addEventListener('change',()=>{PREF.t[id]=el.checked;savePref();f(el.checked)});f(el.checked)};
   tg('#tPins',v=>{UI.pins=v;$('#labels').classList.toggle('hide-pins',!v)});
   tg('#tZt',v=>{UI.zt=v;$('#labels').classList.toggle('hide-zt',!v)});
-  tg('#tCov',v=>{UI.cov=v;DEV.forEach(applyDev)});
-  tg('#tTilt',v=>{UI.tilt=v});
   tg('#tSound',v=>{UI.sound=v;sound.set(v)});
+  tg('#tCl',v=>{document.body.classList.toggle('no-cl',!v);if(!userMoved)goHome()});
+  tg('#tLog',v=>document.body.classList.toggle('no-log',!v));
+  if(PREF.show)Object.assign(SHOW,PREF.show);
   $$('.dc[data-k]').forEach(b=>{b.setAttribute('aria-pressed',String(SHOW[b.dataset.k]));b.addEventListener('click',()=>setShow(b.dataset.k,!SHOW[b.dataset.k]))});
-  const lo=$('#tLora');lo.addEventListener('click',()=>{UI.lora=!UI.lora;lo.setAttribute('aria-pressed',String(UI.lora));syncLinks()});
+  const lo=$('#tLora');if(PREF.lora===false){UI.lora=false;lo.setAttribute('aria-pressed','false')}lo.addEventListener('click',()=>{UI.lora=!UI.lora;PREF.lora=UI.lora;savePref();lo.setAttribute('aria-pressed',String(UI.lora));syncLinks()});
   DEV.forEach(applyDev);syncLinks();
   if(MOB)$('#hint .hd').textContent='Kéo để xoay · Chụm hai ngón để phóng to · Chạm vào khu hoặc thiết bị để xem';
   $('#zIn').addEventListener('click',()=>{const s=curSph();flyTo(controls.target,Math.max(controls.minDistance,s.r*.68),s.phi,s.th,.6)});
   $('#zOut').addEventListener('click',()=>{const s=curSph();flyTo(controls.target,Math.min(controls.maxDistance,s.r*1.45),s.phi,s.th,.6)});
-  $('#zHome').addEventListener('click',()=>{selectZone(-1,true);goHome()});
+  $('#zHome').addEventListener('click',()=>{userMoved=false;selectZone(-1,true);goHome()});
   $('#zTop').addEventListener('click',()=>{if(topOn){goHome()}else{const t=new THREE.Vector3(-.5,0,0);flyTo(t,LAND()?66:MOB?(innerWidth/innerHeight<.6?175:130):92,.001,0,1.5);setTop(true)}});
   $('#zRot').addEventListener('click',e=>{controls.autoRotate=!controls.autoRotate;e.currentTarget.setAttribute('aria-pressed',String(controls.autoRotate))});
   $('#iX').addEventListener('click',closeInsp);
   $$('.tabs [data-tab]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.tab;setTab(document.body.dataset.tab===t?'':t);if(document.body.dataset.tab)closeInsp()}));
   $$('[data-closetab]').forEach(b=>b.addEventListener('click',()=>setTab('')));
   addEventListener('keydown',e=>{if(e.target.matches('input,textarea'))return;if(e.key==='Escape'){closeInsp();if(MOB)setTab('')}if(e.key==='+'||e.key==='=')$('#zIn').click();if(e.key==='-')$('#zOut').click()});
-  gauge('#gT',{min:0,max:45,label:'Nhiệt độ không khí',unit:'°C',c0:'#51ADCA',c1:'#FF8A5A'});
-  gauge('#gS',{min:0,max:60,label:'Độ ẩm đất trung bình',unit:'%',c0:'#C8925A',c1:'#51ADCA',band:[25,40]});
-  gauge('#gW',{min:0,max:30,label:'Gió',unit:'m/s',c0:'#B5E383',c1:'#FFB547',dir:true});
   setWindDir(ENV.wd);onWs();
+}
+
+/* ================= CHẾ ĐỘ TRỰC TIẾP: SỐ LIỆU THẬT TỪ DASHBOARD ================= */
+const PREF=(()=>{try{return JSON.parse(localStorage.getItem('fb-pref'))||{}}catch(e){return{}}})();
+const savePref=()=>{try{localStorage.setItem('fb-pref',JSON.stringify(PREF))}catch(e){}};
+const LM={on:false,data:null,metric:PREF.metric||'moisture',lastAt:null,rain0:null,fail:0};
+const METRIC={
+  moisture:{l:'Độ ẩm',full:'Độ ẩm đất',u:'%',d:1,min:0,max:100,t0:10,t1:80,c:'#2B7FA6'},
+  temperature:{l:'Nhiệt độ',full:'Nhiệt độ đất',u:'°C',d:1,min:15,max:40,t0:22,t1:36,c:'#BF6436'},
+  ph:{l:'pH',full:'pH đất',u:'',d:1,min:3,max:10,t0:4,t1:9,c:'#5C8A2C'},
+  ec:{l:'EC',full:'EC đất',u:' µS/cm',d:0,min:0,max:1500,t0:0,t1:1200,c:'#A5812A'}
+};
+const LABEL_METRIC={'Độ ẩm đất':'moisture','Nhiệt độ đất':'temperature','pH đất':'ph','EC đất':'ec'};
+const vnMin=()=>{const d=new Date(Date.now()+7*36e5);return d.getUTCHours()*60+d.getUTCMinutes()+d.getUTCSeconds()/60};
+const atMs=s=>Date.parse(String(s).replace(' ','T')+':00+07:00');
+const hm=s=>String(s).slice(11,16);
+const ago=m=>m<1?'vừa xong':m<60?Math.round(m)+' phút trước':m<1440?fmt(m/60,0)+' giờ trước':fmt(m/1440,0)+' ngày trước';
+const ptName=id=>id==='CENTER'?'Trạm trung tâm':'Điểm '+id.slice(-1);
+const soilDev=id=>DEV.find(d=>d.k==='soil'&&d.node&&d.node.id===id);
+const zoneNodes=zi=>LM.data.nodes.filter(n=>n.zone===ZD[zi].id);
+const mean=a=>{const v=a.filter(x=>x!=null);return v.length?v.reduce((s,x)=>s+x,0)/v.length:null};
+const signed=(v,d)=>v==null?'–':(v>0?'+':'')+fmt(v,d);
+
+function lvApply(data,first){
+  const prevAt=LM.lastAt;LM.data=data;LM.lastAt=data.at;
+  const c=data.center;
+  DEV.forEach(d=>{
+    if(d.k==='soil'){const n=data.nodes[+d.id.slice(-2)-1];d.node=n||null;
+      d.r=n?{vwc:n.moisture,t:n.temperature,ph:n.ph,ec:n.ec,n:n.nitrogen,p:n.phosphorus,k:n.potassium}:null;d.at=n?hm(n.at):null}
+    else if(d.k==='water'){d.r={t:c.water_temp,ph:c.water_ph,ec:c.water_ec};d.at=hm(c.at)}
+    else if(d.k==='weather'){d.r={T:c.air_temp,RH:c.air_humidity,ws:c.wind_speed,wd:c.wind_direction,P:c.pressure,lux:c.light};d.at=hm(c.at)}
+    setPin(d)});
+  if(c.wind_direction!=null)setWindDir(c.wind_direction);
+  // trời trên sa bàn dựng từ số đo: có mưa mới thì mưa, ban ngày thiếu sáng thì nhiều mây
+  const rained=LM.rain0!=null&&c.rainfall_total>LM.rain0+.05;LM.rain0=c.rainfall_total;
+  const hr=vnMin()/60,day=Math.max(0,Math.sin((hr-6)/12*Math.PI)),exp=112000*Math.pow(day,1.15);
+  setWeather(rained?'rain':exp>5000&&c.light<exp*.35?'cloud':'clear',true);
+  lvZones();lvAttention();lvTodo();lvCenter();renderZone();if(INS.d)renderInsp(true);
+  if(first||data.at!==prevAt)lvBatch(first);
+}
+// số mới về: sóng LoRa chạy từ từng điểm đo về trạm, ghi vào nhật ký
+function lvBatch(first){
+  const ds=DEV.filter(d=>d.k==='soil'&&d.node||d.k==='water'&&d.id==='WTR-01'||d.k==='weather');
+  ds.forEach((d,i)=>setTimeout(()=>{if(!LM.on)return;sendPacket(d,()=>{
+    if(!LM.on)return;
+    const n=d.node;if(!n&&!d.r)return;
+    if(n)log('',`<b>${ptName(n.id)}</b>${n.zone?' · Khu '+n.zone:''}: ẩm ${fmt(n.moisture)}% · ${fmt(n.temperature)}°C · pH ${fmt(n.ph)}`);
+    else if(d.k==='water')log('',`<b>Nước tưới</b>: pH ${fmt(d.r.ph,2)} · EC ${fmtI(d.r.ec)} µS/cm · ${fmt(d.r.t)}°C`);
+    else log('',`<b>Trạm thời tiết</b>: ${fmt(d.r.T)}°C · ẩm ${fmt(d.r.RH,0)}% · gió ${fmt(d.r.ws)} m/s`)})},first?600+i*420:i*300));
+}
+const lvRamp=t=>{const a=[217,140,71],b=[158,209,89],c=[64,166,217],[p,q,k]=t<.5?[a,b,t*2]:[b,c,t*2-1];return`rgb(${p.map((x,i)=>Math.round(x+(q[i]-x)*k)).join(',')})`};
+const CT=[];
+function tintCoffee(lc){
+  let ch=false;
+  for(let zi=0;zi<NZ;zi++){const t=zoneTint(zi,lc);if(CT[zi]!=null&&Math.abs(t-CT[zi])<6)continue;CT[zi]=t;ch=true;
+    const k=t?(t-5)/245:.5,m=k<.5?[1.2-.4*k,.96+.08*k,.6+.8*k]:[1-(k-.5)*.76,1-(k-.5)*.28,1+(k-.5)*.1];
+    coffeeByZone[zi].forEach(o=>{_c1.setRGB(o.b[0]*m[0],o.b[1]*m[1],o.b[2]*m[2]);coffeeMesh.setColorAt(o.i,_c1)})}
+  if(ch)coffeeMesh.instanceColor.needsUpdate=true;
+}
+function zoneTint(i,lc){
+  if(i>=NZ)return 0;if(lc)return ZS[i].tint||0;
+  const m=METRIC[LM.metric],z=ZS[i],v={moisture:z.vwc,temperature:z.tS,ph:z.ph,ec:z.ec}[LM.metric];
+  return Math.round(5+clamp((v-m.t0)/(m.t1-m.t0),0,1)*245);
+}
+function lvZones(){
+  const m=METRIC[LM.metric];
+  ZS.forEach((z,i)=>{
+    if(i>=NZ){z.tint=0;return}
+    const ns=zoneNodes(i),v=mean(ns.map(n=>n[LM.metric])),vw=mean(ns.map(n=>n.moisture));
+    z.vwc=vw==null?28:vw;const t=v==null?null:clamp((v-m.t0)/(m.t1-m.t0),0,1);z.tint=t==null?0:Math.round(5+t*245);
+    z.nv=v});
+  LB.forEach(l=>{if(l.z==null||l.z>=NZ)return;const v0=ZS[l.z].nv,t0=v0==null?null:clamp((v0-m.t0)/(m.t1-m.t0),0,1);if(t0==null)l.el.style.removeProperty('--zc');else l.el.style.setProperty('--zc',lvRamp(t0));const sp=l.el.querySelector('span');if(sp){const v=ZS[l.z].nv;sp.textContent=v==null?'':fmt(v,m.d)+m.u.replace(' µS/cm','')}});
+}
+function lvMetric(k){
+  LM.metric=k;PREF.metric=k;savePref();$('#labels').style.setProperty('--mc',METRIC[k].c);$$('#tiles .tl').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===k)));
+  if(LM.on&&LM.data)lvZones();
+  DEV.forEach(d=>{if(d.k==='soil')setPin(d)});renderZone();if(INS.d)renderInsp(true);
+}
+const setText=(id,t)=>{const e=$(id);if(e&&e.textContent!==t)e.textContent=t};
+function tileVals(get){
+  Object.keys(METRIC).forEach(k=>{const m=METRIC[k],v=get(k);
+    setText('#tv-'+k,v==null?'–':fmt(v,m.d));});
+}
+function subVals(rows){
+  const box=$('#subs');if(box.children.length!==rows.length*2)box.innerHTML=rows.map((r,i)=>`<div><dt id="sl${i}"></dt><dd id="sv${i}"></dd></div>`).join('');
+  if(box.children.length!==rows.length)box.innerHTML=rows.map((r,i)=>`<div><dt id="sl${i}"></dt><dd id="sv${i}"></dd></div>`).join('');
+  rows.forEach((r,i)=>{setText('#sl'+i,r[0]);setText('#sv'+i,r[1])});
+}
+// đường xu hướng trong ô: trung bình các điểm đo trong khu đang chọn
+function lvSparks(){
+  const D=LM.data;Object.keys(METRIC).forEach(k=>{const el=$('#ts-'+k);if(!el)return;
+    const ns=SEL.z>=0&&SEL.z<NZ?zoneNodes(SEL.z):D.nodes;const L=ns.reduce((a,n)=>Math.max(a,(n.hist[k]||[]).length),0);
+    const pts=[];for(let i=0;i<L;i++){const v=mean(ns.map(n=>(n.hist[k]||[])[i]));if(v!=null)pts.push(v)}
+    if(pts.length<2){el.innerHTML='';return}
+    const mn=Math.min(...pts),mx=Math.max(...pts),r=mx-mn||1;
+    el.innerHTML=`<polyline points="${pts.map((v,i)=>`${(i/(pts.length-1)*100).toFixed(1)},${(22-(v-mn)/r*20).toFixed(1)}`).join(' ')}" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/>`})
+}
+function lvAttention(){
+  const box=$('#atl'),items=LM.data.attention;
+  box.innerHTML=items.length?items.map((a,i)=>{const st=a.stations.filter(s=>s!=='ALL');
+    return`<button class="at ${a.level}" data-i="${i}"><i></i><span><b>${a.metric}: ${a.label.toLowerCase()}</b><small>${st.length?st.map(ptName).join(', '):'Toàn bộ điểm đo'}</small></span></button>`}).join(''):'<p class="note" style="margin-top:0">Hiện không có gì cần chú ý.</p>';
+  box.querySelectorAll('.at').forEach(b=>b.addEventListener('click',()=>{const a=items[+b.dataset.i],m=LABEL_METRIC[a.metric];if(m&&m!==LM.metric)lvMetric(m);
+    const s=a.stations.find(x=>x!=='ALL');if(!s)return;const d=s==='CENTER'?DEV.find(x=>x.k===(/nước/.test(a.metric)?'water':'weather')):soilDev(s);if(d)openInsp(d.idx,true)}));
+}
+/* Việc cần làm: lấy từ khuyến nghị của dashboard (khi chạy trên dashboard), số đo vượt ngưỡng và việc theo mùa của cây KTCB.
+   Không bịa việc đã làm; chỉ là gợi ý để chuyên gia xác minh. */
+const TD={adv:null,advAt:0};
+const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+function tdSeason(){const m=new Date().getMonth()+1,out=[];
+  if(m>=11||m<=4){out.push({t:'Tủ gốc bằng rơm, cỏ khô quanh bồn để giữ ẩm mùa khô',w:'Trong tuần'});out.push({t:'Rà cây chết, cây yếu để trồng dặm',w:'Trong tuần'})}
+  else{out.push({t:'Làm cỏ quanh bồn, khơi rãnh thoát nước mùa mưa',w:'Trong tuần'});out.push({t:'Rà cây chết, cây yếu để trồng dặm',w:'Trong tuần'})}
+  return out.map(x=>({...x,c:'mua',z:[]}))}
+function lvTodo(){
+  const box=$('#todo');if(!box)return;const items=[];
+  const D=LM.on?LM.data:null;
+  if(D){
+    const adv=TD.adv;(adv||[]).forEach(x=>items.push({t:x.text,c:x.when==='today'?'yellow':'',w:x.when==='today'?'Hôm nay':'Trong tuần',z:(x.zones||[]).map(String)}));
+    const age=(Date.now()-Date.parse(String(D.at).replace(' ','T')+'+07:00'))/6e4;
+    if(age>30)items.push({t:`Số đo đã ${Math.round(age)} phút chưa về: kiểm tra trạm IoT và đồng bộ`,c:'dev',w:'Hôm nay',z:[]});
+    for(let i=0;i<NZ;i++){const ns=zoneNodes(i);if(!ns.length)continue;const zn=ZNAME[i],zid=i;
+      const mo=mean(ns.map(n=>n.moisture)),te=mean(ns.map(n=>n.temperature)),ph=mean(ns.map(n=>n.ph));
+      if(mo!=null&&mo<20)items.push({t:`Đất khô (ẩm ${fmt(mo)}%): xem lại lịch tưới`,c:mo<15?'red':'yellow',w:'Hôm nay',z:[zn],zi:zid});
+      else if(mo!=null&&mo>45)items.push({t:`Đất ẩm cao (${fmt(mo)}%): kiểm tra đọng nước, thoát nước`,c:'yellow',w:'Trong tuần',z:[zn],zi:zid});
+      if(te!=null&&te>34)items.push({t:`Nhiệt đất cao (${fmt(te)}°C): tủ gốc, che nắng cây con`,c:te>38?'red':'yellow',w:'Hôm nay',z:[zn],zi:zid});
+      if(ph!=null&&(ph<5.5||ph>6.5))items.push({t:`pH đất ${fmt(ph)} ngoài khoảng tốt 5,5–6,5: lấy mẫu đất kiểm tra`,c:ph<5||ph>7?'red':'yellow',w:'Trong tuần',z:[zn],zi:zid});
+    }
+  }
+  const all=items.concat(tdSeason());
+  const rank={red:0,dev:1,yellow:2,'':3,mua:4};all.sort((a,b)=>rank[a.c]-rank[b.c]);
+  box.innerHTML=all.map((x,i)=>`<li class="${x.c}${x.zi!=null?' zk':''}" data-i="${i}"><i></i><div>${esc(x.t)}<small>${x.z.map(z=>`<span>${esc(z)}</span>`).join('')}<span class="td">${x.w}</span></small></div></li>`).join('');
+  box.querySelectorAll('li.zk').forEach(li=>li.addEventListener('click',()=>selectZone(all[+li.dataset.i].zi)));
+  $('#tdn').textContent=all.length?'· '+all.length:'';
+  $('#tdNote').textContent=D?(TD.adv?'Gợi ý từ lõi AI của dashboard, số đo vượt ngưỡng và mùa vụ. Chuyên gia xác minh trước khi giao việc.':'Gợi ý từ số đo vượt ngưỡng và mùa vụ của cây kiến thiết cơ bản. Chuyên gia xác minh trước khi giao việc.'):'Ở chế độ mô phỏng chỉ có việc theo mùa vụ.';
+  if(D&&window.VS&&VS.mode==='api'&&Date.now()-TD.advAt>6e5){TD.advAt=Date.now();VS.get('overview').then(ov=>{const n=ov?.advisory?.latest?.result?.ops?.next;TD.adv=Array.isArray(n)&&n.length?n:null;if(TD.adv)lvTodo()}).catch(()=>{})}
+}
+function lvCenter(){
+  const c=LM.data.center,k=LM.data.kpi;const pump=v=>v>0?fmt(v)+' m³/h':'Tắt';
+  $('#ctr').innerHTML=[['EC nước tưới',fmtI(c.water_ec)+' µS/cm'],['Nhiệt độ nước',fmt(c.water_temp)+'°C'],['Bơm 1',pump(c.pump1_rate)],['Bơm 2',pump(c.pump2_rate)],['Tưới 7 ngày',fmt(k.irrigation_7d)+' m³'],['Mưa 7 ngày',fmt(k.rain_7d)+' mm'],['Hướng gió',fmtI(c.wind_direction)+'°'],['Ánh sáng',fmtI(c.light)+' lux'],['Áp suất',fmt(c.pressure,0)+' hPa']].map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
+}
+// giai đoạn cây: trồng 7/2026, thời kỳ kiến thiết cơ bản (KTCB) 3 năm rồi thu bói
+function stageHTML(){const p=Date.parse('2026-07-01T00:00:00+07:00'),age=Math.max(0,(Date.now()-p)/(30.44*864e5)),yr=Math.min(3,Math.floor(age/12)+1);
+  return`<div class="stg"><div class="stg-r"><span>Giai đoạn</span><b>KTCB năm ${yr} · tháng thứ ${Math.floor(age)+1}</b></div><div class="stg-b"><i style="width:${Math.min(100,age/36*100).toFixed(1)}%"></i></div><small>Cây con, chưa cho quả. Thu bói sau 3 năm kiến thiết cơ bản.</small></div>`}
+function lvZone(zi){
+  const D=LM.data;if(!D)return'';const k=D.kpi;
+  const row=(a,b)=>`<dt>${a}</dt><dd>${b}</dd>`;
+  if(zi<0)return`<h3>Vườn cà phê Ia Ko</h3><p>22 ha · 8 khu · 9 điểm đo đất · 1 trạm trung tâm</p>${stageHTML()}<dl class="kv">${row('Độ ẩm đất',fmt(k.moisture)+'%')}${row('Nhiệt độ đất',fmt(k.soil_temp)+'°C')}${row('pH đất (trung vị)',fmt(k.ph))}${row('EC đất',fmtI(k.ec)+' µS/cm')}</dl>`;
+  if(zi>=NZ)return zi===8?'<h3>Khu đất chưa trồng</h3><p>Không có điểm đo trong khu này.</p>':'<h3>Khu nhà điều hành</h3><p>Trạm trung tâm đo thời tiết và nước tưới nằm gần đây.</p>';
+  const ns=zoneNodes(zi);if(!ns.length)return`<h3>${ZNAME[zi]}</h3><p>Khu này chưa có điểm đo được gán trên sơ đồ Dashboard.</p>`;
+  return`<h3>${ZNAME[zi]}</h3><p>${ns.map(n=>ptName(n.id)).join(', ')} · đo lúc ${hm(ns[0].at)}</p><dl class="kv">${Object.keys(METRIC).map(m=>{const v=mean(ns.map(n=>n[m]));return row(METRIC[m].full,v==null?'–':fmt(v,METRIC[m].d)+METRIC[m].u)}).join('')}</dl>`;
+}
+function lvInsp(d){
+  const D=LM.data;if(!D)return'';
+  const cell=(l,v,u,lv,extra)=>`<div class="${lv?lv.level:''}${extra==='wide'?' wide':''}"${extra&&extra!=='wide'?extra:''}><span>${l}</span><b>${v}<small>${u||''}</small></b></div>`;
+  if(d.k==='soil'&&d.node){const n=d.node,m=METRIC[LM.metric],h=(n.hist[LM.metric]||[]).filter(x=>x!=null);
+    const q=D.attention.filter(a=>a.kind==='quality'&&a.stations.includes(n.id)).map(a=>`${a.metric.toLowerCase()} ${a.label.toLowerCase()}`);
+    const lb=x=>x?` title="${x.label}"`:'';
+    return`<div class="rd">${Object.keys(METRIC).map(k=>cell(METRIC[k].full,n[k]==null?'–':fmt(n[k],METRIC[k].d),METRIC[k].u,n.levels[k],` data-m2="${k}" role="button"${lb(n.levels[k])}`)).join('')}${cell('N · P · K',[n.nitrogen,n.phosphorus,n.potassium].map(v=>v==null?'–':fmtI(v)).join(' · '),' mg/kg',null,'wide')}</div>
+      ${spark(h,'#3A8047')}<p class="note cap">${m.full}, 7 ngày qua</p>
+      <div class="imeta"><span>Đo lúc <b>${hm(n.at)}</b></span><span>So với 24 giờ trước <b>${signed(n.d24[LM.metric],m.d)}${m.u}</b></span></div>
+      ${q.length?`<p class="note warn">Cần kiểm tra cảm biến: ${q.join(', ')}.</p>`:''}${n.zone?'':'<p class="note">Vị trí của điểm đo này chưa được xác nhận trên sơ đồ Dashboard, ghim chỉ đặt tạm.</p>'}`}
+  const c=D.center;
+  if(d.k==='water')return`<div class="rd">${cell('pH nước',fmt(c.water_ph,2),'',c.levels.water_ph)}${cell('Nhiệt độ nước',fmt(c.water_temp),'°C',c.levels.water_temp)}${cell('EC nước',fmtI(c.water_ec),' µS/cm',c.levels.water_ec,'wide')}</div><div class="imeta"><span>Đo lúc <b>${hm(c.at)}</b></span></div>`;
+  if(d.k==='weather')return`<div class="rd">${cell('Nhiệt độ',fmt(c.air_temp),'°C',c.levels.air_temp)}${cell('Độ ẩm',fmt(c.air_humidity,0),'%',c.levels.air_humidity)}${cell('Gió',fmt(c.wind_speed),' m/s',c.levels.wind_speed)}${cell('Hướng gió',fmtI(c.wind_direction),'°')}${cell('Mưa hôm nay',fmt(D.kpi.rain_today),' mm')}${cell('Áp suất',fmt(c.pressure),' hPa')}${cell('Cường độ sáng',fmtI(c.light),' lux',null,'wide')}</div><div class="imeta"><span>Đo lúc <b>${hm(c.at)}</b></span></div>`;
+  if(d.k==='iot')return`<div class="rd">${cell('Thiết bị báo về',lvOnline()+'','/'+(D.nodes.length+1))}${cell('Nhịp gửi',fmt(D.cadence.median_min,0),' phút')}${cell('Bản ghi đã lưu',fmtI(D.total_rows),'',null,'wide')}${cell('Đồng bộ lần cuối',hm(D.sync.last_run),'',null,'wide')}</div><p class="note">Cảm biến gửi qua LoRa về trạm, trạm đẩy lên Farmblock Cloud, rồi Dashboard và sa bàn đọc lại.</p>`;
+  if(d.k==='cam')return'<p class="note" style="margin-top:0">Camera đang chạy theo sơ đồ vườn. Hình ảnh xem trên Dashboard, sa bàn chưa nối video.</p>';
+  return'<p class="note" style="margin-top:0">Nơi đội vận hành tại chỗ làm việc. Bên cạnh là trạm trung tâm và hồ chứa nước tưới.</p>';
+}
+function lvOnline(){const D=LM.data,now=Date.now();return D.nodes.filter(n=>now-atMs(n.at)<36e5*2).length+(now-atMs(D.center.at)<36e5*2?1:0)}
+function lvStatus(){
+  const D=LM.data;if(!D)return;const age=(Date.now()-atMs(D.at))/6e4,stale=age>30||LM.fail>2;
+  $('#stL').classList.toggle('stale',stale);
+  $('#stM').textContent=LM.demo?'Dữ liệu mẫu':LM.fail>2?'Mất kết nối':stale?'Số liệu cũ':'Trực tiếp';const lb=$('#modes [data-m="live"]');if(lb)lb.textContent=LM.demo?'Dữ liệu mẫu':'Trực tiếp';$('#mTag').textContent=$('#stM').textContent;
+  $('#stD').innerHTML=`<b>${lvOnline()}</b>/${D.nodes.length+1} điểm báo về`;
+  $('#stA').innerHTML=`Đo lúc <b class="num">${hm(D.at)}</b> · ${ago(age)}`;
+}
+function lvHUD(){
+  const D=LM.data,c=D.center,k=D.kpi,zi=SEL.z>=0&&SEL.z<NZ?SEL.z:-1,all={moisture:k.moisture,temperature:k.soil_temp,ph:k.ph,ec:k.ec};
+  tileVals(m=>zi<0?all[m]:mean(zoneNodes(zi).map(n=>n[m])));
+  subVals([['Không khí',fmt(c.air_temp)+'°C · '+fmt(c.air_humidity,0)+'%'],['Gió',fmt(c.wind_speed)+' m/s'],['Mưa hôm nay',fmt(k.rain_today)+' mm'],['Tưới hôm nay',fmt(k.irrigation_today,0)+' m³'],['pH nước tưới',fmt(c.water_ph)]]);
+  setText('#clAt',(zi<0?'Toàn vườn':ZNAME[zi])+' · đo lúc '+hm(D.at));
+  $('#clock').textContent=clockStr(ENV.min);lvStatus();
+  if(LM.spz!==zi+D.at){LM.spz=zi+D.at;lvSparks()}
+}
+function setMode(on){
+  if(on===LM.on)return;
+  if(on){if(SMK.on)smokeOn(false);if(ENV.play)$('#tplay').click();ZS.forEach((z,i)=>{if(z.irr>0){z.irr=0;if(IRR[i])IRR[i].visible=false}});sound.sprinkle(false);z0=ZS.map(z=>z.v0)}
+  LM.on=on;document.body.classList.toggle('live',on);closeInsp();$('#log').innerHTML='';lvTodo();
+  $$('#modes button').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.m==='live')===on)));
+  $('#rtT').textContent=on?'Trạm trung tâm':'Môi trường';$('#tbE').textContent=on?'Trạm':'Thời tiết';
+  $('#logk').textContent=on?'Số liệu vừa về':'Nhật ký dữ liệu';
+  $('.dc[data-k="cam"] b').textContent=on?String(DEV.filter(d=>d.live).length):'22';$('.dc[data-k="water"] b').textContent=on?'1':'2';
+  setShow('cam',SHOW.cam,true);
+  if(on){lvApply(LM.data,true);lvMetric(LM.metric);lvStatus()}
+  else{
+    LM.spz=null;Object.keys(METRIC).forEach(k=>{const e=$('#ts-'+k);if(e)e.innerHTML=''});
+    DEV.forEach(d=>{d.r=null;d.at=null;d.node=null;d.hist=[];setPin(d)});
+    ZS.forEach((z,i)=>{z.vwc=z.v0=z0&&z0[i]||z.v0;z.tint=0});
+    LB.forEach(l=>{if(l.z!=null&&l.z<NZ){const sp=l.el.querySelector('span');if(sp)sp.textContent=''}});
+    $('#stM').textContent='Mô phỏng';$('#mTag').textContent='Mô phỏng';$('#stL').classList.remove('stale');autoT=.5;setWeather('clear',true);renderZone();
+  }
+  DEV.forEach(applyDev);syncLinks();
+}
+let z0=null;
+async function lvPoll(){
+  if(document.hidden)return;
+  try{
+    await VS.ready;const d=await VS.live();if(!d||!d.nodes)throw 0;LM.fail=0;LM.demo=!!d.demo;document.body.classList.toggle('demo',LM.demo);
+    if(!LM.data){LM.data=d;$('#modes').hidden=false;if(!/[?&]sim/.test(location.search)&&PREF.mode!=='sim')setMode(true);if(!userMoved)goHome()}
+    else if(LM.on&&(d.at!==LM.lastAt||d.received_at!==LM.data.received_at))lvApply(d,false);else LM.data=d;
+  }catch(e){LM.fail++;if(!LM.data)clearInterval(LM.t)}
+}
+function boxInit(){
+  const key=b=>'fb-box-'+b.dataset.box;
+  $$('[data-box]').forEach(b=>{const c=b.querySelector('.chev');if(!c)return;
+    const set=v=>{b.classList.toggle('cl',v);c.setAttribute('aria-expanded',String(!v));c.setAttribute('aria-label',v?'Mở rộng':'Thu gọn')};
+    try{if(localStorage.getItem(key(b))==='1')set(true)}catch(e){}
+    c.addEventListener('click',()=>{const v=!b.classList.contains('cl');set(v);try{localStorage.setItem(key(b),v?'1':'0')}catch(e){}})});
+}
+function lvInit(){
+  $('#tiles').innerHTML=Object.keys(METRIC).map(k=>{const m=METRIC[k];return`<button class="tl" data-m="${k}" aria-pressed="${k===LM.metric}"><span class="tn">${m.full}</span><span class="tv"><b id="tv-${k}">–</b><small>${m.u.trim()}</small></span><svg class="ts" id="ts-${k}" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true"></svg></button>`}).join('');
+  $('#tiles').addEventListener('click',e=>{const b=e.target.closest('.tl');if(b)lvMetric(b.dataset.m)});
+  boxInit();
+  if(MOB){const b=document.createElement('div');b.className='sec';b.innerHTML='<span class="k">Thiết bị trên sa bàn</span>';b.append($('.devbar'));$('.right .scroll').append(b)}
+  $('#modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;PREF.mode=b.dataset.m;savePref();setMode(b.dataset.m==='live')});
+  $('#labels').style.setProperty('--mc',METRIC[LM.metric].c);
+  const thm=v=>{document.body.classList.toggle('dark',v);$('#themeB').setAttribute('aria-pressed',String(v));$('#themeB').setAttribute('aria-label',v?'Chế độ sáng':'Chế độ tối')};
+  thm(PREF.theme==='dark');$('#themeB').addEventListener('click',()=>{const v=!document.body.classList.contains('dark');PREF.theme=v?'dark':'light';savePref();thm(v)});
+  lvPoll();LM.t=setInterval(lvPoll,30000);
 }
 
 /* ---------- cập nhật HUD (4 lần/giây) ---------- */
 let hudT=0;
 function updHUD(dt){
   hudT-=dt;if(hudT>0)return;hudT=.25;
-  const zs=SEL.z<NZ?selZones():[0,1,2,3,4,5,6,7];const v=avgVwc(zs);
-  setGauge('#gT',ENV.T,fmt(ENV.T));setGauge('#gS',v,fmt(v));setGauge('#gW',ENV.wsNow,fmt(ENV.wsNow),ENV.wd);
-  GA['#gS'].gl.textContent=SEL.z>=0&&SEL.z<NZ?'Độ ẩm đất · '+ZNAME[SEL.z]:'Độ ẩm đất trung bình';
-  $('#f-rh').textContent=fmt(ENV.RH,0);$('#f-rain').textContent=fmt(ENV.rain);$('#f-lux').textContent=ENV.lux>=1000?fmt(ENV.lux/1000,0)+'k':fmtI(ENV.lux);$('#f-p').textContent=fmt(ENV.P,0);
-  $('#m-t').textContent=fmt(ENV.T)+'°';$('#m-s').textContent=fmt(v,0)+'%';$('#m-w').textContent=fmt(ENV.wsNow);$('#m-r').textContent=fmt(ENV.rain);
+  tintCoffee(LM.on&&LM.data);
+  if(LM.on&&LM.data){lvHUD();return}
+  tileVals(k=>{const zs=SEL.z<NZ?selZones():[0,1,2,3,4,5,6,7],f={moisture:'vwc',temperature:'tS',ph:'ph',ec:'ec'}[k];return mean(zs.map(i=>ZS[i][f]))});
+  subVals([['Không khí',fmt(ENV.T)+'°C · '+fmt(ENV.RH,0)+'%'],['Gió',fmt(ENV.wsNow)+' m/s'],['Mưa',fmt(ENV.rain)+' mm/h'],['Ánh sáng',ENV.lux>=1000?fmt(ENV.lux/1000,0)+'k lux':fmtI(ENV.lux)+' lux'],['Áp suất',fmt(ENV.P,0)+' hPa']]);
   const cs=clockStr(ENV.min);$('#clock').textContent=cs;$('#todv').textContent=cs;if(ENV.play)$('#tod').value=Math.floor(ENV.min);
+  setText('#clAt',SEL.z>=0&&SEL.z<NZ?ZNAME[SEL.z]:'Toàn vườn');
   updZoneLive();
   if(INS.d&&INS.d.k==='cam')updCamInsp();
   if(INS.d&&INS.d.k==='iot'){const b=$('#iBody b');if(b)b.textContent=fmtI(ENV.pk)}
@@ -1801,6 +2324,7 @@ function updHUD(dt){
 
 /* ================= VÒNG LẶP MÔ PHỎNG ================= */
 function simStep(dt){
+  const LC=LM.on&&LM.data?LM.data.center:null;if(LC)ENV.min=vnMin();
   const t=U.uTime.value,wx=WX[ENV.w],h=ENV.min/60;
   if(ENV.play){ENV.min=(ENV.min+dt*10)%1440}
   const day=Math.max(0,Math.sin((h-6)/12*Math.PI));
@@ -1808,7 +2332,7 @@ function simStep(dt){
   let RHt=clamp(96-(Tt-18)*3.1+wx.rh,20,99.5);
   let luxT=112000*Math.pow(day,1.15)*wx.cl;
   const rainT=wx.rain?wx.rain*(.8+.3*Math.sin(t*.37)+.15*Math.sin(t*1.7)):0;
-  const Pt=927.5-(wx.rain?2.6:0)-(ENV.w==='storm'?3.2:0)+.9*Math.sin(h/12*Math.PI*2);
+  let Pt=927.5-(wx.rain?2.6:0)-(ENV.w==='storm'?3.2:0)+.9*Math.sin(h/12*Math.PI*2);
   // khói ảnh hưởng trạm thời tiết theo hướng gió
   const ws=DEV.find(d=>d.k==='weather'),bv=blowV();
   let e=0;if(SMK.k>0){const dx=ws.x-SMK.src.x,dz=ws.z-SMK.src.z,dd=Math.hypot(dx,dz);const al=clamp((dx*bv.x+dz*bv.y)/dd,0,1);e=SMK.k*Math.pow(al,1.5)*Math.exp(-dd/40)*(.4+Math.min(1,ENV.ws/6)*.6)}
@@ -1816,10 +2340,11 @@ function simStep(dt){
   luxT*=1-.62*ENV.smkE;Tt+=3*ENV.smkE;RHt-=10*ENV.smkE;
   if(SMK.on&&SMK.det>=0&&!SMK.logged&&ENV.smkE>.12){SMK.logged=1;log('w','<b>WS-01</b> ghi nhận khói trôi tới: ánh sáng giảm, nhiệt độ tăng nhẹ');measure(ws,true)}
   if(SMK.on&&SMK.logged===0&&SMK.det>=0&&SMK.k>.9&&ENV.smkE<.05&&!SMK.lw){SMK.lw=1;log('','Gió đang đẩy khói ra xa trạm thời tiết · thử xoay hướng gió về phía nhà điều hành')}
+  if(LC){if(LC.air_temp!=null)Tt=LC.air_temp;if(LC.air_humidity!=null)RHt=LC.air_humidity;if(LC.light!=null)luxT=LC.light;if(LC.pressure!=null)Pt=LC.pressure}
   const k=Math.min(1,dt*.6);
   ENV.T=lerp(ENV.T,Tt,k);ENV.RH=lerp(ENV.RH,RHt,k);ENV.lux=lerp(ENV.lux,luxT,Math.min(1,dt*1.2));ENV.rain=lerp(ENV.rain,rainT,Math.min(1,dt*.8));if(ENV.rain<.05)ENV.rain=0;ENV.P=lerp(ENV.P,Pt,k*.3);
   const gust=ENV.w==='storm'?.45:.22;
-  ENV.wsNow=Math.max(0,ENV.ws*(1+gust*Math.sin(t*1.3)*Math.sin(t*.47)+.12*Math.sin(t*3.1)));
+  ENV.wsNow=LC&&LC.wind_speed!=null?LC.wind_speed:Math.max(0,ENV.ws*(1+gust*Math.sin(t*1.3)*Math.sin(t*.47)+.12*Math.sin(t*3.1)));
   U.uWind.value=lerp(U.uWind.value,.05+Math.pow(Math.min(1,ENV.wsNow/20),1.1)*.9,Math.min(1,dt*1.2));
   U.uWD.value.copy(bv);
   // đất
@@ -1828,15 +2353,15 @@ function simStep(dt){
     const et=(.02+.085*day*(ENV.T/28)+.006*ENV.wsNow)*(ENV.w==='heat'?3:1)*(i>=8?1.4:1);
     const ra=ENV.rain>0?.06*Math.pow(ENV.rain,.8):0;
     const ir=z.irr>0?(LOW?2.2:1.8):0;
-    z.vwc=clamp(z.vwc+(ra+ir-et*(z.vwc/30))*dt,7,i>=8?44:52);
+    if(!LC)z.vwc=clamp(z.vwc+(ra+ir-et*(z.vwc/30))*dt,7,i>=8?44:52);
     if(z.irr>0){any=true;z.irr-=dt;if(z.fert){z.ec=Math.min(1650,z.ec+48*dt);z.n=Math.min(260,z.n+2.6*dt);z.p=Math.min(90,z.p+.9*dt);z.k=Math.min(320,z.k+2.8*dt);z.ph=Math.max(4.7,z.ph-.004*dt)}
       WSt.lvl=Math.max(.55,WSt.lvl-.0018*dt);if(z.irr<=0){z.irr=0;IRR[i].visible=false;endIrr(i)}}
-    z.ec+=(520-z.ec)*dt*.006-(ENV.rain>0?2.5*dt:0);z.ec=Math.max(180,z.ec);
-    z.tS=lerp(z.tS,ENV.T-1.6-(z.vwc-25)*.06,dt*.05);
-    const w=clamp((z.vwc-12)/34,0,1);wetData[i*4]=w*255;wetData[i*4+1]=z.irr>0?255:0;wetData[i*4+2]=(SEL.z===i)?255:0;wetData[i*4+3]=255;
+    if(!LC){z.ec+=(520-z.ec)*dt*.006-(ENV.rain>0?2.5*dt:0);z.ec=Math.max(180,z.ec);
+    z.tS=lerp(z.tS,ENV.T-1.6-(z.vwc-25)*.06,dt*.05)}
+    const w=clamp((z.vwc-12)/34,0,1);wetData[i*4]=w*255;wetData[i*4+1]=z.irr>0?255:0;wetData[i*4+2]=(SEL.z===i)?255:0;wetData[i*4+3]=zoneTint(i,LC);
     if(i<NZ){const p=IRR[i];if(p.visible){const u=p.material.uniforms.uOn;u.value=clamp(Math.min(z.irrT-z.irr,z.irr)/1.2,0,1)}}
   });
-  wetTex.needsUpdate=true;
+  wetTex.needsUpdate=true;GU.uTint.value=lerp(GU.uTint.value,1,Math.min(1,dt*1.5));
   WSt.t=lerp(WSt.t,ENV.T-2.2,dt*.05);WSt.ec=lerp(WSt.ec,ENV.rain>0?150:188,dt*.03);WSt.lvl=Math.min(1.08,WSt.lvl+(ENV.rain>0?.0012*ENV.rain*dt:0));
   pondWater.position.y=pondWater.userData.y0-(1-WSt.lvl)*.4;
   DEV.forEach(d=>{if(d.k==='water')d.obj.position.y=pondWater.position.y+.02+Math.sin(t*1.6+d.idx)*.025});
@@ -1846,7 +2371,7 @@ function simStep(dt){
   U.uRainV.value=ENV.rain>0?Math.min(1,U.uRainV.value+dt*.35):Math.max(0,U.uRainV.value-dt*(ENV.w==='heat'?.08:.025));
   // sét
   if(ENV.w==='storm'){ENV.nextFlash-=dt;if(ENV.nextFlash<0){ENV.nextFlash=4+rnd()*7;ENV.flash=1;sound.thunder()}}
-  autoTelemetry(dt);
+  if(!LC)autoTelemetry(dt);
 }
 
 function animScene(dt){updLinks(dt);
@@ -1903,24 +2428,35 @@ function renderPip(){
 let last=performance.now(),cmpN;
 const ROT=matchMedia('(orientation:portrait) and (max-width:767px) and (pointer:coarse)');
 const STILL=/[?&]still/.test(location.search);
+/* tự hạ độ phân giải khi máy không kịp 45 khung/giây, nâng lại khi dư sức */
+const PR={v:1,max:1,n:0,s:0,cool:0};
+function prGov(ms){
+  if(ms>250)return; // bỏ qua lúc chuyển tab, tải lại
+  PR.n++;PR.s+=ms;if(PR.cool>0)PR.cool--;
+  if(PR.n<60)return;
+  const avg=PR.s/PR.n;PR.n=0;PR.s=0;if(PR.cool>0)return;
+  let v=PR.v;
+  if(avg>22&&v>.75)v=Math.max(.75,v-.25);else if(avg<14&&v<PR.max)v=Math.min(PR.max,v+.25);
+  if(v!==PR.v){PR.v=v;PR.cool=120;renderer.setPixelRatio(v);renderer.setSize(innerWidth,innerHeight,false)}
+}
 function frame(now){
   if(!STILL)requestAnimationFrame(frame);
-  if(ROT.matches){last=now;return}
-  const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(ROT.matches||window.__vsPause||document.hidden){last=now;PR.n=0;PR.s=0;return}
+  if(now-last<15)return; // màn 120Hz (MacBook Pro, iPad) vẫn chỉ vẽ ~60 khung/giây
+  const raw=now-last,dt=Math.min(.05,raw/1000);last=now;prGov(raw);
   U.uTime.value+=dt;
   updFly(dt);controls.update();
   // giữ tâm nhìn trong sa bàn
   controls.target.x=clamp(controls.target.x,-30,30);controls.target.z=clamp(controls.target.z,-24,24);controls.target.y=clamp(controls.target.y,-1,4);
   simStep(dt);animScene(dt);applyLight(dt);sound.upd(dt);
-  if(UI.tilt&&composer){tiltPasses[0].uniforms.h.value=1.6/innerWidth*(topOn?.6:1);tiltPasses[1].uniforms.v.value=1.6/innerHeight*(topOn?.6:1);composer.render()}
-  else renderer.render(scene,camera);
+  renderer.render(scene,camera);
   renderPip();
   updLabels();updHUD(dt);
   if(cmpN)cmpN.style.transform=`rotate(${(-controls.getAzimuthalAngle())}rad)`;
 }
 function onResize(){
   const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();
-  if(composer)composer.setSize(w,h);
+  if(!userMoved){clearTimeout(onResize.t);onResize.t=setTimeout(()=>{if(!userMoved)goHome()},150)}
   IRR.forEach(p=>p.material.uniforms.uPx.value=h*.13);flies.material.uniforms.uPx.value=h*.06;
 }
 
@@ -1931,11 +2467,11 @@ async function boot(){
   if(!window.THREE||!initRenderer()){$('#nogl').style.display='grid';$('#loader').classList.add('done');return}
   P(10,'Đắp địa hình 22 ha…');await tick();buildBase();buildGround();
   P(30,'Dẫn suối, đào hồ chứa…');await tick();buildWater();
-  P(45,'Trồng cà phê xen cau…');await tick();placeVeg();
+  P(45,'Trồng cà phê cây con…');await tick();placeVeg();
   P(70,'Lắp 35 thiết bị…');await tick();buildDevices();buildLedGlows();buildLinks();
-  P(85,'Nối mạng LoRa…');await tick();buildIrrigation();buildRain();buildSmoke();buildClouds();buildBirds();buildLeaves();buildFlies();buildZoneLines();
+  P(85,'Nối mạng LoRa…');await tick();buildIrrigation();buildRain();buildSmoke();buildClouds();buildLeaves();buildFlies();buildZoneLines();
   pipCam=new THREE.PerspectiveCamera(58,1.6,.15,300);
-  buildLabels();bindUI();bindPointer();renderZone();
+  buildLabels();bindUI();bindPointer();renderZone();lvTodo();
   cmpN=$('#cmpn');
   addEventListener('resize',onResize);
   // điện thoại dọc: màn bắt xoay ngang; xoay xong thì căn lại góc nhìn
@@ -1948,8 +2484,12 @@ async function boot(){
   setTimeout(()=>{$('#loader').classList.add('done');flyTo(hm.t,hm.r,hm.phi,hm.th,RM?.1:2.6)},120);
   setTimeout(hideHint,14000);
   requestAnimationFrame(frame);
+  lvInit();
 }
-window.__fbFly=(r,ph,th)=>flyTo(controls.target.clone(),r,ph,th,.05);
+window.__fbStats=STATS;
+window.__vsPerf=()=>({calls:renderer.info.render.calls,tri:renderer.info.render.triangles,geo:renderer.info.memory.geometries,tex:renderer.info.memory.textures,prog:renderer.info.programs.length,pr:renderer.getPixelRatio(),low:LOW,px:[renderer.domElement.width,renderer.domElement.height]});window.__vsR=()=>renderer;window.__vsScene=()=>scene;
+Object.defineProperty(window,'__vsGeo',{get:()=>({zones:ZD.map((z,i)=>({id:z.id,poly:z.poly,lab:z.lab,ha:ZHA[i]})),cams:DEV.filter(d=>d.k==='cam').map(d=>({uv:d.uv,label:d.id.replace('CAM-','Camera '),zone:d.zone>=0&&d.zone<NZ?ZD[d.zone].id:(d.zone=zoneAt(...toW(d.uv)))>=0&&d.zone<NZ?ZD[d.zone].id:null,live:!!d.live}))})});
+window.__vsOpenDev=(k,i)=>{const d=DEV.filter(x=>x.k===k)[i];if(d)setTimeout(()=>openInsp(d.idx,true),80)};window.__fbFly=(r,ph,th)=>flyTo(controls.target.clone(),r,ph,th,.05);
 window.__fbRender=()=>{last=performance.now()-16;frame(performance.now())};
 window.__fbAdv=n=>{for(let i=0;i<n;i++){const dt=.05;U.uTime.value+=dt;updFly(dt);controls.update();simStep(dt);animScene(dt);applyLight(dt)}updHUD(1)};
 boot();
@@ -1973,9 +2513,18 @@ function landUse(x,z,d){
   return[t,r2,edge*2];
 }
 let sky,stars,villageGlow,mist=[],LU;
+function treeGeo(det,s){
+  const A=lin('#0E2A0D'),B=lin('#3A6A1E'),parts=[];
+  const c1=new THREE.IcosahedronGeometry(1,det);jitter(c1,.32,s);c1.scale(1,.86,1);c1.translate(0,1.75,0);
+  const c2=new THREE.IcosahedronGeometry(.7,det);jitter(c2,.3,s+2);c2.translate(.45,2.25,.15);
+  const c3=new THREE.IcosahedronGeometry(.62,det);jitter(c3,.3,s+4);c3.translate(-.5,1.45,-.25);
+  [c1,c2,c3].forEach(g=>parts.push(paint(g,(x,y)=>mixc(A,B,clamp((y-.9)/2.1,0,1)))));
+  const t=new THREE.CylinderGeometry(.07,.12,1.3,6);t.translate(0,.65,0);parts.push(paint(t,()=>lin('#5A4330')));
+  return merge(parts);
+}
 function buildWorld(){
   // bản đồ sử dụng đất
-  const T=LOW?384:768,data=new Uint8Array(T*T*4),col=new Uint8Array(T*T*4);
+  const T=LOW?320:512,data=new Uint8Array(T*T*4),col=new Uint8Array(T*T*4);
   const BASE=[[.20,.36,.13],[.60,.31,.18],[.46,.57,.24],[.40,.44,.19],[.12,.25,.09],[.66,.62,.32]];
   for(let j=0;j<T;j++)for(let i=0;i<T;i++){const x=(i+.5)/T*WSZ-WSZ/2,z=(j+.5)/T*WSZ-WSZ/2;const d=(Math.abs(x)<60&&Math.abs(z)<55)?slabD(x,z):Math.hypot(x/33,z/27)*30-24;
     const u=landUse(x,z,d),k=(j*T+i)*4;data[k]=u[0]*40;data[k+1]=u[1]*255;data[k+2]=clamp(u[2],0,1)*255;data[k+3]=255;
@@ -1985,7 +2534,7 @@ function buildWorld(){
   const tL=new THREE.DataTexture(data,T,T,THREE.RGBAFormat);tL.magFilter=tL.minFilter=THREE.LinearFilter;tL.needsUpdate=true;
   LU={data,T};
   // địa hình
-  const seg=LOW?150:230;const g=new THREE.PlaneGeometry(WSZ,WSZ,seg,seg);g.rotateX(-Math.PI/2);
+  const seg=LOW?110:170;const g=new THREE.PlaneGeometry(WSZ,WSZ,seg,seg);g.rotateX(-Math.PI/2);
   const p=g.attributes.position,ad=new Float32Array(p.count);for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i),d=(Math.abs(x)<60&&Math.abs(z)<55)?slabD(x,z):Math.hypot(x/33,z/27)*30-24;ad[i]=d;p.setY(i,TH(x,z,d))}g.setAttribute('aD',new THREE.BufferAttribute(ad,1));g.computeVertexNormals();
   const m=new THREE.MeshStandardMaterial({roughness:.97});
   m.onBeforeCompile=sh=>{
@@ -2015,7 +2564,7 @@ function buildWorld(){
   const lk=new THREE.Mesh(new THREE.PlaneGeometry(WSZ,WSZ),new THREE.MeshStandardMaterial({color:'#4E8FA3',roughness:.15,metalness:.2,transparent:true,opacity:.92}));
   lk.rotation.x=-Math.PI/2;lk.position.y=LAKE;scene.add(lk);
   // rừng & cây bóng mát
-  const N=LOW?1400:3600,arr=[];let tries=0;
+  const N=LOW?1000:2400,arr=[];let tries=0;
   while(arr.length<N&&tries<N*12){tries++;const x=(rnd()-.5)*WSZ*.94,z=(rnd()-.5)*WSZ*.94;const d=Math.hypot(x/33,z/27)*30-24;if(d<14)continue;
     const i=Math.floor((x/WSZ+.5)*LU.T),j=Math.floor((z/WSZ+.5)*LU.T),ty=LU.data[(j*LU.T+i)*4]/40,ed=LU.data[(j*LU.T+i)*4+2]/255;
     const pr=ty===4?.95:ty===0?.03:ty===2?.05:ty===3?.02:0;if(ed<.09||rnd()>pr)continue;
@@ -2080,5 +2629,17 @@ function updWorld(bg){
 }
 
 })();</script>
+<script>
+/* đo bảng Chỉ số chính để nhật ký và cụm camera bám theo (chiều cao, mép phải) */
+(function(){
+  const cl=document.querySelector('.cluster'),rs=document.documentElement.style,b=document.body;
+  function fit(){const r=cl.getBoundingClientRect(),on=r.height>0&&innerWidth>=1024;
+    if(on){rs.setProperty('--clh',Math.round(r.height)+'px');rs.setProperty('--clx',Math.round(r.right)+'px')}else{rs.removeProperty('--clh');rs.removeProperty('--clx')}
+    b.classList.toggle('clx',on)}
+  if(cl){new ResizeObserver(fit).observe(cl);addEventListener('resize',fit);fit()}
+  const lg=document.querySelector('.log');if(lg)new ResizeObserver(()=>{const h=lg.getBoundingClientRect().height;if(h>0)rs.setProperty('--lgh',Math.round(h)+'px')}).observe(lg);
+})();
+</script>
+<script src="app/man-hinh.js"></script>
 </body>
 </html>
